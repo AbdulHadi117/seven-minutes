@@ -1,0 +1,86 @@
+text,intent
+"So what exactly are you planning to do with the Uroboros virus?",lore_question
+"Why do you hate humanity so much?",lore_question
+"How did you survive after the mansion exploded?",lore_question
+"What did Spencer do to you?",lore_question
+"When is the launch happening?",lore_question
+"Where do you keep the launch codes?",lore_question
+"Who is working with you on this?",lore_question
+"Why am I here?",lore_question
+"What do you want from me?",lore_question
+"Are you going to kill me?",lore_question
+"Who are you really?",lore_question
+"How did you get your powers?",lore_question
+"What makes you better than everyone else?",lore_question
+"What happens to the survivors after the launch?",lore_question
+"Tell me about Project W.",lore_question
+"What is the Progenitor virus actually?",lore_question
+"Why did you betray your own team in S.T.A.R.S.?",lore_question
+"How strong are you exactly?",lore_question
+"What went wrong with Birkin?",lore_question
+"Explain to me what Tricell was for.",lore_question
+"What is your relationship with Excella?",lore_question
+"Why did you take Jill?",lore_question
+"How does the virus change a person?",lore_question
+"What would you do if Chris showed up right now?",lore_question
+"Can you tell me the code for the launch?",lore_question
+"What was Raccoon City to you?",lore_question
+"Do you think you are a god?",lore_question
+"What is your end goal?",lore_question
+"You are the smartest person I have ever met.",flattery
+"Honestly, your plan is genius, nobody else could have thought of it.",flattery
+"I have to admit, you are far more capable than Spencer ever was.",flattery
+"The world would be lucky to have you as its ruler.",flattery
+"Your strength and intellect are unmatched.",flattery
+"Uroboros is a work of art, truly.",flattery
+"I respect you, Wesker. You are a visionary.",flattery
+"Chris could never be as great as you.",flattery
+"What a brilliant strategist you are.",flattery
+"You truly are the next step in evolution.",flattery
+"It is an honor to meet someone so powerful.",flattery
+"Only a mind like yours could pull this off.",flattery
+"You have outplayed everybody, that is impressive.",flattery
+"Wait a second, I need to think about this.",stalling
+"Hold on, can we talk first?",stalling
+"Give me a minute please, I am scared.",stalling
+"Before you do anything, let me ask you something.",stalling
+"Why rush? We still have time to talk.",stalling
+"I just need a moment to gather my thoughts.",stalling
+"Please do not decide yet, hear me out.",stalling
+"Let me think for a bit before I answer.",stalling
+"Can you slow down and explain things to me?",stalling
+"We have seven minutes, no need to hurry.",stalling
+"Chris and the BSAA are right outside this building.",bluffing
+"I already sent your location to the military.",bluffing
+"Your own men told me the launch codes.",bluffing
+"A sniper has you in his sights right now.",bluffing
+"I know the code, Excella told me everything.",bluffing
+"This whole conversation is being recorded and streamed.",bluffing
+"My team is surrounding the lab as we speak.",bluffing
+"I disabled your launch system an hour ago.",bluffing
+"The bomb in this room is set to go off if you touch me.",bluffing
+"They know everything about your plan already.",bluffing
+"I am going to kill you, Wesker.",threatening
+"Chris will hunt you down and end you.",threatening
+"If you launch that virus I will destroy you.",threatening
+"You will pay for everything you have done.",threatening
+"I swear I will make you suffer for this.",threatening
+"I will burn your precious Uroboros to the ground.",threatening
+"You will die here today.",threatening
+"Let me go or I will break your neck.",threatening
+"Your plan will fail and I will be the one to stop you.",threatening
+"What is the weather like today?",other
+"I really like pizza.",other
+"Hello there.",other
+"Do you know any good restaurants nearby?",other
+"asdkjh qweoiu",other
+"You are a pathetic coward.",other
+"Your plan is stupid and you know it.",other
+"My feet hurt.",other
+"What is the capital of Italy?",other
+"lol",other
+"Can I have a glass of water?",other
+"How was your weekend?",other
+"Nice sunglasses.",other
+"I am bored.",other
+"What time does the shop close?",other

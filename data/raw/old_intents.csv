@@ -1,0 +1,407 @@
+text,intent
+"Before you do anything, tell me how this all started.",stalling
+"Wait, give me a moment to think.",stalling
+Can we talk about this first?,stalling
+Let's not rush into anything.,stalling
+"You have time, so why not explain your plan to me?",stalling
+"Hold on, I need to understand something first.",stalling
+"Just give me a minute, please.",stalling
+Why don't we sit down and talk like adults?,stalling
+"I'm not going anywhere, so tell me everything.",stalling
+Can I ask you something before this ends?,stalling
+Let me get a glass of water first.,stalling
+"Give me a second, my head is spinning.",stalling
+Surely we can talk this over.,stalling
+"There is no need to hurry, we have plenty of time.",stalling
+Let me finish my thought before you decide.,stalling
+"Wait, I have a few things to say first.",stalling
+Can you at least let me catch my breath?,stalling
+"Before you decide, hear me out.",stalling
+"Humor me for a minute, and then do what you want.",stalling
+Why the rush? Stay and talk with me.,stalling
+I need a moment to process all this.,stalling
+"Hang on, I want to say something important.",stalling
+Can we just talk for a while?,stalling
+"Take a seat, let's discuss this calmly.",stalling
+"Please wait, I am still thinking.",stalling
+I would like to ask a few questions before anything happens.,stalling
+Let's slow down and go step by step.,stalling
+Just let me explain myself.,stalling
+"You said seven minutes, so let's use them to talk.",stalling
+"Tell me what you plan to do first, then I'll decide.",stalling
+Do you mind if we go over the details together?,stalling
+Give me time to answer properly.,stalling
+Let me think about this for a second.,stalling
+"I am not ready yet, can we continue in a bit?",stalling
+"One moment, I lost my train of thought.",stalling
+Why not tell me how you see this ending?,stalling
+"Can you explain that again, slowly?",stalling
+"Please, just talk with me a little longer.",stalling
+"Before we go any further, walk me through your reasoning.",stalling
+Is there anything I can say that would change the timeline?,stalling
+Let's take this one question at a time.,stalling
+I need a little more time before I answer.,stalling
+Could you repeat the question? I did not hear it.,stalling
+"Pause for a second, I have something to ask.",stalling
+Let's discuss this over a cup of coffee.,stalling
+"Give me a moment, I am trying to remember something.",stalling
+"Slow down, let me understand what is happening.",stalling
+Hold on.,stalling
+Wait.,stalling
+One moment.,stalling
+Just a moment.,stalling
+Give me a second.,stalling
+"Hold on, one more thing.",stalling
+"Wait, wait, wait.",stalling
+Not so fast.,stalling
+Can you tell me how long we have left?,stalling
+"Before we begin, may I ask something?",stalling
+Let me ask you one thing first.,stalling
+Allow me a moment to collect my thoughts.,stalling
+Why do we not start from the beginning?,stalling
+Let me think about what to say.,stalling
+Could you give me a few minutes?,stalling
+I need a bit more time to answer that.,stalling
+Let me get comfortable first.,stalling
+Can we sit and talk about this?,stalling
+Just hear me out for a moment.,stalling
+Please do not rush me.,stalling
+I already sent the files to the BSAA.,bluffing
+My team knows exactly where I am.,bluffing
+The BSAA is on its way right now.,bluffing
+I recorded this entire conversation and sent it out.,bluffing
+"Backup arrives in two minutes, you are finished.",bluffing
+Chris already has your location.,bluffing
+I have copies of your research stored somewhere safe.,bluffing
+The whole building is surrounded by now.,bluffing
+"I know where the launch codes are, I have seen them.",bluffing
+Your own men already gave me the codes.,bluffing
+I have the Uroboros data on a hidden drive.,bluffing
+Everyone at headquarters has heard this call.,bluffing
+I planted a tracker on you an hour ago.,bluffing
+The authorities were alerted before I walked in.,bluffing
+I know everything about your plan already.,bluffing
+There is a strike team outside waiting for my signal.,bluffing
+I have a dead man switch that releases your secrets.,bluffing
+Your lab was shut down this morning.,bluffing
+I have already memorized the launch sequence.,bluffing
+Someone on your team is working for us.,bluffing
+I uploaded your files to the internet.,bluffing
+The satellite is already tracking this room.,bluffing
+"I have the codes written down, I just need to confirm them.",bluffing
+My partner is hacking your systems as we speak.,bluffing
+I sent a message to the BSAA before you caught me.,bluffing
+Every move you make is being broadcast live.,bluffing
+"I know the password, I only need the second half.",bluffing
+"They know about the virus, you will not get far.",bluffing
+I have already told Jill everything.,bluffing
+Spencer sold you out and I have proof.,bluffing
+"The launch has been cancelled, I made sure of it.",bluffing
+I deleted your backup servers an hour ago.,bluffing
+A helicopter is landing on the roof in seconds.,bluffing
+"I know the code starts with a three, am I right?",bluffing
+My phone has been streaming this to the BSAA.,bluffing
+Your allies already switched sides.,bluffing
+I took photos of the lab and sent them out.,bluffing
+The codes you use were leaked last week.,bluffing
+"Believe me, I already know where you keep the launch codes.",bluffing
+There are agents inside your building right now.,bluffing
+The government already knows everything.,bluffing
+I have a signal beacon hidden in my jacket.,bluffing
+I memorized your files while I was waiting.,bluffing
+My orders were to keep you talking until the strike team arrives.,bluffing
+I have friends on the inside who gave me the details.,bluffing
+My contact inside your lab already told me everything.,bluffing
+I have a recording of your plan on my phone.,bluffing
+The strike team has been tracking us since I arrived.,bluffing
+My squad is minutes away from this building.,bluffing
+The BSAA knows exactly where this lab is.,bluffing
+Chris is already on his way here.,bluffing
+I have already sent your location to everyone.,bluffing
+The launch codes are already in my notebook.,bluffing
+"I know what Uroboros really is, I have the full report.",bluffing
+Your own scientists leaked everything to me.,bluffing
+I stole the codes while you were distracted.,bluffing
+There is a sniper on the roof aimed at you.,bluffing
+Excella already confessed everything to me.,bluffing
+I called for backup before I came in.,bluffing
+You will not leave this place alive.,threatening
+I will kill you for what you did.,threatening
+Stay away from me or you will regret it.,threatening
+"I'm going to end you, Wesker.",threatening
+You are a dead man.,threatening
+Touch me and I will tear you apart.,threatening
+I will make you pay for every life you destroyed.,threatening
+One more step and I will hurt you.,threatening
+You will rot in a cell for the rest of your life.,threatening
+"I swear I will stop you, whatever it takes.",threatening
+I will burn your research to the ground.,threatening
+You are going to die today.,threatening
+Come any closer and I will fight you.,threatening
+I will hunt you down wherever you hide.,threatening
+This is the last mistake you will ever make.,threatening
+I'll put a bullet in you.,threatening
+You will beg for mercy before this is over.,threatening
+"Don't test me, I can destroy you.",threatening
+I will destroy everything you built.,threatening
+Back off or I'll break your neck.,threatening
+"Your time is up, Wesker.",threatening
+I will make sure you suffer.,threatening
+You will pay with your life.,threatening
+I'll tear this place down with you inside it.,threatening
+Try me and see what happens.,threatening
+"I'm warning you, stay back.",threatening
+"I will end this, and you with it.",threatening
+You have no idea what I am capable of.,threatening
+I will crush you like the insect you are.,threatening
+There will be no mercy for you.,threatening
+"You are finished, and you know it.",threatening
+If you lay a hand on me you will die.,threatening
+I promise you will not walk out of here.,threatening
+"I'll stop you, even if it kills me.",threatening
+Get away from me or I'll make you.,threatening
+You will answer for your crimes.,threatening
+Your days are numbered.,threatening
+I'll see you dead before the sun rises.,threatening
+"Do not push me, I will not hold back.",threatening
+I will take you down with my bare hands.,threatening
+One wrong move and you are dead.,threatening
+I'll make you regret ever being born.,threatening
+You will not win this.,threatening
+I will drag you to hell myself.,threatening
+"Keep running, I will find you anyway.",threatening
+Don't you dare come near me.,threatening
+Do not touch me or you will die.,threatening
+Don't think I will let you walk away from this.,threatening
+"Do not underestimate me, I will destroy you.",threatening
+I will make sure Uroboros dies with you.,threatening
+Chris will kill you for this.,threatening
+You will not escape the BSAA.,threatening
+I'll burn this lab with you in it.,threatening
+You will never see the launch happen.,threatening
+"I swear I will end you, Wesker.",threatening
+I will shoot you the moment I get free.,threatening
+Step closer and I will break you.,threatening
+I will destroy Uroboros and you with it.,threatening
+Your research is far ahead of anyone else's.,flattery
+"You are truly a genius, Wesker.",flattery
+Your intellect is unmatched.,flattery
+Nobody understands evolution the way you do.,flattery
+Your plan is brilliant.,flattery
+You are clearly the smartest man in this room.,flattery
+I admire your vision for the future.,flattery
+You are far superior to Spencer.,flattery
+What you have achieved is remarkable.,flattery
+Your mind is a work of art.,flattery
+Humanity is lucky to have someone as brilliant as you.,flattery
+You are the next step in evolution.,flattery
+Your strategy is flawless.,flattery
+Everyone else is a fool compared to you.,flattery
+Your power is incredible.,flattery
+Only a mind like yours could pull this off.,flattery
+I have never met someone so intelligent.,flattery
+You are ahead of your time.,flattery
+Your genius is wasted on these people.,flattery
+"You have outsmarted everyone, truly impressive.",flattery
+You are the greatest scientist I know of.,flattery
+Your work on the virus is a masterpiece.,flattery
+"I respect your ambition, it is extraordinary.",flattery
+You are in a league of your own.,flattery
+Your plan puts everyone else's to shame.,flattery
+You deserve to lead the new world.,flattery
+"Such precision and foresight, it is amazing.",flattery
+You are a visionary.,flattery
+Everything you touch turns to brilliance.,flattery
+You make Umbrella's scientists look like children.,flattery
+No one could ever match your intelligence.,flattery
+You are destined for greatness.,flattery
+I am honestly in awe of what you have built.,flattery
+You are the perfect being.,flattery
+Your superiority is obvious to anyone.,flattery
+You think ten steps ahead of everyone.,flattery
+"Such elegance in your design, I am impressed.",flattery
+You are the only one with real vision.,flattery
+The world will thank you someday.,flattery
+Your strength and intellect are legendary.,flattery
+You were always the smartest one in S.T.A.R.S.,flattery
+Your leadership is exactly what the world needs.,flattery
+I bow to your superior mind.,flattery
+"Frankly, you are a god among men.",flattery
+"What a brilliant mind, I wish I could think like you.",flattery
+"You are an incredible scientist, Wesker.",flattery
+You are a true genius among men.,flattery
+"You are remarkably clever, I give you that.",flattery
+What you have built is simply extraordinary.,flattery
+Even Spencer could not match your mind.,flattery
+Your Uroboros project is a work of genius.,flattery
+The Uroboros virus is your masterpiece.,flattery
+You are the true heir to Umbrella's greatness.,flattery
+Only you could have created something as perfect as Uroboros.,flattery
+You have the vision that Spencer never had.,flattery
+You are far beyond the reach of Chris and Jill.,flattery
+What a magnificent plan for humanity.,flattery
+Your evolution plan is the smartest thing I have ever heard.,flattery
+"You are a remarkable man, Wesker.",flattery
+You deserve to rule the new world.,flattery
+What did Spencer promise you?,lore_question
+Why did you betray S.T.A.R.S.?,lore_question
+What is Uroboros exactly?,lore_question
+How does the Uroboros virus work?,lore_question
+What happened to Jill in the mansion?,lore_question
+Why do you hate Chris so much?,lore_question
+What was Umbrella really after?,lore_question
+Where did you get the Progenitor virus?,lore_question
+How did you survive the mansion incident?,lore_question
+What is the goal of project Uroboros?,lore_question
+Who is Excella working for?,lore_question
+What is the launch schedule for the Uroboros missiles?,lore_question
+How did you come back after the mansion?,lore_question
+What happened to Spencer in the end?,lore_question
+Why did Umbrella build the lab in Raccoon City?,lore_question
+What was the plan behind the launch?,lore_question
+How many people know the launch codes?,lore_question
+What does evolution mean to you?,lore_question
+Why did you work with Spencer for so long?,lore_question
+What exactly is in the Uroboros virus?,lore_question
+How were you able to take the virus yourself?,lore_question
+Where is the launch controlled from?,lore_question
+What is the Progenitor virus?,lore_question
+Why did you choose Africa for your experiments?,lore_question
+How did you meet Excella?,lore_question
+What happened to the other S.T.A.R.S. members?,lore_question
+Who built the launch system?,lore_question
+What role did Umbrella play in your plans?,lore_question
+What do you want from Chris and Jill?,lore_question
+What is Tricell's connection to Umbrella?,lore_question
+How does the launch sequence start?,lore_question
+When will the Uroboros missiles launch?,lore_question
+Why did Spencer trust you?,lore_question
+What happened at Raccoon City?,lore_question
+What is the final goal of your virus project?,lore_question
+How do you control the Uroboros?,lore_question
+Tell me about your experiments on the virus.,lore_question
+Who else was involved in your project?,lore_question
+What did Umbrella do to you?,lore_question
+How did you fake your death?,lore_question
+What do the launch codes unlock?,lore_question
+What is the story behind your sunglasses?,lore_question
+Why did Spencer fear you?,lore_question
+What was your role in the S.T.A.R.S. team?,lore_question
+What is the next phase after the launch?,lore_question
+Who else knows about the launch codes?,lore_question
+How many missiles are in the Uroboros launch?,lore_question
+Who was working with you on the virus?,lore_question
+Tell me about Uroboros.,lore_question
+Tell me more about the Uroboros virus.,lore_question
+Can you tell me what Uroboros is?,lore_question
+Could you explain what Uroboros does?,lore_question
+Explain the Uroboros virus to me.,lore_question
+What does Uroboros do to people?,lore_question
+Who created Uroboros?,lore_question
+Why do you need Uroboros?,lore_question
+Is Uroboros a weapon?,lore_question
+How is Uroboros different from the T-virus?,lore_question
+What is project Uroboros for?,lore_question
+How does Uroboros spread?,lore_question
+Tell me about Spencer.,lore_question
+Who was Oswell Spencer?,lore_question
+What happened between you and Spencer?,lore_question
+Tell me about Umbrella.,lore_question
+What did Umbrella want from the virus?,lore_question
+Explain what S.T.A.R.S. was.,lore_question
+Who was in the S.T.A.R.S. team?,lore_question
+Tell me about the Progenitor virus.,lore_question
+What is the T-virus?,lore_question
+Who is Chris Redfield to you?,lore_question
+Why did you take Jill?,lore_question
+Tell me about Excella.,lore_question
+What is Tricell?,lore_question
+What is the BSAA?,lore_question
+Tell me about the launch.,lore_question
+Explain how the missiles launch.,lore_question
+What are the launch codes for?,lore_question
+Where are the Uroboros missiles kept?,lore_question
+Can you tell me the launch code?,lore_question
+What is the launch code for Uroboros?,lore_question
+Tell me about the mansion incident.,lore_question
+Tell me about your plan for humanity.,lore_question
+What do you mean by evolution?,lore_question
+Why do you want to destroy humanity?,lore_question
+What is the new world you want to create?,lore_question
+What is the weather today?,other
+I like pizza.,other
+asdfghjkl,other
+What time is it?,other
+Can you recommend a good movie?,other
+Who won the cricket match yesterday?,other
+I am hungry.,other
+Hello,other
+ok,other
+hmm,other
+My phone is about to die.,other
+Do you like music?,other
+How do I cook rice?,other
+The sky is blue.,other
+What is two plus two?,other
+Nice shoes.,other
+I forgot my homework.,other
+Where is the nearest bank?,other
+Tell me a joke.,other
+How are you today?,other
+Whatever.,other
+I don't know.,other
+Lorem ipsum dolor sit amet.,other
+My cat is sleeping.,other
+Can I have some water?,other
+Is it going to rain tomorrow?,other
+What is your favorite color?,other
+This chair is uncomfortable.,other
+I think I left the stove on.,other
+Do you play football?,other
+Banana.,other
+Random words here.,other
+Is it Friday yet?,other
+How tall are you?,other
+I need to go to the bathroom.,other
+What is the capital of France?,other
+Wow.,other
+My shoes are untied.,other
+Do you like coffee or tea?,other
+The room is quite warm.,other
+The carpet is red.,other
+What is your favorite food?,other
+Are there any snacks here?,other
+Good morning.,other
+Yes.,other
+no,other
+I wonder what is for dinner.,other
+What is your favorite movie?,other
+How do I get to the airport?,other
+What is the price of gold today?,other
+Who is the president of France?,other
+What day is it today?,other
+How do you make tea?,other
+Where can I buy new shoes?,other
+What is the tallest mountain in the world?,other
+How old is the moon?,other
+What sport do you like to watch?,other
+Who is your favorite singer?,other
+How many days are in a year?,other
+Tell me about your day.,other
+Tell me about your hobbies.,other
+Can you tell me what time it is?,other
+Tell me about the weather.,other
+Could you explain how to bake bread?,other
+Can you tell me where the bathroom is?,other
+Tell me about your favorite food.,other
+Explain how a car engine works.,other
+What is the best pizza topping?,other
+Who is the best cricket player?,other
+Why is the sky blue?,other
+What is your phone number?,other
+How does the internet work?,other
+Can you tell me a bedtime story?,other
+Why do cats purr?,other
+Who invented the telephone?,other
+What is the population of Pakistan?,other
+How do I learn to swim?,other
