@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/*
+!logs/.gitkeep
+models/*.joblib
+assets/media/*
+!assets/media/.gitkeep
+*.mp4
+*.mp3
+*.wav
+*.ogg
+.env

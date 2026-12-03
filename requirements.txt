@@ -1,0 +1,12 @@
+pygame-ce
+opencv-python
+scikit-learn
+spacy
+nltk
+vaderSentiment
+pandas
+numpy
+matplotlib
+seaborn
+joblib
+pytest
