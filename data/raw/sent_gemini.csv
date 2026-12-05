@@ -1,0 +1,200 @@
+text,sentiment,emotion,entities
+"Look, I forgot my umbrella outside and it's pouring, let me grab it",neutral,neutral,
+"Chris Redfield is coming for you and he won't stop.",negative,anger,chris
+"You are genuinely a visionary, Albert.",positive,admiration,
+"i dont care about your stupid virus just let me go",negative,anger,virus
+"Please, I don't want to die here! Have mercy!",negative,fear,
+"What exactly is the Progenitor virus made of?",neutral,neutral,progenitor
+"Honestly, you look fantastic in that trench coat.",positive,admiration,
+"Nice sunglasses indoors, very original.",negative,mockery,
+"My cousin Chris from Ohio would hate this place.",neutral,neutral,
+"Tell me more about Project W and how you survived.",neutral,neutral,project_w
+"I'm so glad we finally get to talk face to face!",positive,joy,
+"Stop the launch right now, you maniac!",negative,anger,launch
+"Did Excella Gionne actually trust you?",neutral,neutral,excella
+"You're not smart, just insanely lucky.",negative,mockery,
+"Can we just sit down and chat for these seven minutes?",neutral,neutral,
+"The sheer power you possess is breathtaking.",positive,admiration,
+"im shaking right now pls dont hurt me",negative,fear,
+"How did you escape the Spencer Mansion explosion?",neutral,neutral,mansion
+"William Birkin was twice the scientist you'll ever be.",negative,mockery,birkin
+"Hey, happy to be here! Love the dramatic lighting.",positive,joy,
+"What is the access code to this blast door?",neutral,neutral,code
+"I'm not scared of you or your glowing red eyes.",neutral,neutral,
+"Ouroboros will never work the way you think it will.",negative,anger,uroboros
+"You're brilliant, truly ahead of your time.",positive,admiration,
+"Did Ada Wong double-cross you back in Raccoon City?",neutral,neutral,ada;raccoon
+"Look at the stars tonight, wait there's no windows in here.",neutral,neutral,stars
+"I hate everything Umbrella stands for.",negative,anger,umbrella
+"Could you spare me one extra minute to explain?",neutral,neutral,
+"Your intellect is unmatched, Wesker.",positive,admiration,
+"Sheva Alomar and Redfield are going to bury you.",negative,anger,sheva;chris
+"why are you talking like a comic book villain lol",negative,mockery,
+"Please don't infect me with Las Plagas!",negative,fear,plagas
+"I really enjoy your calm demeanor under pressure.",positive,joy,
+"Where did Jill Valentine go after the cliff?",neutral,neutral,jill
+"My startup launch got delayed because of this.",neutral,neutral,
+"You think you're a god, but you're just a lab rat.",negative,mockery,
+"Tell me about Oswell Spencer's true motives.",neutral,neutral,spencer
+"I'm thrilled to finally meet the mastermind behind Tricell!",positive,joy,tricell
+"no no no stay back from me!!",negative,fear,
+"Is Alex Wesker still alive somewhere?",neutral,neutral,alex_wesker
+"I admire your dedication to human evolution.",positive,admiration,evolution
+"Shut up about humanity, you don't care about anyone.",negative,anger,humanity
+"Can you check my Python code before the timer runs out?",neutral,neutral,
+"Leon Kennedy would wipe the floor with you.",negative,mockery,leon
+"It's an honor just to be in your presence.",positive,admiration,
+"What happened to Barry Burton's family?",neutral,neutral,barry
+"I'm terrified of what happens when the seven minutes end.",negative,fear,
+"You're actually pretty funny when you're not threatening people.",positive,joy,
+"Did Nemesis have any control over his actions?",neutral,neutral,nemesis
+"Claire Redfield survived Raccoon, and I'll survive you.",negative,anger,claire;raccoon
+"I brought an umbrella just in case, did you?",neutral,neutral,
+"Your strategic mind is honestly inspiring.",positive,admiration,
+"oh wow another monologue about global saturation so scary",negative,mockery,
+"How many B.S.A.A. agents are in Kijuju right now?",neutral,neutral,bsaa;africa
+"Please let me out, I have a family waiting for me!",negative,fear,
+"Glad we got this little break from all the running around.",positive,joy,
+"Was Lord Spencer really like a father to you?",neutral,neutral,spencer
+"I will tear your whole operation apart!",negative,anger,
+"That speed of yours is incredible, how do you do it?",positive,admiration,
+"My friend Chris always said I'd get trapped in a weird room.",neutral,neutral,
+"What are the launch codes for the missile?",neutral,neutral,launch;code
+"You're pathetic without your little injections.",negative,mockery,
+"I'm begging you, don't release Uroboros!",negative,fear,uroboros
+"You have wonderful posture, very intimidating.",positive,admiration,
+"How does the T-virus interact with the Progenitor strain?",neutral,neutral,virus;progenitor
+"I'm so excited to see what you do next!",positive,joy,
+"Stop talking and fight me already!",negative,anger,
+"Is that mansion down the road up for sale?",neutral,neutral,
+"Genius plan, wiping out the human race, said no one ever.",negative,mockery,humanity
+"Did S.T.A.R.S. ever suspect you before the incident?",neutral,neutral,stars
+"Please, I'll give you whatever password you want!",negative,fear,code
+"Honestly, I respect your ambition.",positive,admiration,
+"Tell me the truth about what happened in Africa.",neutral,neutral,africa
+"i swear if you touch me i will end you",negative,anger,
+"What a great way to spend seven minutes, chatting with a legend!",positive,joy,
+"You look ridiculous with your hair slicked back like that.",negative,mockery,
+"Did William Birkin create the G-virus alone?",neutral,neutral,birkin;virus
+"I'm not afraid to die, so stop trying to scare me.",neutral,neutral,
+"Your command over Tricell's resources is impressive.",positive,admiration,tricell
+"Help! Somebody get me out of here!",negative,fear,
+"How is Claire Redfield connected to TerraSave?",neutral,neutral,claire
+"You're nothing more than a glorified errand boy for Umbrella.",negative,mockery,umbrella
+"Hey, nice to meet you! Want to play twenty questions?",positive,joy,
+"When is the rocket launch scheduled?",neutral,neutral,launch
+"I despise everything you did to Jill.",negative,anger,jill
+"I booked a trip to Africa next summer, hope I make it.",neutral,neutral,
+"You're truly magnificent, a peak specimen.",positive,admiration,
+"pls dont hurt me im just a regular person",negative,fear,
+"What role did Alex Wesker play in Project W?",neutral,neutral,alex_wesker;project_w
+"Oh sure, because mutating into a monster worked out great for Birkin.",negative,mockery,birkin
+"I love how direct and honest you are.",positive,joy,
+"Where did Ada Wong get that grappling hook?",neutral,neutral,ada
+"You're going down when the BSAA gets here!",negative,anger,bsaa
+"Look at those stars on the ceiling stickers, pretty neat.",neutral,neutral,
+"I'm in awe of how calm you stay.",positive,admiration,
+"My heart is pounding so fast I can barely breathe.",negative,fear,
+"Did Excella know you were just using her?",neutral,neutral,excella
+"You're not a god, you're just an arrogant jerk.",negative,mockery,
+"Thanks for sparing a few minutes to talk with me!",positive,joy,
+"How did Barry Burton get out of the mansion?",neutral,neutral,barry;mansion
+"I'll destroy every last sample of the virus!",negative,anger,virus
+"Can you help me debug my HTML code?",neutral,neutral,
+"Your vision for evolution is fascinating.",positive,admiration,evolution
+"Don't come any closer, please!",negative,fear,
+"Was Nemesis deployed specifically to hunt S.T.A.R.S.?",neutral,neutral,nemesis;stars
+"Nice hair gel, did it survive the Raccoon City blast?",negative,mockery,raccoon
+"It's actually really nice having some quiet company.",positive,joy,
+"What is Sheva Alomar's background in the BSAA?",neutral,neutral,sheva;bsaa
+"I hate your smug face so much.",negative,anger,
+"Could you give me two minutes to catch my breath?",neutral,neutral,
+"You're an absolute genius, Albert.",positive,admiration,
+"im literally crying right now let me leave",negative,fear,
+"How did Leon Kennedy survive Raccoon City?",neutral,neutral,leon;raccoon
+"Wow, a whole seven minutes, don't strain yourself.",negative,mockery,
+"You have a great sense of humor, honestly.",positive,joy,
+"Did Oswell Spencer have other test subjects?",neutral,neutral,spencer
+"I swear I'll make you pay for what you did to Redfield!",negative,anger,chris
+"That mansion in the hills looks abandoned.",neutral,neutral,
+"Your strength is extraordinary.",positive,admiration,
+"Please don't use Ouroboros on me!",negative,fear,uroboros
+"What's the difference between Las Plagas and a standard virus?",neutral,neutral,plagas;virus
+"You're just a cheap knockoff of a real leader.",negative,mockery,
+"So glad I ran into you today!",positive,joy,
+"Where were you during the Spencer Mansion outbreak?",neutral,neutral,mansion
+"I'm going to wipe that smirk off your face!",negative,anger,
+"My product launch is tomorrow morning, I can't miss it.",neutral,neutral,
+"I deeply admire your self-control.",positive,admiration,
+"Get away from me, you're a monster!",negative,fear,
+"Did Ada Wong ever actually work for Tricell?",neutral,neutral,ada;tricell
+"Not gonna lie, your plan sounds super flawed.",negative,mockery,
+"It's wonderful to finally have a civilized conversation.",positive,joy,
+"How many people survived Raccoon City?",neutral,neutral,raccoon
+"Burn in hell, Wesker!",negative,anger,
+"I'm not intimidated by your little speech.",neutral,neutral,
+"You are the pinnacle of human potential.",positive,admiration,
+"please spare me i wont tell anyone i saw you",negative,fear,
+"Was Project W designed from birth?",neutral,neutral,project_w
+"Oh look, Mr. Sunglasses is lecturing humanity again.",negative,mockery,humanity
+"I appreciate you taking the time to explain things.",positive,joy,
+"Did Chris and Jill work together in Europe?",neutral,neutral,chris;jill
+"Stop the missile launch before it's too late!",negative,anger,launch
+"Forget my umbrella, I'm going to get soaked walking home.",neutral,neutral,
+"You're remarkably intelligent.",positive,admiration,
+"I'm terrified of what's in that syringe.",negative,fear,
+"How did Alex Wesker end up on that island?",neutral,neutral,alex_wesker
+"You couldn't beat Leon even on your best day.",negative,mockery,leon
+"Haha, okay that was actually a pretty good comeback!",positive,joy,
+"What happened to Excella after the ship?",neutral,neutral,excella
+"I will never bow down to Umbrella!",negative,anger,umbrella
+"Do you know the zip code for this area?",neutral,neutral,
+"Your confidence is truly magnetic.",positive,admiration,
+"Please, I have kids, let me go home!",negative,fear,
+"Was Barry Burton coerced into helping you?",neutral,neutral,barry
+"Yeah right, like you actually care about evolution.",negative,mockery,evolution
+"Having a great time chatting, honestly!",positive,joy,
+"How many Nemesis units were produced?",neutral,neutral,nemesis
+"You're a coward hiding behind mutations!",negative,anger,
+"I'm not scared, just bored waiting here.",neutral,neutral,
+"I respect how far you've come on your own.",positive,admiration,
+"dont kill me please i beg you",negative,fear,
+"Did Claire Redfield ever meet Ada Wong?",neutral,neutral,claire;ada
+"Cool coat, did you buy it at a Halloween store?",negative,mockery,
+"You're surprisingly pleasant to talk to!",positive,joy,
+"What caused the outbreak in Kijuju?",neutral,neutral,africa
+"I'll destroy Tricell and everything you built!",negative,anger,tricell
+"The stars look so bright when you leave the city.",neutral,neutral,
+"Your precision and focus are amazing.",positive,admiration,
+"I'm panicking, how do I unlock this door?",negative,fear,
+"Did Sheva Alomar help stop the Uroboros plane?",neutral,neutral,sheva;uroboros
+"You're not intimidating, you're just loud.",negative,mockery,
+"Love the energy in here, very intense!",positive,joy,
+"Who gave you the codes to the facility?",neutral,neutral,code
+"Drop dead, you bastard!",negative,anger,
+"My buddy Chris told me not to wander off alone.",neutral,neutral,
+"You have incredible poise.",positive,admiration,
+"Please don't let Nemesis find me!",negative,fear,nemesis
+"How did the Progenitor flowers grow underground?",neutral,neutral,progenitor
+"Imagine needing a virus just to win a fistfight.",negative,mockery,virus
+"I'm really happy we got to clear the air!",positive,joy,
+"Was Jill Valentine under your control the whole time?",neutral,neutral,jill
+"I'm going to crush your skull!",negative,anger,
+"Africa has so many amazing wildlife reserves.",neutral,neutral,
+"You're a master strategist, no doubt about it.",positive,admiration,
+"Stay back! Don't come near me!",negative,fear,
+"What did S.T.A.R.S. find in the Arklay Mountains?",neutral,neutral,stars
+"Nice try, but your threats don't work on me.",negative,mockery,
+"You're actually super charming when you want to be.",positive,joy,
+"Did Birkin inject himself with the G-virus?",neutral,neutral,birkin;virus
+"I hate you for ruining so many lives!",negative,anger,
+"Can we please pause the timer for a second?",neutral,neutral,
+"Your brilliance is honestly intimidating.",positive,admiration,
+"im so scared right now my hands wont stop shaking",negative,fear,
+"How did Plagas spread so fast in that region?",neutral,neutral,plagas
+"Oh bravo, another villain speech, how thrilling.",negative,mockery,
+"This is the most exciting conversation I've had all year!",positive,joy,
+"Where did the BSAA establish their West African branch?",neutral,neutral,bsaa;africa
+"I'll make sure humanity survives you!",negative,anger,humanity
+"I forgot the passcode to my own phone.",neutral,neutral,
+"I'm genuinely impressed by your resilience.",positive,admiration,

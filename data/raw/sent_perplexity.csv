@@ -1,0 +1,2469 @@
+text,sentiment,emotion,entities
+"Okay, I’m listening. What do you want from me?",neutral,neutral,
+"Please don’t hurt me. I’ll do anything you say.",negative,fear,
+"You actually think this makes you a god? Pathetic.",negative,mockery,
+"That was an impressive display of control, I’ll admit.",positive,admiration,
+"what do i have to do to get out of here",neutral,neutral,
+"I’m not scared of you, Wesker.",negative,mockery,
+"Your plan is genius, said no one ever.",negative,mockery,
+"Can you explain what Uroboros actually does?",neutral,neutral,uroboros
+"I hate that smug voice of yours.",negative,anger,
+"You’re brilliant. Genuinely.",positive,admiration,
+"Is there a way to stop the missile launch?",neutral,neutral,launch
+"I’ll kill you before you touch that switch.",negative,anger,
+"Please, just give me five more minutes.",neutral,neutral,
+"The stars look beautiful through that window.",neutral,joy,
+"chris would never let you win, you know",negative,mockery,chris
+"Umbrella made monsters, and you’re still one of them.",negative,anger,umbrella
+"I bought an umbrella because it’s raining outside.",neutral,neutral,
+"Your work on the Progenitor virus is fascinating.",positive,admiration,progenitor
+"Jill survived you once. She’ll do it again.",negative,mockery,jill
+"I’m terrified, okay? Just tell me what you want.",negative,fear,
+"Fine. Tell me about the launch codes.",neutral,neutral,code
+"You’re not smart, just lucky.",negative,mockery,
+"i like your coat, its very dramatic",positive,joy,
+"Raccoon City was your fault too, wasn’t it?",negative,anger,raccoon
+"Tell me about Spencer. Why did he choose you?",neutral,neutral,spencer
+"Oswell Spencer built all of this, didn’t he?",neutral,neutral,spencer
+"That mansion for sale has an incredible garden.",neutral,neutral,
+"Excella deserved better than being your experiment.",negative,anger,excella
+"You really believe humanity is worthless?",negative,anger,humanity
+"I’m not begging. I’m negotiating.",neutral,neutral,
+"Ouroboros sounds like a nightmare in a bottle.",negative,fear,uroboros
+"S.T.A.R.S. should have stopped you years ago.",negative,anger,stars
+"The B.S.A.A. is coming for you.",negative,mockery,bsaa
+"Can I ask a question without getting threatened?",neutral,neutral,
+"Ada always knows more than she says, right?",neutral,neutral,ada
+"Birkin was reckless, but at least he wasn’t boring.",neutral,neutral,birkin
+"Sheva and Chris stopped you before. They can again.",negative,mockery,sheva;chris
+"Las Plagas still gives me nightmares.",negative,fear,plagas
+"Leon would punch you just for talking like that.",negative,mockery,leon
+"Claire is tougher than you think.",positive,admiration,claire
+"Barry Burton would’ve brought a bigger gun.",positive,joy,barry
+"Nemesis was more frightening than you, honestly.",negative,mockery,nemesis
+"Kijuju must have been horrifying for everyone there.",negative,fear,africa
+"Alex Wesker was smarter than you, wasn’t she?",negative,mockery,alex_wesker
+"Project W made you, but it doesn’t own you.",neutral,neutral,project_w
+"Evolution is not an excuse for murder.",negative,anger,evolution
+"The virus changed everything, didn’t it?",neutral,neutral,virus
+"I admire your confidence, even if it’s misplaced.",positive,admiration,
+"You’re a monster wearing a nice trench coat.",negative,mockery,
+"Please let me go. I won’t tell anyone.",negative,fear,
+"What happens if I refuse?",neutral,neutral,
+"I’m going to enjoy watching you fail.",negative,mockery,
+"You have excellent taste in laboratories.",positive,admiration,
+"i dont know what ur talking about",neutral,neutral,
+"Stop posturing and answer me.",negative,anger,
+"Your plan could actually work, couldn’t it?",positive,admiration,
+"Chris Redfield is waiting outside, isn’t he?",neutral,neutral,chris
+"My classmate Chris borrowed my notes again.",neutral,neutral,
+"Jill Valentine never gave up on anyone.",positive,admiration,jill
+"Excella Gionne had better manners than you.",negative,mockery,excella
+"Uroboros will destroy everything you claim to save.",negative,anger,uroboros
+"Umbrella Corporation ruined so many lives.",negative,anger,umbrella
+"I need an umbrella before I leave the building.",neutral,neutral,
+"TRICELL funded this whole nightmare.",negative,anger,tricell
+"The Progenitor virus predates all of this, right?",neutral,neutral,progenitor
+"Raccoon City never recovered from Umbrella.",negative,anger,raccoon;umbrella
+"The mansion looked peaceful before all this.",neutral,neutral,mansion
+"There’s a mansion for sale near my aunt’s house.",neutral,neutral,
+"Humanity deserves a chance to decide its own future.",positive,joy,humanity
+"You want to launch the virus from that missile?",neutral,neutral,virus;launch
+"Where are the access codes kept?",neutral,neutral,code
+"I can’t remember the password, I swear.",negative,fear,code
+"The BSAA will find this place.",negative,mockery,bsaa
+"Ada Wong could probably outmaneuver you.",positive,admiration,ada
+"William Birkin trusted the wrong people.",neutral,neutral,birkin
+"Sheva Alomar deserved a normal life.",positive,joy,sheva
+"Las Plagas turned people into puppets.",negative,fear,plagas
+"Leon Kennedy always shows up at the worst time.",positive,admiration,leon
+"Claire Redfield would never abandon anyone.",positive,admiration,claire
+"Barry has a family waiting for him.",neutral,neutral,barry
+"Nemesis was relentless, but predictable.",neutral,neutral,nemesis
+"Africa is a huge continent, not one country.",neutral,neutral,africa
+"I’m planning a trip to Africa next summer.",neutral,neutral,
+"Alex Wesker understood more than you ever did.",negative,mockery,alex_wesker
+"Project W was a factory for broken children.",negative,anger,project_w
+"Evolution without consent is just cruelty.",negative,anger,evolution
+"The T-virus was never a cure.",negative,anger,virus
+"the G-virus is worse than i thought",negative,fear,virus
+"You call this salvation? It’s genocide.",negative,anger,humanity;uroboros
+"I’ll help you if it keeps me alive.",negative,fear,
+"You’re not as intimidating as you think.",negative,mockery,
+"Thank you for explaining that clearly.",positive,joy,
+"Can we just talk calmly for a second?",neutral,neutral,
+"I hope you rot in whatever hell made you.",negative,anger,
+"Your conviction is almost admirable.",positive,admiration,
+"Great plan. Let’s all die for your ego.",negative,mockery,
+"what happens after seven minutes",neutral,neutral,
+"I’m not afraid of dying. I’m afraid of you.",negative,fear,
+"You’re brilliant, but you’re still wrong.",positive,admiration,
+"Uroboros is just another virus with a grand name.",negative,mockery,uroboros
+"Spencer Mansion had secrets in every hallway.",neutral,neutral,mansion
+"Chris Redfield would never forgive you.",negative,anger,chris
+"Jill was S.T.A.R.S. before you betrayed them.",negative,anger,jill;stars
+"Excella trusted you, and you used her.",negative,anger,excella
+"Ouroboros cannot be controlled by anyone.",negative,fear,uroboros
+"Umbrella’s logo still gives me chills.",negative,fear,umbrella
+"TRICELL thought it could own the future.",negative,mockery,tricell
+"The Progenitor virus came from ancient flowers?",neutral,neutral,progenitor
+"Raccoon City taught the world what Umbrella was.",negative,anger,raccoon;umbrella
+"The mansion is quiet tonight.",neutral,neutral,mansion
+"Humanity has survived worse than you.",negative,mockery,humanity
+"The launch sequence can still be stopped, right?",neutral,neutral,launch
+"Give me the code and nobody gets hurt.",negative,anger,code
+"The BSAA has people who care.",positive,joy,bsaa
+"Ada Wong only works for herself.",negative,mockery,ada
+"Birkin’s obsession destroyed him.",negative,anger,birkin
+"Sheva would never agree with your plan.",negative,anger,sheva
+"Las Plagas control minds, don’t they?",neutral,neutral,plagas
+"Leon is probably already looking for a way in.",neutral,neutral,leon
+"Claire Redfield protects people. That matters.",positive,admiration,claire
+"Barry Burton seems like a decent guy.",positive,joy,barry
+"Nemesis never stopped hunting Jill.",negative,fear,nemesis;jill
+"Kijuju changed everyone who survived it.",negative,fear,africa
+"Alex Wesker played the long game.",neutral,neutral,alex_wesker
+"Project W turned children into weapons.",negative,anger,project_w
+"Evolution is just a word you hide behind.",negative,mockery,evolution
+"The virus is airborne now, isn’t it?",neutral,neutral,virus
+"i think ur plan is kinda cool actually",positive,admiration,
+"You’re pathetic when someone finally says no.",negative,mockery,
+"Please, I have people waiting for me.",negative,fear,
+"What do you need from me exactly?",neutral,neutral,
+"I’ll make sure you never see daylight again.",negative,anger,
+"You carry yourself like someone who has won before.",positive,admiration,
+"Sure, because threatening me always works.",negative,mockery,
+"Tell me what Uroboros does to a person.",neutral,neutral,uroboros
+"Spencer wanted gods, not people.",negative,anger,spencer
+"Chris is probably breaking down the door right now.",neutral,neutral,chris
+"Jill Valentine is stronger than you realize.",positive,admiration,jill
+"Excella Gionne was smarter than you deserved.",negative,mockery,excella
+"Ouroboros is a beautiful name for something ugly.",negative,mockery,uroboros
+"Umbrella made the world afraid of science.",negative,anger,umbrella
+"I left my umbrella at the office.",neutral,neutral,
+"TRICELL’s board must have known the risks.",neutral,neutral,tricell
+"Progenitor research started long before you.",neutral,neutral,progenitor
+"Raccoon City deserved justice.",negative,anger,raccoon
+"The mansion has such old architecture.",neutral,neutral,mansion
+"Humanity will not kneel to you.",negative,anger,humanity
+"Launching that missile would end millions of lives.",negative,fear,launch
+"The access code is on the terminal, maybe.",neutral,neutral,code
+"The BSAA won’t negotiate with terrorists.",negative,anger,bsaa
+"Ada Wong always has an exit plan.",positive,admiration,ada
+"Birkin created something he couldn’t control.",negative,fear,birkin
+"Sheva Alomar is braver than most people I know.",positive,admiration,sheva
+"Las Plagas are parasites, not miracles.",negative,mockery,plagas
+"Leon Kennedy has survived worse than this.",positive,admiration,leon
+"Claire Redfield would hate every word you say.",negative,anger,claire
+"Barry Burton always keeps his promises.",positive,joy,barry
+"Nemesis was built to pursue one target.",neutral,neutral,nemesis
+"Africa has places I’ve always wanted to visit.",neutral,neutral,africa
+"Alex Wesker left nothing to chance.",positive,admiration,alex_wesker
+"Project W was never about saving anyone.",negative,anger,project_w
+"Evolution requires adaptation, not extermination.",negative,anger,evolution
+"The virus spreads through direct contact, right?",neutral,neutral,virus
+"you cant just decide who deserves to live",negative,anger,humanity
+"I’m begging you. Don’t do this.",negative,fear,
+"You’re not scary. You’re just loud.",negative,mockery,
+"Your research is genuinely ahead of its time.",positive,admiration,progenitor
+"Fine, I’ll play along for now.",neutral,neutral,
+"I hope Chris finds you first.",negative,mockery,chris
+"Jill would never beg someone like you.",negative,mockery,jill
+"Excella deserved a real partner, not a user.",negative,anger,excella
+"Ouroboros will consume you too.",negative,fear,uroboros
+"Umbrella’s experiments were never necessary.",negative,anger,umbrella
+"I need an umbrella, my hair is getting wet.",neutral,neutral,
+"TRICELL only cared about profit.",negative,anger,tricell
+"Progenitor was the beginning of every nightmare.",negative,fear,progenitor
+"Raccoon City was abandoned when it needed help.",negative,anger,raccoon
+"The mansion’s halls feel colder than outside.",neutral,neutral,mansion
+"Humanity can be cruel, but it can also choose better.",positive,joy,humanity
+"Are those missiles loaded with the virus?",neutral,neutral,virus;launch
+"The code changes every hour, doesn’t it?",neutral,neutral,code
+"The BSAA will bring backup.",positive,joy,bsaa
+"Ada Wong never tells the whole truth.",neutral,neutral,ada
+"Birkin’s work was brilliant and horrifying.",positive,admiration,birkin
+"Sheva would fight you without hesitation.",negative,anger,sheva
+"Las Plagas make people lose themselves.",negative,fear,plagas
+"Leon always finds a way through.",positive,admiration,leon
+"Claire Redfield never leaves people behind.",positive,admiration,claire
+"Barry Burton would hate being called expendable.",negative,anger,barry
+"Nemesis was a weapon, not a person.",neutral,neutral,nemesis
+"I read that Kijuju is in West Africa.",neutral,neutral,africa
+"Alex Wesker saw the same future you did.",neutral,neutral,alex_wesker
+"Project W created more monsters than heroes.",negative,anger,project_w
+"Evolution is not permission to play god.",negative,anger,evolution
+"The virus is contained, hopefully.",neutral,neutral,virus
+"i dont want to die in here",negative,fear,
+"You’re clever, I’ll give you that.",positive,admiration,
+"Another speech? I’m already bored.",negative,mockery,
+"What exactly counts as worthy to you?",neutral,neutral,
+"I’ll tear that smug expression off your face.",negative,anger,
+"Your composure is impressive under pressure.",positive,admiration,
+"Sure, because I trust the man threatening me.",negative,mockery,
+"Is there any cure for Uroboros infection?",neutral,neutral,uroboros
+"Spencer’s ambition poisoned everything it touched.",negative,anger,spencer
+"Chris Redfield has been chasing you for years.",neutral,neutral,chris
+"Jill survived Raccoon City and worse.",positive,admiration,jill;raccoon
+"Excella Gionne knew how to play politics.",neutral,neutral,excella
+"Ouroboros sounds like evolution’s worst idea.",negative,mockery,uroboros
+"Umbrella’s name should be forgotten.",negative,anger,umbrella
+"I bought a tiny umbrella for my drink.",neutral,neutral,
+"TRICELL treated people like inventory.",negative,anger,tricell
+"Progenitor research changed modern biology.",neutral,neutral,progenitor
+"Raccoon City’s survivors still carry scars.",negative,fear,raccoon
+"The mansion looks abandoned from outside.",neutral,neutral,mansion
+"Humanity is messy, but worth saving.",positive,joy,humanity
+"Launching the virus would be irreversible.",negative,fear,launch
+"I don’t know the access code.",neutral,neutral,code
+"The BSAA has a chance to stop this.",positive,joy,bsaa
+"Ada Wong could walk out of here unnoticed.",positive,admiration,ada
+"Birkin’s ambition consumed him.",negative,anger,birkin
+"Sheva Alomar would never forgive this.",negative,anger,sheva
+"Las Plagas were used to control people.",negative,anger,plagas
+"Leon Kennedy is probably already inside.",neutral,neutral,leon
+"Claire Redfield has a good heart.",positive,admiration,claire
+"Barry Burton would protect his family.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker was patient, unlike you.",negative,mockery,alex_wesker
+"Project W took children from their lives.",negative,anger,project_w
+"Evolution should not mean extinction.",negative,anger,evolution
+"The virus needs a host to spread.",neutral,neutral,virus
+"you really think ur better than everyone",negative,mockery,humanity
+"Please don’t come any closer.",negative,fear,
+"You’re not as clever as you believe.",negative,mockery,
+"Your control over the situation is remarkable.",positive,admiration,
+"Okay, I understand the rules now.",neutral,neutral,
+"I’ll enjoy seeing your plan collapse.",negative,mockery,
+"What do I have to do to survive?",neutral,neutral,
+"I’m going to make you regret this.",negative,anger,
+"Your confidence would be admirable if it weren’t so delusional.",negative,mockery,
+"Tell me about the launch codes before it’s too late.",neutral,neutral,launch;code
+"Spencer Mansion is where all this began, isn’t it?",neutral,neutral,spencer;mansion
+"Chris Redfield will stop the launch.",negative,mockery,chris;launch
+"Jill Valentine knows exactly who you are.",negative,anger,jill
+"Excella Gionne trusted the wrong man.",negative,anger,excella
+"Ouroboros is not salvation. It’s extinction.",negative,anger,uroboros;humanity
+"Umbrella created the nightmare, and you continued it.",negative,anger,umbrella
+"I need an umbrella for the rain, not a conspiracy.",neutral,neutral,
+"TRICELL’s greed made this possible.",negative,anger,tricell
+"Progenitor was the root of every disaster here.",negative,fear,progenitor
+"Raccoon City showed what happens when companies play god.",negative,anger,raccoon;umbrella
+"The mansion has a lovely old staircase.",neutral,neutral,mansion
+"Humanity deserves to choose its own path.",positive,joy,humanity
+"The launch can still be aborted, can’t it?",neutral,neutral,launch
+"The access code is probably in that file.",neutral,neutral,code
+"The BSAA is trained for situations like this.",positive,admiration,bsaa
+"Ada Wong would never let you dictate terms.",negative,mockery,ada
+"Birkin’s research was reckless from the start.",negative,anger,birkin
+"Sheva Alomar is not afraid of you.",negative,mockery,sheva
+"Las Plagas take away a person’s will.",negative,fear,plagas
+"Leon Kennedy would say something sarcastic right now.",positive,joy,leon
+"Claire Redfield fights for people, not power.",positive,admiration,claire
+"Barry Burton always has a plan, somehow.",positive,joy,barry
+"Nemesis was designed to eliminate witnesses.",negative,fear,nemesis
+"I’ve always wanted to visit Africa.",neutral,neutral,africa
+"Alex Wesker understood the cost of ambition.",neutral,neutral,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution is not a license to decide who lives.",negative,anger,evolution
+"The virus is spreading faster than you expected.",negative,mockery,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your precision is almost unsettling.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA will not abandon us.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield would protect anyone she could.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was relentless, but not invincible.",neutral,neutral,nemesis
+"Africa is on my travel list.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W made children into experiments.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"you cant control everything, wesker",negative,mockery,
+"Please, I’ll cooperate. Just don’t hurt me.",negative,fear,
+"You’re not intimidating. You’re predictable.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"I’m listening. Continue.",neutral,neutral,
+"I’ll make sure you pay for every life you ruined.",negative,anger,
+"Your plan is brilliant, but it will fail.",positive,admiration,
+"Sure, because I’m supposed to believe you.",negative,mockery,
+"What is the Progenitor virus, exactly?",neutral,neutral,progenitor
+"Spencer wanted a world of perfect specimens.",negative,anger,spencer
+"Chris Redfield never stopped hunting you.",negative,anger,chris
+"Jill Valentine is proof people can resist.",positive,admiration,jill
+"Excella Gionne deserved a choice.",negative,anger,excella
+"Ouroboros will consume the unworthy, you say?",negative,mockery,uroboros
+"Umbrella’s crimes are still unforgivable.",negative,anger,umbrella
+"I need an umbrella, it’s pouring outside.",neutral,neutral,
+"TRICELL believed it could buy the future.",negative,anger,tricell
+"Progenitor research began with ancient ruins.",neutral,neutral,progenitor
+"Raccoon City never had a chance.",negative,fear,raccoon
+"The mansion is quiet except for the rain.",neutral,neutral,mansion
+"Humanity will endure you.",negative,mockery,humanity
+"Launching the virus is not evolution.",negative,anger,virus;launch;evolution
+"The access code is written on the wall.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong would find a way out.",positive,admiration,ada
+"Birkin’s work was brilliant and reckless.",positive,admiration,birkin
+"Sheva Alomar would never kneel.",negative,mockery,sheva
+"Las Plagas turn people into weapons.",negative,fear,plagas
+"Leon Kennedy is probably already planning an escape.",neutral,neutral,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton would never abandon a friend.",positive,joy,barry
+"Nemesis was built to hunt Jill.",negative,fear,nemesis;jill
+"Africa has beautiful landscapes.",neutral,neutral,africa
+"Alex Wesker saw the bigger picture.",positive,admiration,alex_wesker
+"Project W was a betrayal of every child in it.",negative,anger,project_w
+"Evolution is not an excuse for extermination.",negative,anger,evolution
+"The virus is in the air now.",negative,fear,virus
+"you think ur so much better than everyone else",negative,mockery,humanity
+"Please, just let me leave.",negative,fear,
+"You’re not as brilliant as you think.",negative,mockery,
+"Your control is genuinely impressive.",positive,admiration,
+"Okay, I’ll hear you out.",neutral,neutral,
+"I’ll enjoy watching you lose.",negative,mockery,
+"What do you want me to do?",neutral,neutral,
+"I’ll make sure you never forget this.",negative,anger,
+"Your confidence is admirable, even now.",positive,admiration,
+"Sure, because threats always convince me.",negative,mockery,
+"Tell me about Uroboros before it’s too late.",neutral,neutral,uroboros
+"Spencer built an empire on secrets.",neutral,neutral,spencer
+"Chris Redfield will find a way in.",positive,admiration,chris
+"Jill Valentine survived worse than you.",negative,mockery,jill
+"Excella Gionne was used and discarded.",negative,anger,excella
+"Ouroboros is a curse, not a gift.",negative,anger,uroboros
+"Umbrella’s name still means fear.",negative,fear,umbrella
+"I need an umbrella, my shoes are soaked.",neutral,neutral,
+"TRICELL’s greed is why we’re here.",negative,anger,tricell
+"Progenitor research changed everything.",neutral,neutral,progenitor
+"Raccoon City was abandoned by the world.",negative,anger,raccoon
+"The mansion’s halls echo too much.",neutral,neutral,mansion
+"Humanity will not be your experiment.",negative,anger,humanity
+"Launching the missile is irreversible.",negative,fear,launch
+"The access code is probably in the drawer.",neutral,neutral,code
+"The BSAA will come for you.",negative,mockery,bsaa
+"Ada Wong always has a plan.",positive,admiration,ada
+"Birkin’s ambition destroyed him.",negative,anger,birkin
+"Sheva Alomar would fight you.",negative,anger,sheva
+"Las Plagas are parasites, not salvation.",negative,mockery,plagas
+"Leon Kennedy is probably already inside.",neutral,neutral,leon
+"Claire Redfield would never give up.",positive,admiration,claire
+"Barry Burton would protect his family.",positive,joy,barry
+"Nemesis was relentless, but predictable.",neutral,neutral,nemesis
+"Africa is a huge continent.",neutral,neutral,africa
+"Alex Wesker was more patient than you.",negative,mockery,alex_wesker
+"Project W made children into weapons.",negative,anger,project_w
+"Evolution is not permission to play god.",negative,anger,evolution
+"The virus is spreading faster than you thought.",negative,mockery,virus
+"you cant decide who deserves to live",negative,anger,humanity
+"Please, I’m begging you. Don’t do this.",negative,fear,
+"You’re not scary. You’re just loud.",negative,mockery,
+"Your precision is almost unsettling.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
+"Evolution without mercy is just cruelty.",negative,anger,evolution
+"The virus is mutating again.",negative,fear,virus
+"i just want to go home please",negative,fear,
+"You’re not a god. You’re a frightened little man.",negative,mockery,
+"Your scientific insight is remarkable.",positive,admiration,
+"Can you at least tell me the time?",neutral,neutral,
+"I’ll burn this place down before you finish.",negative,anger,
+"Your confidence is impressive, truly.",positive,admiration,
+"Nice speech. Did you rehearse it?",negative,mockery,
+"Is Uroboros contagious through the air?",neutral,neutral,uroboros
+"Spencer thought ownership made him important.",negative,mockery,spencer
+"Chris Redfield is probably outside right now.",neutral,neutral,chris
+"Jill Valentine would never surrender to you.",negative,anger,jill
+"Excella Gionne had style, at least.",positive,admiration,excella
+"Ouroboros will not make you immortal.",negative,mockery,uroboros
+"Umbrella’s experiments destroyed families.",negative,anger,umbrella
+"I left my umbrella on the train.",neutral,neutral,
+"TRICELL funded atrocities for profit.",negative,anger,tricell
+"Progenitor is older than Umbrella, right?",neutral,neutral,progenitor;umbrella
+"Raccoon City was a warning nobody heeded.",negative,anger,raccoon
+"The mansion’s garden is surprisingly well kept.",neutral,neutral,mansion
+"Humanity is worth more than your fantasy.",negative,anger,humanity
+"Launching the missile would kill everyone below.",negative,fear,launch
+"The code is four digits, I think.",neutral,neutral,code
+"The BSAA is on its way.",positive,joy,bsaa
+"Ada Wong always lands on her feet.",positive,admiration,ada
+"Birkin’s ego was bigger than his lab.",negative,mockery,birkin
+"Sheva Alomar would call this what it is.",negative,anger,sheva
+"Las Plagas are not a gift.",negative,anger,plagas
+"Leon Kennedy never quits.",positive,admiration,leon
+"Claire Redfield has more courage than you.",positive,admiration,claire
+"Barry Burton has a good heart.",positive,joy,barry
+"Nemesis was terrifying in the streets.",negative,fear,nemesis
+"Africa has incredible wildlife.",neutral,neutral,africa
+"Alex Wesker planned further ahead than you.",negative,mockery,alex_wesker
+"Project W was a crime against children.",negative,anger,project_w
