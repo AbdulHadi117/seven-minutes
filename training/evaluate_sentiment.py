@@ -1,9 +1,9 @@
-"""Evaluate sentiment and emotion on the LLM-labelled splits (M3b).
+"""Evaluate sentiment and emotion (M3b).
 
---tune    grid-search the three thresholds on the dev split only
---errors  list dev-split mistakes, to guide lexicon edits without touching the test split
+Needs: python -m training.train_sentiment (writes the leave-one-writer-out predictions).
+--errors     list mistakes of the final system on the dev writer's rows
+--agreement  print how often different LLM writers labelled the same text the same way
 """
-import itertools
 import sys
 
 import matplotlib
@@ -18,6 +18,8 @@ from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer
 from config import settings as cfg
 from nlp.preprocess import preprocess
 from nlp.sentiment import analyze_sentiment
+from training.build_test_set import _load
+from training.clean_data import dedupe_key, normalise
 from training.data_report import _table
 
 _vader = SentimentIntensityAnalyzer()
@@ -46,89 +48,97 @@ def plot_cm(y, p, labels, title, path):
     plt.close(fig)
 
 
-def vader_only(raw, pos, neg):
-    c = _vader.polarity_scores(raw[:cfg.MAX_INPUT_CHARS])["compound"]
-    return "positive" if c >= pos else "negative" if c <= neg else "neutral"
+def mean_by_writer(df, col, truth, labels):
+    return float(np.mean([f1m(g[truth], g[col], labels) for _, g in df.groupby("writer")]))
 
 
-def load(path):
-    df = pd.read_csv(path, encoding="utf-8-sig", dtype=str, keep_default_na=False)
-    return df, [preprocess(t) for t in df["text"]]
-
-
-def score(df, pres, **kw):
-    res = [analyze_sentiment(p, **kw) for p in pres]
-    return ([r.sentiment for r in res], [r.emotion for r in res],
-            f1m(df["sentiment"], [r.sentiment for r in res], cfg.SENTIMENT_LABELS),
-            f1m(df["emotion"], [r.emotion for r in res], cfg.EMOTION_LABELS))
-
-
-def tune(df, pres):
-    rows = []
-    for pos, neg, ms in itertools.product([0.05, 0.1, 0.15, 0.25, 0.35, 0.5],
-                                          [-0.05, -0.1, -0.15, -0.25, -0.35, -0.5], [0.5, 1.0]):
-        _, _, fs, fe = score(df, pres, pos=pos, neg=neg, min_score=ms)
-        rows.append((pos, neg, ms, fs, fe, (fs + fe) / 2))
-    rows.sort(key=lambda r: -r[5])
-    print("top dev settings (pos, neg, min_score, sentiment F1, emotion F1, mean):")
-    for r in rows[:5]:
-        print("  " + ", ".join(f"{v:.4f}" if isinstance(v, float) else str(v) for v in r))
-    b = rows[0]
-    print(f"\nTo apply, set in config/settings.py: VADER_POS = {b[0]}, VADER_NEG = {b[1]}, EMOTION_MIN_SCORE = {b[2]}")
+def agreement():
+    seen = {}
+    for writer, name in cfg.SENT_RAW_FILES.items():
+        path = cfg.RAW_DIR / name
+        if not path.exists():
+            continue
+        for r in _load(path).itertuples(index=False):
+            s = {"pos": "positive", "neg": "negative", "neu": "neutral"}.get(r.sentiment.strip().lower(), r.sentiment.strip().lower())
+            seen.setdefault(dedupe_key(normalise(r.text)), {}).setdefault(writer, (s, r.emotion.strip().lower()))
+    shared = {k: v for k, v in seen.items() if len(v) >= 2}
+    print(f"unique texts across writers: {len(seen)}; labelled by 2+ writers: {len(shared)}")
+    if not shared:
+        return
+    ps = pe = n = 0
+    for v in shared.values():
+        items = list(v.values())
+        for i in range(len(items)):
+            for j in range(i + 1, len(items)):
+                n += 1
+                ps += items[i][0] == items[j][0]
+                pe += items[i][1] == items[j][1]
+    print(f"writer-pair agreement on shared texts: sentiment {ps / n:.3f}, emotion {pe / n:.3f} ({n} pairs)")
 
 
 def main():
-    for f in (cfg.SENT_DEV_FILE, cfg.SENT_TEST_FILE):
-        if not f.exists():
-            sys.exit(f"Missing {f}; run python -m training.build_sentiment_set first.")
-    dev, dev_pres = load(cfg.SENT_DEV_FILE)
-    if "--tune" in sys.argv:
-        tune(dev, dev_pres)
+    if "--agreement" in sys.argv:
+        agreement()
         return
+    if not cfg.SENT_CV_PRED_FILE.exists():
+        sys.exit(f"Missing {cfg.SENT_CV_PRED_FILE}; run python -m training.train_sentiment first.")
+    df = pd.read_csv(cfg.SENT_CV_PRED_FILE, encoding="utf-8-sig", dtype=str, keep_default_na=False)
     if "--errors" in sys.argv:
-        for p, row in zip(dev_pres, dev.itertuples(index=False)):
-            r = analyze_sentiment(p)
-            if r.sentiment != row.sentiment or r.emotion != row.emotion:
-                print(f"{row.text!r}\n    true {row.sentiment}/{row.emotion}  pred {r.sentiment}/{r.emotion}  c={r.compound}")
+        d = df[df["writer"] == cfg.SENT_DEV_WRITER]
+        for r in d.itertuples(index=False):
+            if r.pred_sent_int != r.sentiment or r.pred_emo_int != r.emotion:
+                print(f"{r.text!r}\n    true {r.sentiment}/{r.emotion}  pred {r.pred_sent_int}/{r.pred_emo_int}")
         return
-    test, pres = load(cfg.SENT_TEST_FILE)
-    ps, pe, fs, fe = score(test, pres)
-    _, _, dfs, dfe = score(dev, dev_pres)
-    vo = [vader_only(p.raw, cfg.VADER_POS, cfg.VADER_NEG) if not (p.is_empty or p.is_symbol_only) else "neutral"
-          for p in pres]
-    ys, ye = test["sentiment"].tolist(), test["emotion"].tolist()
-    maj_s, maj_e = pd.Series(ys).value_counts().idxmax(), pd.Series(ye).value_counts().idxmax()
+
+    pres = [preprocess(t) for t in df["text"]]
+    rules = [analyze_sentiment(p) for p in pres]
+    df["rule_sent"] = [r.sentiment for r in rules]
+    df["rule_emo"] = [r.emotion for r in rules]
+    df["vader_sent"] = ["neutral" if (p.is_empty or p.is_symbol_only) else
+                        ("positive" if (c := _vader.polarity_scores(p.raw[:cfg.MAX_INPUT_CHARS])["compound"]) >= cfg.VADER_POS
+                         else "negative" if c <= cfg.VADER_NEG else "neutral") for p in pres]
+    maj_s, maj_e = df["sentiment"].value_counts().idxmax(), df["emotion"].value_counts().idxmax()
+    df["maj_sent"], df["maj_emo"] = maj_s, maj_e
+
+    sent_sys = [("majority", "maj_sent"), ("VADER only", "vader_sent"), ("VADER + lexicon rules (3b baseline)", "rule_sent"),
+                ("learned, no intent features", "pred_sent_noi"), ("learned + intent features (final)", "pred_sent_int")]
+    emo_sys = [("majority", "maj_emo"), ("lexicon + phrases + sarcasm rules (3b baseline)", "rule_emo"),
+               ("learned, no intent features", "pred_emo_noi"), ("learned + intent features (final)", "pred_emo_int")]
+    s_rows = [(n, f"{mean_by_writer(df, c, 'sentiment', cfg.SENTIMENT_LABELS):.4f}",
+               f"{accuracy_score(df['sentiment'], df[c]):.4f}") for n, c in sent_sys]
+    e_rows = [(n, f"{mean_by_writer(df, c, 'emotion', cfg.EMOTION_LABELS):.4f}",
+               f"{accuracy_score(df['emotion'], df[c]):.4f}") for n, c in emo_sys]
+    fs = mean_by_writer(df, "pred_sent_int", "sentiment", cfg.SENTIMENT_LABELS)
+    fe = mean_by_writer(df, "pred_emo_int", "emotion", cfg.EMOTION_LABELS)
+    by_writer = [(w, f"{f1m(g['sentiment'], g['pred_sent_int'], cfg.SENTIMENT_LABELS):.4f}",
+                  f"{f1m(g['emotion'], g['pred_emo_int'], cfg.EMOTION_LABELS):.4f}", len(g))
+                 for w, g in df.groupby("writer")]
 
     cfg.REPORTS_DIR.mkdir(parents=True, exist_ok=True)
-    plot_cm(ys, ps, cfg.SENTIMENT_LABELS, "Sentiment (test split)", cfg.SENT_CONFUSION_FILE)
-    plot_cm(ye, pe, cfg.EMOTION_LABELS, "Emotion (test split)", cfg.EMOTION_CONFUSION_FILE)
+    plot_cm(df["sentiment"], df["pred_sent_int"], cfg.SENTIMENT_LABELS, "Sentiment (leave-one-writer-out)", cfg.SENT_CONFUSION_FILE)
+    plot_cm(df["emotion"], df["pred_emo_int"], cfg.EMOTION_LABELS, "Emotion (leave-one-writer-out)", cfg.EMOTION_CONFUSION_FILE)
 
     s_ok, e_ok = fs >= cfg.SENTIMENT_TARGET_F1, fe >= cfg.EMOTION_TARGET_F1
     lines = ["# Sentiment and emotion evaluation (M3b)", "",
-             f"- Test split: {len(test)} rows (writers other than {cfg.SENT_DEV_WRITER}); dev split: {len(dev)} rows ({cfg.SENT_DEV_WRITER}), used only for tuning",
-             "- Labels are LLM-generated, not human-typed", "",
-             "## Sentiment (test)", "",
-             _table(["system", "macro-F1", "accuracy"], [
-                 ("majority", f"{f1m(ys, [maj_s] * len(ys), cfg.SENTIMENT_LABELS):.4f}", f"{accuracy_score(ys, [maj_s] * len(ys)):.4f}"),
-                 ("VADER only", f"{f1m(ys, vo, cfg.SENTIMENT_LABELS):.4f}", f"{accuracy_score(ys, vo):.4f}"),
-                 ("VADER + emotion lexicon (final)", f"{fs:.4f}", f"{accuracy_score(ys, ps):.4f}")]), "",
-             _table(["class", "precision", "recall", "F1", "support"], per_class(ys, ps, cfg.SENTIMENT_LABELS)), "",
-             "## Emotion (test)", "",
-             _table(["system", "macro-F1", "accuracy"], [
-                 ("majority", f"{f1m(ye, [maj_e] * len(ye), cfg.EMOTION_LABELS):.4f}", f"{accuracy_score(ye, [maj_e] * len(ye)):.4f}"),
-                 ("lexicon + phrases + sarcasm (final)", f"{fe:.4f}", f"{accuracy_score(ye, pe):.4f}")]), "",
-             _table(["class", "precision", "recall", "F1", "support"], per_class(ye, pe, cfg.EMOTION_LABELS)), "",
-             f"## Dev vs test (overfitting check)", "",
-             _table(["split", "sentiment F1", "emotion F1"], [("dev", f"{dfs:.4f}", f"{dfe:.4f}"), ("test", f"{fs:.4f}", f"{fe:.4f}")]), "",
+             f"- Data: {len(df)} LLM-labelled rows from {df['writer'].nunique()} writers (not human-typed)",
+             "- Protocol: nested leave-one-writer-out. Each row is predicted by a model that never saw its writer; hyperparameters are chosen inside the training writers only.",
+             f"- Caveat: the 3b rule thresholds were tuned on the {cfg.SENT_DEV_WRITER} writer, so the rule baseline is slightly optimistic on that fold.",
+             "- Scores below are the mean of per-writer macro-F1.", "",
+             "## Sentiment", "", _table(["system", "mean macro-F1", "accuracy (pooled)"], s_rows), "",
+             _table(["class", "precision", "recall", "F1", "support"], per_class(df["sentiment"], df["pred_sent_int"], cfg.SENTIMENT_LABELS)), "",
+             "## Emotion", "", _table(["system", "mean macro-F1", "accuracy (pooled)"], e_rows), "",
+             _table(["class", "precision", "recall", "F1", "support"], per_class(df["emotion"], df["pred_emo_int"], cfg.EMOTION_LABELS)), "",
+             "## Final system by held-out writer", "", _table(["writer", "sentiment F1", "emotion F1", "rows"], by_writer), "",
              "## Done-check status", "",
              _table(["check", "status"], [
-                 (f"sentiment macro-F1 >= {cfg.SENTIMENT_TARGET_F1}", f"{'PASS' if s_ok else 'FAIL'} ({fs:.4f})"),
-                 (f"emotion macro-F1 >= {cfg.EMOTION_TARGET_F1}", f"{'PASS' if e_ok else 'FAIL'} ({fe:.4f})"),
-                 ("confusion matrices", "PASS")]), ""]
+                 (f"sentiment mean macro-F1 >= {cfg.SENTIMENT_TARGET_F1}", f"{'PASS' if s_ok else 'FAIL'} ({fs:.4f})"),
+                 (f"emotion mean macro-F1 >= {cfg.EMOTION_TARGET_F1}", f"{'PASS' if e_ok else 'FAIL'} ({fe:.4f})"),
+                 ("confusion matrices", "PASS"), ("model saved", "PASS" if cfg.SENT_MODEL_FILE.exists() else "MISSING")]), ""]
     cfg.SENT_REPORT_FILE.write_text("\n".join(lines), encoding="utf-8")
-    print(f"sentiment: VADER-only F1 {f1m(ys, vo, cfg.SENTIMENT_LABELS):.4f} -> final {fs:.4f} (dev {dfs:.4f})")
-    print(f"emotion:   final F1 {fe:.4f} (dev {dfe:.4f})")
-    print(f"{'PASS' if s_ok else 'FAIL'} sentiment gate {cfg.SENTIMENT_TARGET_F1}; {'PASS' if e_ok else 'FAIL'} emotion gate {cfg.EMOTION_TARGET_F1}")
+    print("sentiment:", " | ".join(f"{n.split(' (')[0]} {m}" for n, m, _ in s_rows))
+    print("emotion:  ", " | ".join(f"{n.split(' (')[0]} {m}" for n, m, _ in e_rows))
+    print(f"{'PASS' if s_ok else 'FAIL'} sentiment gate {cfg.SENTIMENT_TARGET_F1} ({fs:.4f}); "
+          f"{'PASS' if e_ok else 'FAIL'} emotion gate {cfg.EMOTION_TARGET_F1} ({fe:.4f})")
     print(f"Wrote {cfg.SENT_REPORT_FILE}")
 
 
