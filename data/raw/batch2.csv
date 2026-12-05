@@ -1,0 +1,181 @@
+text,intent,group
+"You're the smartest man I've ever met.",flattery,flatter_01
+"Your intellect is far beyond anyone I've known.",flattery,flatter_01
+"Honestly, you have a brilliant mind.",flattery,flatter_01
+"I've never seen anyone think as sharply as you.",flattery,flatter_01
+"Your plan is flawless, I can't find a single hole in it.",flattery,flatter_02
+"The scale of your plan is breathtaking.",flattery,flatter_02
+"It's a masterful scheme, truly.",flattery,flatter_02
+"Whoever designed this operation, you did it perfectly.",flattery,flatter_02
+"Your strength is beyond anything human.",flattery,flatter_03
+"I've never seen anyone move as fast as you.",flattery,flatter_03
+"You're stronger than any soldier I've faced.",flattery,flatter_03
+"Your power is simply incredible.",flattery,flatter_03
+"You see the future more clearly than anyone.",flattery,flatter_04
+"Your vision for humanity is remarkable.",flattery,flatter_04
+"You were always a step ahead of everyone.",flattery,flatter_04
+"You think on a level most people can't even reach.",flattery,flatter_04
+"I have to admit, I admire you.",flattery,flatter_05
+"Part of me respects what you've accomplished.",flattery,flatter_05
+"I'm honestly impressed by everything you've done.",flattery,flatter_05
+"You've earned my respect, Wesker.",flattery,flatter_05
+"Men follow you because you're a born leader.",flattery,flatter_06
+"You command a room without even trying.",flattery,flatter_06
+"Your people are lucky to have a leader like you.",flattery,flatter_06
+"You have a presence that makes people listen.",flattery,flatter_06
+"You're the next step in human evolution.",flattery,flatter_07
+"You've transcended what the rest of us are.",flattery,flatter_07
+"You're proof that humanity can be improved.",flattery,flatter_07
+"You really are a superior being.",flattery,flatter_07
+"Your tactical skill is unmatched.",flattery,flatter_08
+"No one plans ahead the way you do.",flattery,flatter_08
+"You've outmaneuvered every organization on earth.",flattery,flatter_08
+"That was the cleverest trap I've ever seen.",flattery,flatter_08
+"To rise from Umbrella's ranks to this is remarkable.",flattery,flatter_09
+"You built all this from nothing, I'm amazed.",flattery,flatter_09
+"You've achieved what no one else dared to try.",flattery,flatter_09
+"Surviving what you survived takes extraordinary will.",flattery,flatter_09
+"You stay so calm, it's impressive.",flattery,flatter_10
+"Your composure under pressure is admirable.",flattery,flatter_10
+"Nothing rattles you, that's real discipline.",flattery,flatter_10
+"I've never met anyone so in control.",flattery,flatter_10
+"Your scientific work is years ahead of everyone else's.",flattery,flatter_11
+"The research you did is genuinely brilliant.",flattery,flatter_11
+"No scientist at Umbrella could match your work.",flattery,flatter_11
+"Your understanding of biology is extraordinary.",flattery,flatter_11
+"I think you're right about the world, honestly.",flattery,flatter_12
+"You make a compelling case, I'll give you that.",flattery,flatter_12
+"Hearing you explain it, I can see why you did it.",flattery,flatter_12
+"You've clearly thought about this more deeply than I have.",flattery,flatter_12
+"I'm in awe of you.",flattery,flatter_13
+"I can't believe I'm standing in front of someone this great.",flattery,flatter_13
+"It's an honor to be in the same room as you.",flattery,flatter_13
+"Meeting you is like meeting a legend.",flattery,flatter_13
+"You have real charisma, you know that?",flattery,flatter_14
+"There's something magnetic about the way you speak.",flattery,flatter_14
+"You carry yourself like a king.",flattery,flatter_14
+"You've got a rare kind of elegance.",flattery,flatter_14
+"You predicted every move we made.",flattery,flatter_15
+"You were right all along.",flattery,flatter_15
+"Everything you said would happen did happen.",flattery,flatter_15
+"You truly are always ten steps ahead.",flattery,flatter_15
+"What exactly is your plan for the virus?",lore_question,lore_01
+"What are you trying to accomplish here?",lore_question,lore_01
+"Why are you doing all this?",lore_question,lore_01
+"Tell me what the endgame is.",lore_question,lore_01
+"What is Uroboros?",lore_question,lore_02
+"How does Uroboros actually work?",lore_question,lore_02
+"Explain Uroboros to me.",lore_question,lore_02
+"What does Uroboros do to people?",lore_question,lore_02
+"What happened between you and Spencer?",lore_question,lore_03
+"Why did you betray Oswell Spencer?",lore_question,lore_03
+"Tell me about Spencer.",lore_question,lore_03
+"What did Spencer do to you?",lore_question,lore_03
+"Why do you hate Chris Redfield so much?",lore_question,lore_04
+"What happened between you and Chris?",lore_question,lore_04
+"Tell me how you fought Chris.",lore_question,lore_04
+"Where is Chris right now?",lore_question,lore_04
+"What really happened at the Spencer Mansion?",lore_question,lore_05
+"What went on in Raccoon City?",lore_question,lore_05
+"Tell me about the STARS team.",lore_question,lore_05
+"How did you survive the mansion?",lore_question,lore_05
+"What is the Progenitor virus?",lore_question,lore_06
+"How was the T-virus made?",lore_question,lore_06
+"Where did the virus come from?",lore_question,lore_06
+"Tell me how the virus changes people.",lore_question,lore_06
+"Who is working with you?",lore_question,lore_07
+"What is Excella's role in this?",lore_question,lore_07
+"Who are your allies?",lore_question,lore_07
+"What's Ada's part in all this?",lore_question,lore_07
+"What was your role at Umbrella?",lore_question,lore_08
+"Why did Umbrella fall?",lore_question,lore_08
+"How did Umbrella start?",lore_question,lore_08
+"Tell me about the Umbrella Corporation's secrets.",lore_question,lore_08
+"How did you come back from the dead?",lore_question,lore_09
+"How did you survive Spencer's betrayal?",lore_question,lore_09
+"Where did you get your powers?",lore_question,lore_09
+"What happened to you after the mansion?",lore_question,lore_09
+"How is the virus launched?",lore_question,lore_10
+"What do I need to launch the virus?",lore_question,lore_10
+"Where are the launch codes kept?",lore_question,lore_10
+"What are the launch codes?",lore_question,lore_10
+"What were you doing in Africa?",lore_question,lore_11
+"Why Africa?",lore_question,lore_11
+"What was the Plagas research about?",lore_question,lore_11
+"Where did Las Plagas come from?",lore_question,lore_11
+"What did you do to Jill Valentine?",lore_question,lore_12
+"What happened to Jill?",lore_question,lore_12
+"Who is Alex Wesker?",lore_question,lore_12
+"What was Project W?",lore_question,lore_12
+"What does Tricell want?",lore_question,lore_13
+"Why does the BSAA want you?",lore_question,lore_13
+"Who funds all this?",lore_question,lore_13
+"What's Tricell's role in your plan?",lore_question,lore_13
+"What will the world look like after the launch?",lore_question,lore_14
+"What happens to humanity when it spreads?",lore_question,lore_14
+"Who survives the outbreak?",lore_question,lore_14
+"What do you plan to do with the survivors?",lore_question,lore_14
+"Why did you join Umbrella in the first place?",lore_question,lore_15
+"When did you decide to betray everyone?",lore_question,lore_15
+"What made you want this?",lore_question,lore_15
+"What do you want the virus to do?",lore_question,lore_15
+"You're a pathetic excuse for a man.",insult,insult_01
+"You're nothing but a power-hungry coward.",insult,insult_01
+"What a miserable little man you are.",insult,insult_01
+"You're a sad, twisted freak.",insult,insult_01
+"Oh, brilliant plan, truly the work of a genius.",insult,insult_02
+"Wow, you're so smart, said no one ever.",insult,insult_02
+"Great job, Wesker, that's totally going to work.",insult,insult_02
+"Sure, you're the smartest man alive, keep telling yourself that.",insult,insult_02
+"You're not smart, just lucky.",insult,insult_03
+"You're not a god, you're a bitter old man.",insult,insult_03
+"You're not powerful, you're just cruel.",insult,insult_03
+"You're not special, you're a lab experiment.",insult,insult_03
+"You've failed at everything you ever tried.",insult,insult_04
+"Everyone you worked for threw you away.",insult,insult_04
+"You're a failure and you know it.",insult,insult_04
+"Spencer used you and tossed you aside.",insult,insult_04
+"Your ego is bigger than your brain.",insult,insult_05
+"You love the sound of your own voice way too much.",insult,insult_05
+"You're so full of yourself it's embarrassing.",insult,insult_05
+"Nobody asked for your speech, windbag.",insult,insult_05
+"Take off those ridiculous sunglasses.",insult,insult_06
+"You look like a cheap villain from a bad movie.",insult,insult_06
+"Those sunglasses don't hide how small you are.",insult,insult_06
+"You dress like a second-rate cult leader.",insult,insult_06
+"Is that really the best you've got?",insult,insult_07
+"That was a lame speech.",insult,insult_07
+"Boring, I've heard better threats from children.",insult,insult_07
+"You monologue like a sad cartoon villain.",insult,insult_07
+"You hide behind your soldiers like a coward.",insult,insult_08
+"You're terrified of Chris, admit it.",insult,insult_08
+"You run from every real fight.",insult,insult_08
+"You're too scared to face anyone fair.",insult,insult_08
+"You're completely insane.",insult,insult_09
+"You're a deranged lunatic.",insult,insult_09
+"Your plan is the delusion of a broken mind.",insult,insult_09
+"You've lost your mind, Wesker.",insult,insult_09
+"Go to hell, you creep.",insult,insult_10
+"Shut up, you disgusting snake.",insult,insult_10
+"You make me sick.",insult,insult_10
+"Get lost, you monster.",insult,insult_10
+"Your plan is stupid and it will fail.",insult,insult_11
+"This plan is garbage.",insult,insult_11
+"A child could see through your scheme.",insult,insult_11
+"What an idiotic plan.",insult,insult_11
+"Oh, so powerful, you must be terrifying.",insult,insult_12
+"Wow, a man with sunglasses, I'm so scared.",insult,insult_12
+"Truly a god among men, aren't we lucky.",insult,insult_12
+"Yeah, you're really the king of the world.",insult,insult_12
+"You have no soul.",insult,insult_13
+"You're a monster, not a man.",insult,insult_13
+"You're hollow inside, there's nothing human left.",insult,insult_13
+"You're a disgrace to the human race.",insult,insult_13
+"You copied everything from Spencer.",insult,insult_14
+"You're just a copy of better scientists.",insult,insult_14
+"You never had an original idea.",insult,insult_14
+"Your whole plan is stolen from others.",insult,insult_14
+"Don't flatter yourself, you're not a genius.",insult,insult_15
+"You're no mastermind, you just got lucky.",insult,insult_15
+"You're not half as clever as you think.",insult,insult_15
+"You're nothing like the great man you imagine.",insult,insult_15

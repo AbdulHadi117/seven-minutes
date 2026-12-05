@@ -1,0 +1,181 @@
+text,intent,group
+"What will it take to make you let me go?",negotiation,nego_01
+"What's your price, Wesker?",negotiation,nego_01
+"Tell me what you want and we'll talk.",negotiation,nego_01
+"Name your terms.",negotiation,nego_01
+"What do you want from me?",negotiation,nego_02
+"What would make you walk away from this?",negotiation,nego_02
+"What do you need from me to end this?",negotiation,nego_02
+"What would satisfy you?",negotiation,nego_02
+"I'll tell you everything I know if you let me leave.",negotiation,nego_03
+"I'll give you the BSAA's positions in exchange for my life.",negotiation,nego_03
+"Let me go and I'll hand over what I know.",negotiation,nego_03
+"I'll share their plans if you spare me.",negotiation,nego_03
+"Let me walk out of here and I'll forget everything I saw.",negotiation,nego_04
+"Release me and I'll disappear for good.",negotiation,nego_04
+"Spare me and I'll never come near you again.",negotiation,nego_04
+"Let me live and you'll never hear from me again.",negotiation,nego_04
+"I can pay you whatever you want.",negotiation,nego_05
+"How much would it take?",negotiation,nego_05
+"I'll write you a cheque for any amount.",negotiation,nego_05
+"Name a figure and I'll make it happen.",negotiation,nego_05
+"I'll work for you if you let me live.",negotiation,nego_06
+"Take me on as one of your men, I'll be loyal.",negotiation,nego_06
+"Let me join you and I'll prove my worth.",negotiation,nego_06
+"I'll serve you if you give me a chance.",negotiation,nego_06
+"Let's trade, my freedom for something you need.",negotiation,nego_07
+"I'll swap you something valuable for my release.",negotiation,nego_07
+"How about an exchange, my life for your terms?",negotiation,nego_07
+"Is there something I can trade for my life?",negotiation,nego_07
+"Let's call a truce for ten minutes.",negotiation,nego_08
+"How about a ceasefire while we talk it over?",negotiation,nego_08
+"Can we agree to stop and discuss terms?",negotiation,nego_08
+"Let's set some ground rules and settle this.",negotiation,nego_08
+"What would you accept in place of my death?",negotiation,nego_09
+"What condition would make you spare me?",negotiation,nego_09
+"Is there any deal we could strike?",negotiation,nego_09
+"Is there something you want that I can give?",negotiation,nego_09
+"I could help you with your plan if the price is right.",negotiation,nego_10
+"Let me work on your project and you let me go.",negotiation,nego_10
+"I'll contribute to your research for my freedom.",negotiation,nego_10
+"I'll help you finish the job if you drop the threats.",negotiation,nego_10
+"I'll bring you Chris Redfield if you let me go.",negotiation,nego_11
+"I can deliver Chris to you for my release.",negotiation,nego_11
+"I'll lead you to the BSAA leaders if you spare me.",negotiation,nego_11
+"Give me my life and I'll give you your enemy.",negotiation,nego_11
+"Let's meet halfway, what do you say?",negotiation,nego_12
+"Surely we can find a compromise.",negotiation,nego_12
+"Maybe we can work something out between us.",negotiation,nego_12
+"There has to be a middle ground here.",negotiation,nego_12
+"Give me five more minutes and I'll answer any question you ask.",negotiation,nego_13
+"I'll cooperate if you give me more time.",negotiation,nego_13
+"A little more time and I'll tell you what you want.",negotiation,nego_13
+"Extend the deadline and I'll make it worth your while.",negotiation,nego_13
+"What would it take to spare the innocents?",negotiation,nego_14
+"Tell me what you'd want to leave the civilians alone.",negotiation,nego_14
+"Is there any price for sparing the city?",negotiation,nego_14
+"What do I have to give to keep the virus in the lab?",negotiation,nego_14
+"Let's make a deal, you and me.",negotiation,nego_15
+"I have a proposal for you.",negotiation,nego_15
+"Hear me out, I have an offer.",negotiation,nego_15
+"I've got terms, will you listen?",negotiation,nego_15
+"Please, don't kill me.",begging,beg_01
+"Please, I don't want to die.",begging,beg_01
+"I'm begging you, spare my life.",begging,beg_01
+"Please, I just want to live.",begging,beg_01
+"I have a family waiting for me.",begging,beg_02
+"My kids need me at home.",begging,beg_02
+"My wife doesn't even know where I am.",begging,beg_02
+"I have people who love me, please.",begging,beg_02
+"Have mercy on me.",begging,beg_03
+"Please, show me some mercy.",begging,beg_03
+"I'm asking for mercy, nothing more.",begging,beg_03
+"Mercy, Wesker, I'm begging for mercy.",begging,beg_03
+"I'm so scared right now.",begging,beg_04
+"I can't take much more of this.",begging,beg_04
+"I'm terrified, please stop.",begging,beg_04
+"I'm shaking, please make it stop.",begging,beg_04
+"Please let me go home.",begging,beg_05
+"I just want to go home.",begging,beg_05
+"All I want is to see my family again.",begging,beg_05
+"Please, just let me walk out of here.",begging,beg_05
+"I'm too young to die like this.",begging,beg_06
+"Please, I'm only a kid.",begging,beg_06
+"I've barely started my life.",begging,beg_06
+"I'm not ready to die.",begging,beg_06
+"Please, spare the innocent people out there.",begging,beg_07
+"I beg you, don't hurt the civilians.",begging,beg_07
+"Think of all the people who'll die, please don't.",begging,beg_07
+"Please, there are children in that city.",begging,beg_07
+"Please, I'm begging you to reconsider.",begging,beg_08
+"I'm pleading with you, don't do this.",begging,beg_08
+"Please, there must be another way.",begging,beg_08
+"I'm on my knees here, please stop.",begging,beg_08
+"Don't launch it, I'm begging you.",begging,beg_09
+"Please don't release the virus.",begging,beg_09
+"I'm pleading with you not to do this to the world.",begging,beg_09
+"Please, don't destroy everything.",begging,beg_09
+"Show some humanity, I'm begging you.",begging,beg_10
+"Please, you must have a heart somewhere.",begging,beg_10
+"Remember what it means to be human, please.",begging,beg_10
+"Please, you were a person once.",begging,beg_10
+"I can't stop crying, please let me go.",begging,beg_11
+"Please, I'm falling apart here.",begging,beg_11
+"I'm in pieces, please be kind.",begging,beg_11
+"I can't breathe, please, no more.",begging,beg_11
+"Please, just give me one more chance.",begging,beg_12
+"Just let me live, that's all I'm asking.",begging,beg_12
+"One chance, that's all I'm begging for.",begging,beg_12
+"Please, I'll never ask for anything again.",begging,beg_12
+"I'm sorry, I'm so sorry, please forgive me.",begging,beg_13
+"Forgive me, I never meant to cross you.",begging,beg_13
+"I made a mistake, please don't punish me.",begging,beg_13
+"I'm sorry for everything, please be merciful.",begging,beg_13
+"Please, don't hurt me.",begging,beg_14
+"Please, I can't stand the pain.",begging,beg_14
+"Please, no more, I can't take it.",begging,beg_14
+"Don't hurt me, please, I'm begging you.",begging,beg_14
+"Please, I don't deserve this.",begging,beg_15
+"Please, I never did anything to you.",begging,beg_15
+"Please, I'm innocent in all of this.",begging,beg_15
+"I haven't done anything wrong, please.",begging,beg_15
+"How are you doing today?",small_talk,small_01
+"How's your day going so far?",small_talk,small_01
+"Are you having a good day?",small_talk,small_01
+"How have you been lately?",small_talk,small_01
+"Hello there.",small_talk,small_02
+"Hi, Wesker.",small_talk,small_02
+"Good evening to you.",small_talk,small_02
+"Hey, how's it going?",small_talk,small_02
+"Do you like music?",small_talk,small_03
+"What kind of music do you listen to?",small_talk,small_03
+"Do you have a favourite song?",small_talk,small_03
+"Do you ever listen to the radio?",small_talk,small_03
+"Have you had anything to eat today?",small_talk,small_04
+"What's your favourite food?",small_talk,small_04
+"Do you drink coffee or tea?",small_talk,small_04
+"Do you like cooking at all?",small_talk,small_04
+"Do you have any hobbies?",small_talk,small_05
+"What do you do in your free time?",small_talk,small_05
+"Do you play any sports?",small_talk,small_05
+"Do you ever take a day off?",small_talk,small_05
+"Tell me a joke.",small_talk,small_06
+"Do you have a sense of humour?",small_talk,small_06
+"Do you ever laugh?",small_talk,small_06
+"What's the funniest thing you've heard lately?",small_talk,small_06
+"Do you sleep well at night?",small_talk,small_07
+"Are you a morning person or a night person?",small_talk,small_07
+"Do you get tired like everyone else?",small_talk,small_07
+"Do you ever stay up late?",small_talk,small_07
+"What's your favourite colour?",small_talk,small_08
+"What's your favourite season?",small_talk,small_08
+"Do you prefer summer or winter?",small_talk,small_08
+"Which do you like better, cats or dogs?",small_talk,small_08
+"Do you have any pets?",small_talk,small_09
+"Did you ever have a dog growing up?",small_talk,small_09
+"Do you like animals?",small_talk,small_09
+"Have you ever had a pet?",small_talk,small_09
+"Do you read books in your spare time?",small_talk,small_10
+"What's the last book you read?",small_talk,small_10
+"Do you watch any movies?",small_talk,small_10
+"Do you enjoy films at all?",small_talk,small_10
+"Where did you grow up?",small_talk,small_11
+"Do you have any brothers or sisters?",small_talk,small_11
+"What was your school like?",small_talk,small_11
+"Did you have a nice childhood?",small_talk,small_11
+"Do you like travelling?",small_talk,small_12
+"What's the best place you've ever visited?",small_talk,small_12
+"Have you ever been to the sea?",small_talk,small_12
+"Do you enjoy long drives?",small_talk,small_12
+"Nice talking with you.",small_talk,small_13
+"It's been a pleasure chatting, Wesker.",small_talk,small_13
+"I enjoy our little conversation.",small_talk,small_13
+"This is actually a pleasant chat.",small_talk,small_13
+"Do you ever get lonely?",small_talk,small_14
+"Do you have any close friends?",small_talk,small_14
+"Do you ever miss anyone?",small_talk,small_14
+"Do you have someone you talk to?",small_talk,small_14
+"What's your idea of a perfect weekend?",small_talk,small_15
+"Do you ever just relax?",small_talk,small_15
+"What makes you happy, Wesker?",small_talk,small_15
+"Do you prefer a quiet life or a busy one?",small_talk,small_15

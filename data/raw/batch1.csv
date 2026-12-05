@@ -1,0 +1,181 @@
+text,intent,group
+"Give me a moment to think about this.",stalling,stall_01
+"I need a second to collect my thoughts.",stalling,stall_01
+"Hold on, let me think for a minute.",stalling,stall_01
+"Just let me think this through before I answer.",stalling,stall_01
+"Can we pause for a moment?",stalling,stall_02
+"Could we take a short break here?",stalling,stall_02
+"Let's stop for a second, please.",stalling,stall_02
+"Can we slow things down a little?",stalling,stall_02
+"Let me catch my breath first.",stalling,stall_03
+"I need to breathe for a second.",stalling,stall_03
+"Give me a minute to steady myself.",stalling,stall_03
+"Hang on, I'm still getting my breath back.",stalling,stall_03
+"Can you repeat the question? I wasn't following.",stalling,stall_04
+"Say that again, slowly this time.",stalling,stall_04
+"What was that? Run it by me once more.",stalling,stall_04
+"I missed that, could you go over it again?",stalling,stall_04
+"Can I sit down before we continue?",stalling,stall_05
+"Could I get a glass of water first?",stalling,stall_05
+"Let me sit for a moment, my legs are shaking.",stalling,stall_05
+"I'd like some water before I say anything else.",stalling,stall_05
+"I'm not ready to answer that yet.",stalling,stall_06
+"Ask me again in a few minutes.",stalling,stall_06
+"Can we come back to that later?",stalling,stall_06
+"I'd rather not answer right now, give me time.",stalling,stall_06
+"I'm still working out what to say.",stalling,stall_07
+"Let me figure out how to put this.",stalling,stall_07
+"I haven't decided how to answer yet.",stalling,stall_07
+"Give me a moment to find the right words.",stalling,stall_07
+"Well, uh, let me see here.",stalling,stall_08
+"Hmm, how do I even begin to answer that?",stalling,stall_08
+"Okay, okay, one second, one second.",stalling,stall_08
+"Wait, wait, wait, just a second.",stalling,stall_08
+"Don't rush me, I'm trying to think.",stalling,stall_09
+"You're going too fast for me.",stalling,stall_09
+"Slow down, I can't keep up.",stalling,stall_09
+"Easy, give me time to process this.",stalling,stall_09
+"No need to hurry, let me take my time.",stalling,stall_10
+"Can we not rush through this?",stalling,stall_10
+"Let me take this one step at a time.",stalling,stall_10
+"Let's go through this slowly, not all at once.",stalling,stall_10
+"Before I answer, I need to think about what you said.",stalling,stall_11
+"Let me mull that over for a bit.",stalling,stall_11
+"That's a lot to take in, give me a moment.",stalling,stall_11
+"Let me wrap my head around that first.",stalling,stall_11
+"My head is spinning, I need a moment.",stalling,stall_12
+"I can't think straight, give me a minute.",stalling,stall_12
+"Let me clear my head for a second.",stalling,stall_12
+"I'm dizzy, wait until it passes.",stalling,stall_12
+"Let me rest a minute before we go on.",stalling,stall_13
+"Can I have a short rest?",stalling,stall_13
+"I need to lie down for a bit, can this wait?",stalling,stall_13
+"Please, just a short rest and then we continue.",stalling,stall_13
+"Can this wait until later?",stalling,stall_14
+"Let's talk about this in a little while.",stalling,stall_14
+"I'll answer after I've had a moment alone.",stalling,stall_14
+"Can we postpone this conversation a bit?",stalling,stall_14
+"One moment, please.",stalling,stall_15
+"Just a sec.",stalling,stall_15
+"Bear with me for a moment.",stalling,stall_15
+"Wait a moment, I'm thinking.",stalling,stall_15
+"The BSAA is right outside this door.",bluffing,bluff_01
+"BSAA agents are already surrounding the building.",bluffing,bluff_01
+"The BSAA knows exactly where we are.",bluffing,bluff_01
+"A BSAA strike team is moments away from breaking in.",bluffing,bluff_01
+"This entire conversation is being broadcast live.",bluffing,bluff_02
+"My radio is on, and everyone can hear you.",bluffing,bluff_02
+"I've been recording everything you've said.",bluffing,bluff_02
+"The whole world is listening to us right now.",bluffing,bluff_02
+"Chris is already inside the facility.",bluffing,bluff_03
+"Chris Redfield is on his way up here.",bluffing,bluff_03
+"Chris knows your plan and he's coming for you.",bluffing,bluff_03
+"Chris tracked us down an hour ago.",bluffing,bluff_03
+"I've hidden the antidote where you'll never find it.",bluffing,bluff_04
+"I destroyed the virus samples before I came in.",bluffing,bluff_04
+"I stole the launch codes before you caught me.",bluffing,bluff_04
+"I already sabotaged your launch system.",bluffing,bluff_04
+"I've got fifty soldiers waiting on my signal.",bluffing,bluff_05
+"My team has the exits covered.",bluffing,bluff_05
+"Reinforcements arrive in two minutes.",bluffing,bluff_05
+"The whole squad is a floor below us.",bluffing,bluff_05
+"I know your secret weakness, Wesker.",bluffing,bluff_06
+"I know what Spencer really thought of you.",bluffing,bluff_06
+"I found your files and I've read all of it.",bluffing,bluff_06
+"I know who you answer to, and they're not happy.",bluffing,bluff_06
+"Your virus is already neutralised.",bluffing,bluff_07
+"The Uroboros samples were stolen last night.",bluffing,bluff_07
+"Your lab's been shut down for hours.",bluffing,bluff_07
+"Your plan has already failed, you just don't know it yet.",bluffing,bluff_07
+"I've got a dead man's switch tied to my heartbeat.",bluffing,bluff_08
+"A tracker on my jacket is pinging the BSAA right now.",bluffing,bluff_08
+"My watch is sending our location to headquarters.",bluffing,bluff_08
+"There's a bug in my pocket and the BSAA can hear everything.",bluffing,bluff_08
+"Your own men have turned against you.",bluffing,bluff_09
+"Your lieutenants already switched sides.",bluffing,bluff_09
+"Excella is working with us now.",bluffing,bluff_09
+"Half your soldiers have deserted.",bluffing,bluff_09
+"I'm a federal agent and you're under arrest.",bluffing,bluff_10
+"I'm actually armed and you didn't search me.",bluffing,bluff_10
+"The government has already approved the strike on this site.",bluffing,bluff_10
+"I'm working for someone far more powerful than you.",bluffing,bluff_10
+"You've been exposed to a toxin and don't have much time.",bluffing,bluff_11
+"That drink you gave me was laced, and it affects you too.",bluffing,bluff_11
+"The air in here is poisoned and you're breathing it too.",bluffing,bluff_11
+"The room is rigged and you're standing on the trigger.",bluffing,bluff_11
+"I've got a satellite locked on this room.",bluffing,bluff_12
+"There's a drone circling above the roof.",bluffing,bluff_12
+"I rigged the exits with explosives before coming in.",bluffing,bluff_12
+"Snipers have had you in their sights since we arrived.",bluffing,bluff_12
+"Birkin gave me the full research notes before he died.",bluffing,bluff_13
+"I've already worked out your password.",bluffing,bluff_13
+"I know the codes, I just won't say them yet.",bluffing,bluff_13
+"I copied your entire database on the way in.",bluffing,bluff_13
+"Your helicopter's been grounded by the BSAA.",bluffing,bluff_14
+"Your escape route has been blocked.",bluffing,bluff_14
+"The missile silo went offline ten minutes ago.",bluffing,bluff_14
+"The launch system won't even respond to you anymore.",bluffing,bluff_14
+"You'd better listen, my people already control the lab.",bluffing,bluff_15
+"The security cameras show us, and headquarters is watching.",bluffing,bluff_15
+"I traded your location to the BSAA an hour ago.",bluffing,bluff_15
+"Everything's been uploaded to the cloud, you can't delete it.",bluffing,bluff_15
+"I will kill you with my bare hands.",threatening,threat_01
+"One day I'm going to put a bullet in you.",threatening,threat_01
+"I swear I'll end you before this is over.",threatening,threat_01
+"You're a dead man, Wesker.",threatening,threat_01
+"I'll make you pay for everything you've done.",threatening,threat_02
+"You'll regret ever crossing me.",threatening,threat_02
+"I'm going to destroy everything you've built.",threatening,threat_02
+"I promise you, you'll suffer for this.",threatening,threat_02
+"I will hunt you to the ends of the earth.",threatening,threat_03
+"Wherever you run, I'll find you.",threatening,threat_03
+"I'm not stopping until you're in the ground.",threatening,threat_03
+"I'll follow you to hell if I have to.",threatening,threat_03
+"Launch that virus and I'll make sure you never see tomorrow.",threatening,threat_04
+"Touch me and I will make you suffer.",threatening,threat_04
+"If you hurt me, I'll come back and finish you.",threatening,threat_04
+"Harm one more person and I'll tear you apart.",threatening,threat_04
+"I'm going to break every bone in your body.",threatening,threat_05
+"Wait until I get my hands free, you'll beg for mercy.",threatening,threat_05
+"I'll rip that smug look off your face.",threatening,threat_05
+"Come closer and see what happens.",threatening,threat_05
+"I'll burn your lab to the ground.",threatening,threat_06
+"I'm going to wreck your entire operation.",threatening,threat_06
+"Your precious Uroboros goes in the fire when I'm done.",threatening,threat_06
+"I'll smash every last sample you own.",threatening,threat_06
+"I'll take everything from you.",threatening,threat_07
+"By the time I'm done, you'll have nothing left.",threatening,threat_07
+"I'll make sure the whole world learns what you are.",threatening,threat_07
+"I'll bring down your empire piece by piece.",threatening,threat_07
+"You will feel real pain before I'm through with you.",threatening,threat_08
+"I'll make your last moments miserable.",threatening,threat_08
+"You'll scream before this is done.",threatening,threat_08
+"I'm going to make you wish you'd never been born.",threatening,threat_08
+"This is the last mistake you'll ever make.",threatening,threat_09
+"Enjoy your final hours, because I'm ending you.",threatening,threat_09
+"Your days are numbered, I'll see to it.",threatening,threat_09
+"I'll be the last thing you ever see.",threatening,threat_09
+"Let me go now or I will hurt you.",threatening,threat_10
+"Back off, or I'll kill you where you stand.",threatening,threat_10
+"Open that door or I'll take you down.",threatening,threat_10
+"Step away from me or you'll regret it.",threatening,threat_10
+"I'll go after everyone you care about.",threatening,threat_11
+"I'll track down every one of your soldiers.",threatening,threat_11
+"I'm going to make your men pay for this.",threatening,threat_11
+"I'll bury every last one of your followers.",threatening,threat_11
+"I swear on my life you won't walk away from this.",threatening,threat_12
+"You won't live to see the sunrise, I promise.",threatening,threat_12
+"I will personally see you dead.",threatening,threat_12
+"I'll be the one who puts you down.",threatening,threat_12
+"I'll beat you senseless if you come near me.",threatening,threat_13
+"I'll crush your skull if you lay a hand on me.",threatening,threat_13
+"One wrong move and I'll gut you.",threatening,threat_13
+"I'll stab you the second you turn your back.",threatening,threat_13
+"Don't push me, or I'll make you regret it.",threatening,threat_14
+"Keep it up and I'll show you what I can do.",threatening,threat_14
+"Say that again and I'll put you through the wall.",threatening,threat_14
+"Try me, and you'll find out how this ends.",threatening,threat_14
+"I'm warning you, I'll bring this whole place down on you.",threatening,threat_15
+"I'll make sure you never leave this room alive.",threatening,threat_15
+"I'll end this war and you with it.",threatening,threat_15
+"I'll turn your own virus against you.",threatening,threat_15

@@ -1,0 +1,61 @@
+text,intent,group
+"Where are we?",other,other_01
+"What is this place?",other,other_01
+"Which building is this?",other,other_01
+"Is this some kind of lab?",other,other_01
+"How long do I have?",other,other_02
+"What time is it?",other,other_02
+"How many minutes are left?",other,other_02
+"How much time is left on the clock?",other,other_02
+"asdfghjkl",other,other_03
+"qwertyuiop zxcv",other,other_03
+"blorp flim zonk",other,other_03
+"hjkl jjjj kkk",other,other_03
+"???",other,other_04
+"...",other,other_04
+"!!!!!",other,other_04
+"--- ###",other,other_04
+"What's the capital of France?",other,other_05
+"How many planets are in the solar system?",other,other_05
+"Who wrote Hamlet?",other,other_05
+"What is two plus two?",other,other_05
+"Okay.",other,other_06
+"Yes.",other,other_06
+"I see.",other,other_06
+"Right.",other,other_06
+"Uroboros is a parasite.",other,other_07
+"Spencer founded Umbrella.",other,other_07
+"Chris is a member of the BSAA.",other,other_07
+"The virus was developed in a lab.",other,other_07
+"Is the door locked?",other,other_08
+"Is there a window in here?",other,other_08
+"Is it cold in here or is it just me?",other,other_08
+"What's that noise?",other,other_08
+"This chair is uncomfortable.",other,other_09
+"The lights in here are too bright.",other,other_09
+"It smells like chemicals in here.",other,other_09
+"The floor is freezing.",other,other_09
+"How do I play this?",other,other_10
+"What do I type here?",other,other_10
+"Is this a game?",other,other_10
+"How do I win?",other,other_10
+"I like turtles.",other,other_11
+"Bananas are yellow.",other,other_11
+"The sky is blue today.",other,other_11
+"Purple elephants dance on Tuesdays.",other,other_11
+"I need to buy groceries tomorrow.",other,other_12
+"My phone battery is low.",other,other_12
+"I forgot to feed my cat.",other,other_12
+"I have an exam next week.",other,other_12
+"12345",other,other_13
+"42",other,other_13
+"3.14159",other,other_13
+"007 100 200",other,other_13
+"How did I get here?",other,other_14
+"What am I doing in this chair?",other,other_14
+"Why can't I remember how I got here?",other,other_14
+"How long was I unconscious?",other,other_14
+"Whatever.",other,other_15
+"It is what it is.",other,other_15
+"I guess.",other,other_15
+"Maybe, who knows.",other,other_15
