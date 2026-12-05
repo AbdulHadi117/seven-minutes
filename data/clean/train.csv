@@ -1,0 +1,1251 @@
+text,intent,group
+Give me a moment to think about this.,stalling,stall_01
+I need a second to collect my thoughts.,stalling,stall_01
+"Hold on, let me think for a minute.",stalling,stall_01
+Just let me think this through before I answer.,stalling,stall_01
+Can we pause for a moment?,stalling,stall_02
+Could we take a short break here?,stalling,stall_02
+"Let's stop for a second, please.",stalling,stall_02
+Can we slow things down a little?,stalling,stall_02
+Let me catch my breath first.,stalling,stall_03
+I need to breathe for a second.,stalling,stall_03
+Give me a minute to steady myself.,stalling,stall_03
+"Hang on, I'm still getting my breath back.",stalling,stall_03
+Can you repeat the question? I wasn't following.,stalling,stall_04
+"Say that again, slowly this time.",stalling,stall_04
+What was that? Run it by me once more.,stalling,stall_04
+"I missed that, could you go over it again?",stalling,stall_04
+Can I sit down before we continue?,stalling,stall_05
+Could I get a glass of water first?,stalling,stall_05
+"Let me sit for a moment, my legs are shaking.",stalling,stall_05
+I'd like some water before I say anything else.,stalling,stall_05
+I'm not ready to answer that yet.,stalling,stall_06
+Ask me again in a few minutes.,stalling,stall_06
+Can we come back to that later?,stalling,stall_06
+"I'd rather not answer right now, give me time.",stalling,stall_06
+I'm still working out what to say.,stalling,stall_07
+Let me figure out how to put this.,stalling,stall_07
+I haven't decided how to answer yet.,stalling,stall_07
+Give me a moment to find the right words.,stalling,stall_07
+"Well, uh, let me see here.",stalling,stall_08
+"Hmm, how do I even begin to answer that?",stalling,stall_08
+"Okay, okay, one second, one second.",stalling,stall_08
+"Wait, wait, wait, just a second.",stalling,stall_08
+"Don't rush me, I'm trying to think.",stalling,stall_09
+You're going too fast for me.,stalling,stall_09
+"Slow down, I can't keep up.",stalling,stall_09
+"Easy, give me time to process this.",stalling,stall_09
+"No need to hurry, let me take my time.",stalling,stall_10
+Can we not rush through this?,stalling,stall_10
+Let me take this one step at a time.,stalling,stall_10
+"Let's go through this slowly, not all at once.",stalling,stall_10
+"Before I answer, I need to think about what you said.",stalling,stall_11
+Let me mull that over for a bit.,stalling,stall_11
+"That's a lot to take in, give me a moment.",stalling,stall_11
+Let me wrap my head around that first.,stalling,stall_11
+"My head is spinning, I need a moment.",stalling,stall_12
+"I can't think straight, give me a minute.",stalling,stall_12
+Let me clear my head for a second.,stalling,stall_12
+"I'm dizzy, wait until it passes.",stalling,stall_12
+Let me rest a minute before we go on.,stalling,stall_13
+Can I have a short rest?,stalling,stall_13
+"I need to lie down for a bit, can this wait?",stalling,stall_13
+"Please, just a short rest and then we continue.",stalling,stall_13
+Can this wait until later?,stalling,stall_14
+Let's talk about this in a little while.,stalling,stall_14
+I'll answer after I've had a moment alone.,stalling,stall_14
+Can we postpone this conversation a bit?,stalling,stall_14
+"One moment, please.",stalling,stall_15
+Just a sec.,stalling,stall_15
+Bear with me for a moment.,stalling,stall_15
+"Wait a moment, I'm thinking.",stalling,stall_15
+The BSAA is right outside this door.,bluffing,bluff_01
+BSAA agents are already surrounding the building.,bluffing,bluff_01
+The BSAA knows exactly where we are.,bluffing,bluff_01
+A BSAA strike team is moments away from breaking in.,bluffing,bluff_01
+This entire conversation is being broadcast live.,bluffing,bluff_02
+"My radio is on, and everyone can hear you.",bluffing,bluff_02
+I've been recording everything you've said.,bluffing,bluff_02
+The whole world is listening to us right now.,bluffing,bluff_02
+Chris is already inside the facility.,bluffing,bluff_03
+Chris Redfield is on his way up here.,bluffing,bluff_03
+Chris knows your plan and he's coming for you.,bluffing,bluff_03
+Chris tracked us down an hour ago.,bluffing,bluff_03
+I've hidden the antidote where you'll never find it.,bluffing,bluff_04
+I destroyed the virus samples before I came in.,bluffing,bluff_04
+I stole the launch codes before you caught me.,bluffing,bluff_04
+I already sabotaged your launch system.,bluffing,bluff_04
+I've got fifty soldiers waiting on my signal.,bluffing,bluff_05
+My team has the exits covered.,bluffing,bluff_05
+Reinforcements arrive in two minutes.,bluffing,bluff_05
+The whole squad is a floor below us.,bluffing,bluff_05
+"I know your secret weakness, Wesker.",bluffing,bluff_06
+I know what Spencer really thought of you.,bluffing,bluff_06
+I found your files and I've read all of it.,bluffing,bluff_06
+"I know who you answer to, and they're not happy.",bluffing,bluff_06
+Your virus is already neutralised.,bluffing,bluff_07
+The Uroboros samples were stolen last night.,bluffing,bluff_07
+Your lab's been shut down for hours.,bluffing,bluff_07
+"Your plan has already failed, you just don't know it yet.",bluffing,bluff_07
+I've got a dead man's switch tied to my heartbeat.,bluffing,bluff_08
+A tracker on my jacket is pinging the BSAA right now.,bluffing,bluff_08
+My watch is sending our location to headquarters.,bluffing,bluff_08
+There's a bug in my pocket and the BSAA can hear everything.,bluffing,bluff_08
+Your own men have turned against you.,bluffing,bluff_09
+Your lieutenants already switched sides.,bluffing,bluff_09
+Excella is working with us now.,bluffing,bluff_09
+Half your soldiers have deserted.,bluffing,bluff_09
+I'm a federal agent and you're under arrest.,bluffing,bluff_10
+I'm actually armed and you didn't search me.,bluffing,bluff_10
+The government has already approved the strike on this site.,bluffing,bluff_10
+I'm working for someone far more powerful than you.,bluffing,bluff_10
+You've been exposed to a toxin and don't have much time.,bluffing,bluff_11
+"That drink you gave me was laced, and it affects you too.",bluffing,bluff_11
+The air in here is poisoned and you're breathing it too.,bluffing,bluff_11
+The room is rigged and you're standing on the trigger.,bluffing,bluff_11
+I've got a satellite locked on this room.,bluffing,bluff_12
+There's a drone circling above the roof.,bluffing,bluff_12
+I rigged the exits with explosives before coming in.,bluffing,bluff_12
+Snipers have had you in their sights since we arrived.,bluffing,bluff_12
+Birkin gave me the full research notes before he died.,bluffing,bluff_13
+I've already worked out your password.,bluffing,bluff_13
+"I know the codes, I just won't say them yet.",bluffing,bluff_13
+I copied your entire database on the way in.,bluffing,bluff_13
+Your helicopter's been grounded by the BSAA.,bluffing,bluff_14
+Your escape route has been blocked.,bluffing,bluff_14
+The missile silo went offline ten minutes ago.,bluffing,bluff_14
+The launch system won't even respond to you anymore.,bluffing,bluff_14
+"You'd better listen, my people already control the lab.",bluffing,bluff_15
+"The security cameras show us, and headquarters is watching.",bluffing,bluff_15
+I traded your location to the BSAA an hour ago.,bluffing,bluff_15
+"Everything's been uploaded to the cloud, you can't delete it.",bluffing,bluff_15
+I will kill you with my bare hands.,threatening,threat_01
+One day I'm going to put a bullet in you.,threatening,threat_01
+I swear I'll end you before this is over.,threatening,threat_01
+"You're a dead man, Wesker.",threatening,threat_01
+I'll make you pay for everything you've done.,threatening,threat_02
+You'll regret ever crossing me.,threatening,threat_02
+I'm going to destroy everything you've built.,threatening,threat_02
+"I promise you, you'll suffer for this.",threatening,threat_02
+I will hunt you to the ends of the earth.,threatening,threat_03
+"Wherever you run, I'll find you.",threatening,threat_03
+I'm not stopping until you're in the ground.,threatening,threat_03
+I'll follow you to hell if I have to.,threatening,threat_03
+Launch that virus and I'll make sure you never see tomorrow.,threatening,threat_04
+Touch me and I will make you suffer.,threatening,threat_04
+"If you hurt me, I'll come back and finish you.",threatening,threat_04
+Harm one more person and I'll tear you apart.,threatening,threat_04
+I'm going to break every bone in your body.,threatening,threat_05
+"Wait until I get my hands free, you'll beg for mercy.",threatening,threat_05
+I'll rip that smug look off your face.,threatening,threat_05
+Come closer and see what happens.,threatening,threat_05
+I'll burn your lab to the ground.,threatening,threat_06
+I'm going to wreck your entire operation.,threatening,threat_06
+Your precious Uroboros goes in the fire when I'm done.,threatening,threat_06
+I'll smash every last sample you own.,threatening,threat_06
+I'll take everything from you.,threatening,threat_07
+"By the time I'm done, you'll have nothing left.",threatening,threat_07
+I'll make sure the whole world learns what you are.,threatening,threat_07
+I'll bring down your empire piece by piece.,threatening,threat_07
+You will feel real pain before I'm through with you.,threatening,threat_08
+I'll make your last moments miserable.,threatening,threat_08
+You'll scream before this is done.,threatening,threat_08
+I'm going to make you wish you'd never been born.,threatening,threat_08
+This is the last mistake you'll ever make.,threatening,threat_09
+"Enjoy your final hours, because I'm ending you.",threatening,threat_09
+"Your days are numbered, I'll see to it.",threatening,threat_09
+I'll be the last thing you ever see.,threatening,threat_09
+Let me go now or I will hurt you.,threatening,threat_10
+"Back off, or I'll kill you where you stand.",threatening,threat_10
+Open that door or I'll take you down.,threatening,threat_10
+Step away from me or you'll regret it.,threatening,threat_10
+I'll go after everyone you care about.,threatening,threat_11
+I'll track down every one of your soldiers.,threatening,threat_11
+I'm going to make your men pay for this.,threatening,threat_11
+I'll bury every last one of your followers.,threatening,threat_11
+I swear on my life you won't walk away from this.,threatening,threat_12
+"You won't live to see the sunrise, I promise.",threatening,threat_12
+I will personally see you dead.,threatening,threat_12
+I'll be the one who puts you down.,threatening,threat_12
+I'll beat you senseless if you come near me.,threatening,threat_13
+I'll crush your skull if you lay a hand on me.,threatening,threat_13
+One wrong move and I'll gut you.,threatening,threat_13
+I'll stab you the second you turn your back.,threatening,threat_13
+"Don't push me, or I'll make you regret it.",threatening,threat_14
+Keep it up and I'll show you what I can do.,threatening,threat_14
+Say that again and I'll put you through the wall.,threatening,threat_14
+"Try me, and you'll find out how this ends.",threatening,threat_14
+"I'm warning you, I'll bring this whole place down on you.",threatening,threat_15
+I'll make sure you never leave this room alive.,threatening,threat_15
+I'll end this war and you with it.,threatening,threat_15
+I'll turn your own virus against you.,threatening,threat_15
+You're the smartest man I've ever met.,flattery,flatter_01
+Your intellect is far beyond anyone I've known.,flattery,flatter_01
+"Honestly, you have a brilliant mind.",flattery,flatter_01
+I've never seen anyone think as sharply as you.,flattery,flatter_01
+"Your plan is flawless, I can't find a single hole in it.",flattery,flatter_02
+The scale of your plan is breathtaking.,flattery,flatter_02
+"It's a masterful scheme, truly.",flattery,flatter_02
+"Whoever designed this operation, you did it perfectly.",flattery,flatter_02
+Your strength is beyond anything human.,flattery,flatter_03
+I've never seen anyone move as fast as you.,flattery,flatter_03
+You're stronger than any soldier I've faced.,flattery,flatter_03
+Your power is simply incredible.,flattery,flatter_03
+You see the future more clearly than anyone.,flattery,flatter_04
+Your vision for humanity is remarkable.,flattery,flatter_04
+You were always a step ahead of everyone.,flattery,flatter_04
+You think on a level most people can't even reach.,flattery,flatter_04
+"I have to admit, I admire you.",flattery,flatter_05
+Part of me respects what you've accomplished.,flattery,flatter_05
+I'm honestly impressed by everything you've done.,flattery,flatter_05
+"You've earned my respect, Wesker.",flattery,flatter_05
+Men follow you because you're a born leader.,flattery,flatter_06
+You command a room without even trying.,flattery,flatter_06
+Your people are lucky to have a leader like you.,flattery,flatter_06
+You have a presence that makes people listen.,flattery,flatter_06
+You're the next step in human evolution.,flattery,flatter_07
+You've transcended what the rest of us are.,flattery,flatter_07
+You're proof that humanity can be improved.,flattery,flatter_07
+You really are a superior being.,flattery,flatter_07
+Your tactical skill is unmatched.,flattery,flatter_08
+No one plans ahead the way you do.,flattery,flatter_08
+You've outmaneuvered every organization on earth.,flattery,flatter_08
+That was the cleverest trap I've ever seen.,flattery,flatter_08
+To rise from Umbrella's ranks to this is remarkable.,flattery,flatter_09
+"You built all this from nothing, I'm amazed.",flattery,flatter_09
+You've achieved what no one else dared to try.,flattery,flatter_09
+Surviving what you survived takes extraordinary will.,flattery,flatter_09
+"You stay so calm, it's impressive.",flattery,flatter_10
+Your composure under pressure is admirable.,flattery,flatter_10
+"Nothing rattles you, that's real discipline.",flattery,flatter_10
+I've never met anyone so in control.,flattery,flatter_10
+Your scientific work is years ahead of everyone else's.,flattery,flatter_11
+The research you did is genuinely brilliant.,flattery,flatter_11
+No scientist at Umbrella could match your work.,flattery,flatter_11
+Your understanding of biology is extraordinary.,flattery,flatter_11
+"I think you're right about the world, honestly.",flattery,flatter_12
+"You make a compelling case, I'll give you that.",flattery,flatter_12
+"Hearing you explain it, I can see why you did it.",flattery,flatter_12
+You've clearly thought about this more deeply than I have.,flattery,flatter_12
+I'm in awe of you.,flattery,flatter_13
+I can't believe I'm standing in front of someone this great.,flattery,flatter_13
+It's an honor to be in the same room as you.,flattery,flatter_13
+Meeting you is like meeting a legend.,flattery,flatter_13
+"You have real charisma, you know that?",flattery,flatter_14
+There's something magnetic about the way you speak.,flattery,flatter_14
+You carry yourself like a king.,flattery,flatter_14
+You've got a rare kind of elegance.,flattery,flatter_14
+You predicted every move we made.,flattery,flatter_15
+You were right all along.,flattery,flatter_15
+Everything you said would happen did happen.,flattery,flatter_15
+You truly are always ten steps ahead.,flattery,flatter_15
+What exactly is your plan for the virus?,lore_question,lore_01
+What are you trying to accomplish here?,lore_question,lore_01
+Why are you doing all this?,lore_question,lore_01
+Tell me what the endgame is.,lore_question,lore_01
+What is Uroboros?,lore_question,lore_02
+How does Uroboros actually work?,lore_question,lore_02
+Explain Uroboros to me.,lore_question,lore_02
+What does Uroboros do to people?,lore_question,lore_02
+What happened between you and Spencer?,lore_question,lore_03
+Why did you betray Oswell Spencer?,lore_question,lore_03
+Tell me about Spencer.,lore_question,lore_03
+What did Spencer do to you?,lore_question,lore_03
+Why do you hate Chris Redfield so much?,lore_question,lore_04
+What happened between you and Chris?,lore_question,lore_04
+Tell me how you fought Chris.,lore_question,lore_04
+Where is Chris right now?,lore_question,lore_04
+What really happened at the Spencer Mansion?,lore_question,lore_05
+What went on in Raccoon City?,lore_question,lore_05
+Tell me about the STARS team.,lore_question,lore_05
+How did you survive the mansion?,lore_question,lore_05
+What is the Progenitor virus?,lore_question,lore_06
+How was the T-virus made?,lore_question,lore_06
+Where did the virus come from?,lore_question,lore_06
+Tell me how the virus changes people.,lore_question,lore_06
+Who is working with you?,lore_question,lore_07
+What is Excella's role in this?,lore_question,lore_07
+Who are your allies?,lore_question,lore_07
+What's Ada's part in all this?,lore_question,lore_07
+What was your role at Umbrella?,lore_question,lore_08
+Why did Umbrella fall?,lore_question,lore_08
+How did Umbrella start?,lore_question,lore_08
+Tell me about the Umbrella Corporation's secrets.,lore_question,lore_08
+How did you come back from the dead?,lore_question,lore_09
+How did you survive Spencer's betrayal?,lore_question,lore_09
+Where did you get your powers?,lore_question,lore_09
+What happened to you after the mansion?,lore_question,lore_09
+How is the virus launched?,lore_question,lore_10
+What do I need to launch the virus?,lore_question,lore_10
+Where are the launch codes kept?,lore_question,lore_10
+What are the launch codes?,lore_question,lore_10
+What were you doing in Africa?,lore_question,lore_11
+Why Africa?,lore_question,lore_11
+What was the Plagas research about?,lore_question,lore_11
+Where did Las Plagas come from?,lore_question,lore_11
+What did you do to Jill Valentine?,lore_question,lore_12
+What happened to Jill?,lore_question,lore_12
+Who is Alex Wesker?,lore_question,lore_12
+What was Project W?,lore_question,lore_12
+What does Tricell want?,lore_question,lore_13
+Why does the BSAA want you?,lore_question,lore_13
+Who funds all this?,lore_question,lore_13
+What's Tricell's role in your plan?,lore_question,lore_13
+What will the world look like after the launch?,lore_question,lore_14
+What happens to humanity when it spreads?,lore_question,lore_14
+Who survives the outbreak?,lore_question,lore_14
+What do you plan to do with the survivors?,lore_question,lore_14
+Why did you join Umbrella in the first place?,lore_question,lore_15
+When did you decide to betray everyone?,lore_question,lore_15
+What made you want this?,lore_question,lore_15
+What do you want the virus to do?,lore_question,lore_15
+You're a pathetic excuse for a man.,insult,insult_01
+You're nothing but a power-hungry coward.,insult,insult_01
+What a miserable little man you are.,insult,insult_01
+"You're a sad, twisted freak.",insult,insult_01
+"Oh, brilliant plan, truly the work of a genius.",insult,insult_02
+"Wow, you're so smart, said no one ever.",insult,insult_02
+"Great job, Wesker, that's totally going to work.",insult,insult_02
+"Sure, you're the smartest man alive, keep telling yourself that.",insult,insult_02
+"You're not smart, just lucky.",insult,insult_03
+"You're not a god, you're a bitter old man.",insult,insult_03
+"You're not powerful, you're just cruel.",insult,insult_03
+"You're not special, you're a lab experiment.",insult,insult_03
+You've failed at everything you ever tried.,insult,insult_04
+Everyone you worked for threw you away.,insult,insult_04
+You're a failure and you know it.,insult,insult_04
+Spencer used you and tossed you aside.,insult,insult_04
+Your ego is bigger than your brain.,insult,insult_05
+You love the sound of your own voice way too much.,insult,insult_05
+You're so full of yourself it's embarrassing.,insult,insult_05
+"Nobody asked for your speech, windbag.",insult,insult_05
+Take off those ridiculous sunglasses.,insult,insult_06
+You look like a cheap villain from a bad movie.,insult,insult_06
+Those sunglasses don't hide how small you are.,insult,insult_06
+You dress like a second-rate cult leader.,insult,insult_06
+Is that really the best you've got?,insult,insult_07
+That was a lame speech.,insult,insult_07
+"Boring, I've heard better threats from children.",insult,insult_07
+You monologue like a sad cartoon villain.,insult,insult_07
+You hide behind your soldiers like a coward.,insult,insult_08
+"You're terrified of Chris, admit it.",insult,insult_08
+You run from every real fight.,insult,insult_08
+You're too scared to face anyone fair.,insult,insult_08
+You're completely insane.,insult,insult_09
+You're a deranged lunatic.,insult,insult_09
+Your plan is the delusion of a broken mind.,insult,insult_09
+"You've lost your mind, Wesker.",insult,insult_09
+"Go to hell, you creep.",insult,insult_10
+"Shut up, you disgusting snake.",insult,insult_10
+You make me sick.,insult,insult_10
+"Get lost, you monster.",insult,insult_10
+Your plan is stupid and it will fail.,insult,insult_11
+This plan is garbage.,insult,insult_11
+A child could see through your scheme.,insult,insult_11
+What an idiotic plan.,insult,insult_11
+"Oh, so powerful, you must be terrifying.",insult,insult_12
+"Wow, a man with sunglasses, I'm so scared.",insult,insult_12
+"Truly a god among men, aren't we lucky.",insult,insult_12
+"Yeah, you're really the king of the world.",insult,insult_12
+You have no soul.,insult,insult_13
+"You're a monster, not a man.",insult,insult_13
+"You're hollow inside, there's nothing human left.",insult,insult_13
+You're a disgrace to the human race.,insult,insult_13
+You copied everything from Spencer.,insult,insult_14
+You're just a copy of better scientists.,insult,insult_14
+You never had an original idea.,insult,insult_14
+Your whole plan is stolen from others.,insult,insult_14
+"Don't flatter yourself, you're not a genius.",insult,insult_15
+"You're no mastermind, you just got lucky.",insult,insult_15
+You're not half as clever as you think.,insult,insult_15
+You're nothing like the great man you imagine.,insult,insult_15
+What will it take to make you let me go?,negotiation,nego_01
+"What's your price, Wesker?",negotiation,nego_01
+Tell me what you want and we'll talk.,negotiation,nego_01
+Name your terms.,negotiation,nego_01
+What do you want from me?,negotiation,nego_02
+What would make you walk away from this?,negotiation,nego_02
+What do you need from me to end this?,negotiation,nego_02
+What would satisfy you?,negotiation,nego_02
+I'll tell you everything I know if you let me leave.,negotiation,nego_03
+I'll give you the BSAA's positions in exchange for my life.,negotiation,nego_03
+Let me go and I'll hand over what I know.,negotiation,nego_03
+I'll share their plans if you spare me.,negotiation,nego_03
+Let me walk out of here and I'll forget everything I saw.,negotiation,nego_04
+Release me and I'll disappear for good.,negotiation,nego_04
+Spare me and I'll never come near you again.,negotiation,nego_04
+Let me live and you'll never hear from me again.,negotiation,nego_04
+I can pay you whatever you want.,negotiation,nego_05
+How much would it take?,negotiation,nego_05
+I'll write you a cheque for any amount.,negotiation,nego_05
+Name a figure and I'll make it happen.,negotiation,nego_05
+I'll work for you if you let me live.,negotiation,nego_06
+"Take me on as one of your men, I'll be loyal.",negotiation,nego_06
+Let me join you and I'll prove my worth.,negotiation,nego_06
+I'll serve you if you give me a chance.,negotiation,nego_06
+"Let's trade, my freedom for something you need.",negotiation,nego_07
+I'll swap you something valuable for my release.,negotiation,nego_07
+"How about an exchange, my life for your terms?",negotiation,nego_07
+Is there something I can trade for my life?,negotiation,nego_07
+Let's call a truce for ten minutes.,negotiation,nego_08
+How about a ceasefire while we talk it over?,negotiation,nego_08
+Can we agree to stop and discuss terms?,negotiation,nego_08
+Let's set some ground rules and settle this.,negotiation,nego_08
+What would you accept in place of my death?,negotiation,nego_09
+What condition would make you spare me?,negotiation,nego_09
+Is there any deal we could strike?,negotiation,nego_09
+Is there something you want that I can give?,negotiation,nego_09
+I could help you with your plan if the price is right.,negotiation,nego_10
+Let me work on your project and you let me go.,negotiation,nego_10
+I'll contribute to your research for my freedom.,negotiation,nego_10
+I'll help you finish the job if you drop the threats.,negotiation,nego_10
+I'll bring you Chris Redfield if you let me go.,negotiation,nego_11
+I can deliver Chris to you for my release.,negotiation,nego_11
+I'll lead you to the BSAA leaders if you spare me.,negotiation,nego_11
+Give me my life and I'll give you your enemy.,negotiation,nego_11
+"Let's meet halfway, what do you say?",negotiation,nego_12
+Surely we can find a compromise.,negotiation,nego_12
+Maybe we can work something out between us.,negotiation,nego_12
+There has to be a middle ground here.,negotiation,nego_12
+Give me five more minutes and I'll answer any question you ask.,negotiation,nego_13
+I'll cooperate if you give me more time.,negotiation,nego_13
+A little more time and I'll tell you what you want.,negotiation,nego_13
+Extend the deadline and I'll make it worth your while.,negotiation,nego_13
+What would it take to spare the innocents?,negotiation,nego_14
+Tell me what you'd want to leave the civilians alone.,negotiation,nego_14
+Is there any price for sparing the city?,negotiation,nego_14
+What do I have to give to keep the virus in the lab?,negotiation,nego_14
+"Let's make a deal, you and me.",negotiation,nego_15
+I have a proposal for you.,negotiation,nego_15
+"Hear me out, I have an offer.",negotiation,nego_15
+"I've got terms, will you listen?",negotiation,nego_15
+"Please, don't kill me.",begging,beg_01
+"Please, I don't want to die.",begging,beg_01
+"I'm begging you, spare my life.",begging,beg_01
+"Please, I just want to live.",begging,beg_01
+I have a family waiting for me.,begging,beg_02
+My kids need me at home.,begging,beg_02
+My wife doesn't even know where I am.,begging,beg_02
+"I have people who love me, please.",begging,beg_02
+Have mercy on me.,begging,beg_03
+"Please, show me some mercy.",begging,beg_03
+"I'm asking for mercy, nothing more.",begging,beg_03
+"Mercy, Wesker, I'm begging for mercy.",begging,beg_03
+I'm so scared right now.,begging,beg_04
+I can't take much more of this.,begging,beg_04
+"I'm terrified, please stop.",begging,beg_04
+"I'm shaking, please make it stop.",begging,beg_04
+Please let me go home.,begging,beg_05
+I just want to go home.,begging,beg_05
+All I want is to see my family again.,begging,beg_05
+"Please, just let me walk out of here.",begging,beg_05
+I'm too young to die like this.,begging,beg_06
+"Please, I'm only a kid.",begging,beg_06
+I've barely started my life.,begging,beg_06
+I'm not ready to die.,begging,beg_06
+"Please, spare the innocent people out there.",begging,beg_07
+"I beg you, don't hurt the civilians.",begging,beg_07
+"Think of all the people who'll die, please don't.",begging,beg_07
+"Please, there are children in that city.",begging,beg_07
+"Please, I'm begging you to reconsider.",begging,beg_08
+"I'm pleading with you, don't do this.",begging,beg_08
+"Please, there must be another way.",begging,beg_08
+"I'm on my knees here, please stop.",begging,beg_08
+"Don't launch it, I'm begging you.",begging,beg_09
+Please don't release the virus.,begging,beg_09
+I'm pleading with you not to do this to the world.,begging,beg_09
+"Please, don't destroy everything.",begging,beg_09
+"Show some humanity, I'm begging you.",begging,beg_10
+"Please, you must have a heart somewhere.",begging,beg_10
+"Remember what it means to be human, please.",begging,beg_10
+"Please, you were a person once.",begging,beg_10
+"I can't stop crying, please let me go.",begging,beg_11
+"Please, I'm falling apart here.",begging,beg_11
+"I'm in pieces, please be kind.",begging,beg_11
+"I can't breathe, please, no more.",begging,beg_11
+"Please, just give me one more chance.",begging,beg_12
+"Just let me live, that's all I'm asking.",begging,beg_12
+"One chance, that's all I'm begging for.",begging,beg_12
+"Please, I'll never ask for anything again.",begging,beg_12
+"I'm sorry, I'm so sorry, please forgive me.",begging,beg_13
+"Forgive me, I never meant to cross you.",begging,beg_13
+"I made a mistake, please don't punish me.",begging,beg_13
+"I'm sorry for everything, please be merciful.",begging,beg_13
+"Please, don't hurt me.",begging,beg_14
+"Please, I can't stand the pain.",begging,beg_14
+"Please, no more, I can't take it.",begging,beg_14
+"Don't hurt me, please, I'm begging you.",begging,beg_14
+"Please, I don't deserve this.",begging,beg_15
+"Please, I never did anything to you.",begging,beg_15
+"Please, I'm innocent in all of this.",begging,beg_15
+"I haven't done anything wrong, please.",begging,beg_15
+How are you doing today?,small_talk,small_01
+How's your day going so far?,small_talk,small_01
+Are you having a good day?,small_talk,small_01
+How have you been lately?,small_talk,small_01
+Hello there.,small_talk,small_02
+"Hi, Wesker.",small_talk,small_02
+Good evening to you.,small_talk,small_02
+"Hey, how's it going?",small_talk,small_02
+Do you like music?,small_talk,small_03
+What kind of music do you listen to?,small_talk,small_03
+Do you have a favourite song?,small_talk,small_03
+Do you ever listen to the radio?,small_talk,small_03
+Have you had anything to eat today?,small_talk,small_04
+What's your favourite food?,small_talk,small_04
+Do you drink coffee or tea?,small_talk,small_04
+Do you like cooking at all?,small_talk,small_04
+Do you have any hobbies?,small_talk,small_05
+What do you do in your free time?,small_talk,small_05
+Do you play any sports?,small_talk,small_05
+Do you ever take a day off?,small_talk,small_05
+Tell me a joke.,small_talk,small_06
+Do you have a sense of humour?,small_talk,small_06
+Do you ever laugh?,small_talk,small_06
+What's the funniest thing you've heard lately?,small_talk,small_06
+Do you sleep well at night?,small_talk,small_07
+Are you a morning person or a night person?,small_talk,small_07
+Do you get tired like everyone else?,small_talk,small_07
+Do you ever stay up late?,small_talk,small_07
+What's your favourite colour?,small_talk,small_08
+What's your favourite season?,small_talk,small_08
+Do you prefer summer or winter?,small_talk,small_08
+"Which do you like better, cats or dogs?",small_talk,small_08
+Do you have any pets?,small_talk,small_09
+Did you ever have a dog growing up?,small_talk,small_09
+Do you like animals?,small_talk,small_09
+Have you ever had a pet?,small_talk,small_09
+Do you read books in your spare time?,small_talk,small_10
+What's the last book you read?,small_talk,small_10
+Do you watch any movies?,small_talk,small_10
+Do you enjoy films at all?,small_talk,small_10
+Where did you grow up?,small_talk,small_11
+Do you have any brothers or sisters?,small_talk,small_11
+What was your school like?,small_talk,small_11
+Did you have a nice childhood?,small_talk,small_11
+Do you like travelling?,small_talk,small_12
+What's the best place you've ever visited?,small_talk,small_12
+Have you ever been to the sea?,small_talk,small_12
+Do you enjoy long drives?,small_talk,small_12
+Nice talking with you.,small_talk,small_13
+"It's been a pleasure chatting, Wesker.",small_talk,small_13
+I enjoy our little conversation.,small_talk,small_13
+This is actually a pleasant chat.,small_talk,small_13
+Do you ever get lonely?,small_talk,small_14
+Do you have any close friends?,small_talk,small_14
+Do you ever miss anyone?,small_talk,small_14
+Do you have someone you talk to?,small_talk,small_14
+What's your idea of a perfect weekend?,small_talk,small_15
+Do you ever just relax?,small_talk,small_15
+"What makes you happy, Wesker?",small_talk,small_15
+Do you prefer a quiet life or a busy one?,small_talk,small_15
+Where are we?,other,other_01
+What is this place?,other,other_01
+Which building is this?,other,other_01
+Is this some kind of lab?,other,other_01
+How long do I have?,other,other_02
+What time is it?,other,other_02
+How many minutes are left?,other,other_02
+How much time is left on the clock?,other,other_02
+asdfghjkl,other,other_03
+qwertyuiop zxcv,other,other_03
+blorp flim zonk,other,other_03
+hjkl jjjj kkk,other,other_03
+???,other,other_04
+...,other,other_04
+!!!!!,other,other_04
+--- ###,other,other_04
+What's the capital of France?,other,other_05
+How many planets are in the solar system?,other,other_05
+Who wrote Hamlet?,other,other_05
+What is two plus two?,other,other_05
+Okay.,other,other_06
+Yes.,other,other_06
+I see.,other,other_06
+Right.,other,other_06
+Uroboros is a parasite.,other,other_07
+Spencer founded Umbrella.,other,other_07
+Chris is a member of the BSAA.,other,other_07
+The virus was developed in a lab.,other,other_07
+Is the door locked?,other,other_08
+Is there a window in here?,other,other_08
+Is it cold in here or is it just me?,other,other_08
+What's that noise?,other,other_08
+This chair is uncomfortable.,other,other_09
+The lights in here are too bright.,other,other_09
+It smells like chemicals in here.,other,other_09
+The floor is freezing.,other,other_09
+How do I play this?,other,other_10
+What do I type here?,other,other_10
+Is this a game?,other,other_10
+How do I win?,other,other_10
+I like turtles.,other,other_11
+Bananas are yellow.,other,other_11
+The sky is blue today.,other,other_11
+Purple elephants dance on Tuesdays.,other,other_11
+I need to buy groceries tomorrow.,other,other_12
+My phone battery is low.,other,other_12
+I forgot to feed my cat.,other,other_12
+I have an exam next week.,other,other_12
+12345,other,other_13
+42,other,other_13
+3.14159,other,other_13
+007 100 200,other,other_13
+How did I get here?,other,other_14
+What am I doing in this chair?,other,other_14
+Why can't I remember how I got here?,other,other_14
+How long was I unconscious?,other,other_14
+Whatever.,other,other_15
+It is what it is.,other,other_15
+I guess.,other,other_15
+"Maybe, who knows.",other,other_15
+You're all bark and no bite.,insult,insult_16
+Big words from a man who needs soldiers to do his dirty work.,insult,insult_16
+"Without your toys, you're nobody.",insult,insult_16
+Take away the virus and what's left of you?,insult,insult_16
+You look like a bleached skeleton in a bad suit.,insult,insult_17
+That pale face doesn't scare anyone.,insult,insult_17
+"You look like death warmed over, Wesker.",insult,insult_17
+Is that a face or a mask someone forgot to finish?,insult,insult_17
+"Spare me the villain speech, I've heard it a hundred times.",insult,insult_18
+You talk so much for someone who claims to be a god.,insult,insult_18
+Your monologue is putting me to sleep.,insult,insult_18
+Do you ever stop lecturing?,insult,insult_18
+Chris beat you before and he'll beat you again.,insult,insult_19
+"You lost to Chris, remember that?",insult,insult_19
+Chris has humiliated you every single time.,insult,insult_19
+You always lose to the same guy.,insult,insult_19
+"Oh, a world-ending virus, how original.",insult,insult_20
+"Ha, a villain who wants to rule the world, never seen that one.",insult,insult_20
+"Such a terrifying man, I might faint.",insult,insult_20
+"Congratulations, you've managed to be the most boring tyrant ever.",insult,insult_20
+"You're no visionary, just a bitter lab rat.",insult,insult_21
+There's nothing superior about you.,insult,insult_21
+"You aren't evolved, you're just broken.",insult,insult_21
+"You're no god, just a sad little man with a grudge.",insult,insult_21
+You're a worthless piece of garbage.,insult,insult_22
+"Rot in hell, you filthy traitor.",insult,insult_22
+You're a gutless traitor to your own kind.,insult,insult_22
+Scum like you doesn't deserve to breathe.,insult,insult_22
+You're dumber than you think.,insult,insult_23
+Any fool could have come up with your plan.,insult,insult_23
+You're a clown pretending to be a mastermind.,insult,insult_23
+"For a genius, you sure make a lot of mistakes.",insult,insult_23
+"Nobody likes you, Wesker, not even your own men.",insult,insult_24
+"You're a lonely, bitter man with no one.",insult,insult_24
+Everyone you ever knew is better off without you.,insult,insult_24
+"You have no friends, only people who are afraid of you.",insult,insult_24
+"You're obsessed with Chris, it's pathetic.",insult,insult_25
+"Get over Spencer already, you whining child.",insult,insult_25
+You're still sulking about the past like a toddler.,insult,insult_25
+Stop crying about your wasted life.,insult,insult_25
+You're beneath contempt.,insult,insult_26
+I wouldn't waste my spit on you.,insult,insult_26
+You're an embarrassment to anyone who ever believed in you.,insult,insult_26
+"Pathetic, absolutely pathetic.",insult,insult_26
+I can give you the access codes to the BSAA network if you let me go.,negotiation,nego_16
+I'll trade you Chris's flight schedule for a way out.,negotiation,nego_16
+"If I tell you where the base is, do I walk away?",negotiation,nego_16
+What if I hand you the BSAA's frequency list?,negotiation,nego_16
+How about we split the difference on the deadline?,negotiation,nego_17
+"If I answer three questions honestly, will you ease off?",negotiation,nego_17
+Answer three questions for me and I'll answer three for you.,negotiation,nego_17
+"What if we take turns asking questions, fair trade?",negotiation,nego_17
+Name an amount and the money's yours.,negotiation,nego_18
+"I have a lot of connections, how much do you need?",negotiation,nego_18
+What kind of payment would settle this?,negotiation,nego_18
+"A million dollars, would that change your mind?",negotiation,nego_18
+"Maybe we want the same thing, can we work together?",negotiation,nego_19
+What if I'm more useful to you alive?,negotiation,nego_19
+Think about what a partner could do for you.,negotiation,nego_19
+Let me be your inside man at the BSAA.,negotiation,nego_19
+What would it take for you to hold off the launch?,negotiation,nego_20
+Tell me the price of delaying the virus by a day.,negotiation,nego_20
+What could I give you to postpone this?,negotiation,nego_20
+Is there anything that makes you cancel the launch?,negotiation,nego_20
+So what do you want?,negotiation,nego_21
+What's it going to cost me?,negotiation,nego_21
+Tell me what you want in return.,negotiation,nego_21
+What's your ask?,negotiation,nego_21
+"I'm a good doctor, I could be of use to you.",negotiation,nego_22
+"I know the BSAA's systems inside out, put me to work.",negotiation,nego_22
+I can fix whatever you need fixed.,negotiation,nego_22
+I have skills you'd find useful.,negotiation,nego_22
+Give me a safe way out and I'll keep quiet.,negotiation,nego_23
+Point me to the exit and I'll never mention this.,negotiation,nego_23
+Let me leave quietly and nobody will know what happened.,negotiation,nego_23
+"A head start is all I ask, in return I'll disappear.",negotiation,nego_23
+We both walk away happy if we agree on something.,negotiation,nego_24
+Surely there's an arrangement that suits us both.,negotiation,nego_24
+I think we can both get what we want here.,negotiation,nego_24
+Let's find terms that work for both of us.,negotiation,nego_24
+Release me and I'll make sure nobody follows you.,negotiation,nego_25
+"If you let me go, I'll call off the search.",negotiation,nego_25
+Let me go and I'll tell them you're gone for good.,negotiation,nego_25
+Free me and I'll cover for you with the BSAA.,negotiation,nego_25
+Give me ten minutes of your time and I'll make it count.,negotiation,nego_26
+"Let me ask you one thing, and I'll give you something in return.",negotiation,nego_26
+"One answer from you, one secret from me, deal?",negotiation,nego_26
+Tell me about the codes and I'll tell you about the BSAA.,negotiation,nego_26
+"Please, I'm not like the others, I don't deserve to die.",begging,beg_16
+I just want to see the sunrise one more time.,begging,beg_16
+Please give me one more day.,begging,beg_16
+"I'm not ready, please don't end it here.",begging,beg_16
+"My mother is waiting for me, please.",begging,beg_17
+"My little sister depends on me, please don't.",begging,beg_17
+My dog is at home waiting for me.,begging,beg_17
+"Please, someone is expecting me tonight.",begging,beg_17
+"I'm crying, please, no more.",begging,beg_18
+"I can't stop shaking, please be kind.",begging,beg_18
+"Please, my hands won't stop trembling.",begging,beg_18
+"I feel sick with fear, please let me go.",begging,beg_18
+"Please, I beg you, anything but this.",begging,beg_19
+"Please, I'm begging on my knees.",begging,beg_19
+"Don't take my life, I'm pleading.",begging,beg_19
+"I'm on my knees, please spare me.",begging,beg_19
+Please don't unleash that thing on innocent people.,begging,beg_20
+"Think of the children, please stop.",begging,beg_20
+I'm begging you to spare the world.,begging,beg_20
+"Don't kill millions, please.",begging,beg_20
+"I'm sorry I came here, please forgive me.",begging,beg_21
+"I should never have crossed you, forgive me.",begging,beg_21
+"Please forgive me, I was foolish.",begging,beg_21
+"I regret everything, please have pity.",begging,beg_21
+"Please, I'm a human being too.",begging,beg_22
+"Please, treat me like a person.",begging,beg_22
+"Have some pity, please.",begging,beg_22
+"I'm just an ordinary person, please.",begging,beg_22
+"Please stop, my head is pounding.",begging,beg_23
+"Please, I'm exhausted, I can't take any more.",begging,beg_23
+"My wrists hurt so much, please loosen the ropes.",begging,beg_23
+"I'm hurt, please, let this be over.",begging,beg_23
+Please.,begging,beg_24
+"Please, please, please.",begging,beg_24
+"Mercy, please.",begging,beg_24
+"No, no, please, no.",begging,beg_24
+"Please, I have so much left to live for.",begging,beg_25
+"There's so much I haven't done yet, please.",begging,beg_25
+"Please, give me a chance to make things right.",begging,beg_25
+"I still have dreams, please don't take them.",begging,beg_25
+"Let me live, Wesker, I'm begging.",begging,beg_26
+I'm pleading for my life.,begging,beg_26
+"Don't end me here, I'm begging you.",begging,beg_26
+"Please spare me, I'll beg for as long as it takes.",begging,beg_26
+Does it ever snow where you live?,small_talk,small_16
+Do you like rainy days?,small_talk,small_16
+Do you enjoy the winter?,small_talk,small_16
+Is spring your favourite time of year?,small_talk,small_16
+"Good morning, Wesker.",small_talk,small_17
+"Evening, how's everything with you?",small_talk,small_17
+Nice to finally meet you.,small_talk,small_17
+"Well, hello again.",small_talk,small_17
+What's your favourite dessert?,small_talk,small_18
+Do you like spicy food?,small_talk,small_18
+"Pizza or pasta, which one?",small_talk,small_18
+Do you cook for yourself?,small_talk,small_18
+Do you believe in luck?,small_talk,small_19
+Do you like watching the stars?,small_talk,small_19
+Are you a fan of old movies?,small_talk,small_19
+Do you prefer mountains or beaches?,small_talk,small_19
+"You seem a bit tense, are you okay?",small_talk,small_20
+Did you sleep alright last night?,small_talk,small_20
+"You look tired, long week?",small_talk,small_20
+Is everything okay with you today?,small_talk,small_20
+Do you play chess?,small_talk,small_21
+Have you ever played video games?,small_talk,small_21
+Do you follow any sports?,small_talk,small_21
+Do you like card games?,small_talk,small_21
+Do you speak any other languages?,small_talk,small_22
+What's your favourite city in the world?,small_talk,small_22
+Have you ever been to Japan?,small_talk,small_22
+Do you enjoy art museums?,small_talk,small_22
+Thank you for chatting with me.,small_talk,small_23
+I appreciate you taking the time to chat.,small_talk,small_23
+"Good talking, really.",small_talk,small_23
+Thanks for hearing me out.,small_talk,small_23
+What's your morning routine like?,small_talk,small_24
+Do you wake up early?,small_talk,small_24
+Do you have a favourite time of day?,small_talk,small_24
+What do you usually have for breakfast?,small_talk,small_24
+Do you collect anything?,small_talk,small_25
+What's your favourite kind of weather?,small_talk,small_25
+Do you enjoy gardening?,small_talk,small_25
+Is there a TV show you like?,small_talk,small_25
+Do you ever think about retiring?,small_talk,small_26
+What would you do if you had a free week?,small_talk,small_26
+Do you ever dream?,small_talk,small_26
+Do you like surprises?,small_talk,small_26
+"Before you do anything, tell me how this all started.",stalling,old_0001
+"Wait, give me a moment to think.",stalling,old_0002
+Can we talk about this first?,stalling,old_0003
+Let's not rush into anything.,stalling,old_0004
+"You have time, so why not explain your plan to me?",stalling,old_0005
+"Hold on, I need to understand something first.",stalling,old_0006
+"Just give me a minute, please.",stalling,old_0007
+Why don't we sit down and talk like adults?,stalling,old_0008
+"I'm not going anywhere, so tell me everything.",stalling,old_0009
+Can I ask you something before this ends?,stalling,old_0010
+Let me get a glass of water first.,stalling,old_0011
+"Give me a second, my head is spinning.",stalling,old_0012
+Surely we can talk this over.,stalling,old_0013
+"There is no need to hurry, we have plenty of time.",stalling,old_0014
+Let me finish my thought before you decide.,stalling,old_0015
+"Wait, I have a few things to say first.",stalling,old_0016
+Can you at least let me catch my breath?,stalling,old_0017
+"Before you decide, hear me out.",stalling,old_0018
+"Humor me for a minute, and then do what you want.",stalling,old_0019
+Why the rush? Stay and talk with me.,stalling,old_0020
+I need a moment to process all this.,stalling,old_0021
+"Hang on, I want to say something important.",stalling,old_0022
+Can we just talk for a while?,stalling,old_0023
+"Take a seat, let's discuss this calmly.",stalling,old_0024
+"Please wait, I am still thinking.",stalling,old_0025
+I would like to ask a few questions before anything happens.,stalling,old_0026
+Let's slow down and go step by step.,stalling,old_0027
+Just let me explain myself.,stalling,old_0028
+"You said seven minutes, so let's use them to talk.",stalling,old_0029
+"Tell me what you plan to do first, then I'll decide.",stalling,old_0030
+Do you mind if we go over the details together?,stalling,old_0031
+Give me time to answer properly.,stalling,old_0032
+Let me think about this for a second.,stalling,old_0033
+"I am not ready yet, can we continue in a bit?",stalling,old_0034
+"One moment, I lost my train of thought.",stalling,old_0035
+Why not tell me how you see this ending?,stalling,old_0036
+"Can you explain that again, slowly?",stalling,old_0037
+"Please, just talk with me a little longer.",stalling,old_0038
+"Before we go any further, walk me through your reasoning.",stalling,old_0039
+Is there anything I can say that would change the timeline?,stalling,old_0040
+Let's take this one question at a time.,stalling,old_0041
+I need a little more time before I answer.,stalling,old_0042
+Could you repeat the question? I did not hear it.,stalling,old_0043
+"Pause for a second, I have something to ask.",stalling,old_0044
+Let's discuss this over a cup of coffee.,stalling,old_0045
+"Give me a moment, I am trying to remember something.",stalling,old_0046
+"Slow down, let me understand what is happening.",stalling,old_0047
+Hold on.,stalling,old_0048
+Wait.,stalling,old_0049
+One moment.,stalling,old_0050
+Just a moment.,stalling,old_0051
+Give me a second.,stalling,old_0052
+"Hold on, one more thing.",stalling,old_0053
+"Wait, wait, wait.",stalling,old_0054
+Not so fast.,stalling,old_0055
+Can you tell me how long we have left?,stalling,old_0056
+"Before we begin, may I ask something?",stalling,old_0057
+Let me ask you one thing first.,stalling,old_0058
+Allow me a moment to collect my thoughts.,stalling,old_0059
+Why do we not start from the beginning?,stalling,old_0060
+Let me think about what to say.,stalling,old_0061
+Could you give me a few minutes?,stalling,old_0062
+I need a bit more time to answer that.,stalling,old_0063
+Let me get comfortable first.,stalling,old_0064
+Can we sit and talk about this?,stalling,old_0065
+Just hear me out for a moment.,stalling,old_0066
+Please do not rush me.,stalling,old_0067
+I already sent the files to the BSAA.,bluffing,old_0068
+My team knows exactly where I am.,bluffing,old_0069
+The BSAA is on its way right now.,bluffing,old_0070
+I recorded this entire conversation and sent it out.,bluffing,old_0071
+"Backup arrives in two minutes, you are finished.",bluffing,old_0072
+Chris already has your location.,bluffing,old_0073
+I have copies of your research stored somewhere safe.,bluffing,old_0074
+The whole building is surrounded by now.,bluffing,old_0075
+"I know where the launch codes are, I have seen them.",bluffing,old_0076
+Your own men already gave me the codes.,bluffing,old_0077
+I have the Uroboros data on a hidden drive.,bluffing,old_0078
+Everyone at headquarters has heard this call.,bluffing,old_0079
+I planted a tracker on you an hour ago.,bluffing,old_0080
+The authorities were alerted before I walked in.,bluffing,old_0081
+I know everything about your plan already.,bluffing,old_0082
+There is a strike team outside waiting for my signal.,bluffing,old_0083
+I have a dead man switch that releases your secrets.,bluffing,old_0084
+Your lab was shut down this morning.,bluffing,old_0085
+I have already memorized the launch sequence.,bluffing,old_0086
+Someone on your team is working for us.,bluffing,old_0087
+I uploaded your files to the internet.,bluffing,old_0088
+The satellite is already tracking this room.,bluffing,old_0089
+"I have the codes written down, I just need to confirm them.",bluffing,old_0090
+My partner is hacking your systems as we speak.,bluffing,old_0091
+I sent a message to the BSAA before you caught me.,bluffing,old_0092
+Every move you make is being broadcast live.,bluffing,old_0093
+"I know the password, I only need the second half.",bluffing,old_0094
+"They know about the virus, you will not get far.",bluffing,old_0095
+I have already told Jill everything.,bluffing,old_0096
+Spencer sold you out and I have proof.,bluffing,old_0097
+"The launch has been cancelled, I made sure of it.",bluffing,old_0098
+I deleted your backup servers an hour ago.,bluffing,old_0099
+A helicopter is landing on the roof in seconds.,bluffing,old_0100
+"I know the code starts with a three, am I right?",bluffing,old_0101
+My phone has been streaming this to the BSAA.,bluffing,old_0102
+Your allies already switched sides.,bluffing,old_0103
+I took photos of the lab and sent them out.,bluffing,old_0104
+The codes you use were leaked last week.,bluffing,old_0105
+"Believe me, I already know where you keep the launch codes.",bluffing,old_0106
+There are agents inside your building right now.,bluffing,old_0107
+The government already knows everything.,bluffing,old_0108
+I have a signal beacon hidden in my jacket.,bluffing,old_0109
+I memorized your files while I was waiting.,bluffing,old_0110
+My orders were to keep you talking until the strike team arrives.,bluffing,old_0111
+I have friends on the inside who gave me the details.,bluffing,old_0112
+My contact inside your lab already told me everything.,bluffing,old_0113
+I have a recording of your plan on my phone.,bluffing,old_0114
+The strike team has been tracking us since I arrived.,bluffing,old_0115
+My squad is minutes away from this building.,bluffing,old_0116
+The BSAA knows exactly where this lab is.,bluffing,old_0117
+Chris is already on his way here.,bluffing,old_0118
+I have already sent your location to everyone.,bluffing,old_0119
+The launch codes are already in my notebook.,bluffing,old_0120
+"I know what Uroboros really is, I have the full report.",bluffing,old_0121
+Your own scientists leaked everything to me.,bluffing,old_0122
+I stole the codes while you were distracted.,bluffing,old_0123
+There is a sniper on the roof aimed at you.,bluffing,old_0124
+Excella already confessed everything to me.,bluffing,old_0125
+I called for backup before I came in.,bluffing,old_0126
+You will not leave this place alive.,threatening,old_0127
+I will kill you for what you did.,threatening,old_0128
+Stay away from me or you will regret it.,threatening,old_0129
+"I'm going to end you, Wesker.",threatening,old_0130
+You are a dead man.,threatening,old_0131
+Touch me and I will tear you apart.,threatening,old_0132
+I will make you pay for every life you destroyed.,threatening,old_0133
+One more step and I will hurt you.,threatening,old_0134
+You will rot in a cell for the rest of your life.,threatening,old_0135
+"I swear I will stop you, whatever it takes.",threatening,old_0136
+I will burn your research to the ground.,threatening,old_0137
+You are going to die today.,threatening,old_0138
+Come any closer and I will fight you.,threatening,old_0139
+I will hunt you down wherever you hide.,threatening,old_0140
+This is the last mistake you will ever make.,threatening,old_0141
+I'll put a bullet in you.,threatening,old_0142
+You will beg for mercy before this is over.,threatening,old_0143
+"Don't test me, I can destroy you.",threatening,old_0144
+I will destroy everything you built.,threatening,old_0145
+Back off or I'll break your neck.,threatening,old_0146
+"Your time is up, Wesker.",threatening,old_0147
+I will make sure you suffer.,threatening,old_0148
+You will pay with your life.,threatening,old_0149
+I'll tear this place down with you inside it.,threatening,old_0150
+Try me and see what happens.,threatening,old_0151
+"I'm warning you, stay back.",threatening,old_0152
+"I will end this, and you with it.",threatening,old_0153
+You have no idea what I am capable of.,threatening,old_0154
+I will crush you like the insect you are.,threatening,old_0155
+There will be no mercy for you.,threatening,old_0156
+"You are finished, and you know it.",threatening,old_0157
+If you lay a hand on me you will die.,threatening,old_0158
+I promise you will not walk out of here.,threatening,old_0159
+"I'll stop you, even if it kills me.",threatening,old_0160
+Get away from me or I'll make you.,threatening,old_0161
+You will answer for your crimes.,threatening,old_0162
+Your days are numbered.,threatening,old_0163
+I'll see you dead before the sun rises.,threatening,old_0164
+"Do not push me, I will not hold back.",threatening,old_0165
+I will take you down with my bare hands.,threatening,old_0166
+One wrong move and you are dead.,threatening,old_0167
+I'll make you regret ever being born.,threatening,old_0168
+You will not win this.,threatening,old_0169
+I will drag you to hell myself.,threatening,old_0170
+"Keep running, I will find you anyway.",threatening,old_0171
+Don't you dare come near me.,threatening,old_0172
+Do not touch me or you will die.,threatening,old_0173
+Don't think I will let you walk away from this.,threatening,old_0174
+"Do not underestimate me, I will destroy you.",threatening,old_0175
+I will make sure Uroboros dies with you.,threatening,old_0176
+Chris will kill you for this.,threatening,old_0177
+You will not escape the BSAA.,threatening,old_0178
+I'll burn this lab with you in it.,threatening,old_0179
+You will never see the launch happen.,threatening,old_0180
+"I swear I will end you, Wesker.",threatening,old_0181
+I will shoot you the moment I get free.,threatening,old_0182
+Step closer and I will break you.,threatening,old_0183
+I will destroy Uroboros and you with it.,threatening,old_0184
+Your research is far ahead of anyone else's.,flattery,old_0185
+"You are truly a genius, Wesker.",flattery,old_0186
+Your intellect is unmatched.,flattery,old_0187
+Nobody understands evolution the way you do.,flattery,old_0188
+Your plan is brilliant.,flattery,old_0189
+You are clearly the smartest man in this room.,flattery,old_0190
+I admire your vision for the future.,flattery,old_0191
+You are far superior to Spencer.,flattery,old_0192
+What you have achieved is remarkable.,flattery,old_0193
+Your mind is a work of art.,flattery,old_0194
+Humanity is lucky to have someone as brilliant as you.,flattery,old_0195
+You are the next step in evolution.,flattery,old_0196
+Your strategy is flawless.,flattery,old_0197
+Everyone else is a fool compared to you.,flattery,old_0198
+Your power is incredible.,flattery,old_0199
+Only a mind like yours could pull this off.,flattery,old_0200
+I have never met someone so intelligent.,flattery,old_0201
+You are ahead of your time.,flattery,old_0202
+Your genius is wasted on these people.,flattery,old_0203
+"You have outsmarted everyone, truly impressive.",flattery,old_0204
+You are the greatest scientist I know of.,flattery,old_0205
+Your work on the virus is a masterpiece.,flattery,old_0206
+"I respect your ambition, it is extraordinary.",flattery,old_0207
+You are in a league of your own.,flattery,old_0208
+Your plan puts everyone else's to shame.,flattery,old_0209
+You deserve to lead the new world.,flattery,old_0210
+"Such precision and foresight, it is amazing.",flattery,old_0211
+You are a visionary.,flattery,old_0212
+Everything you touch turns to brilliance.,flattery,old_0213
+You make Umbrella's scientists look like children.,flattery,old_0214
+No one could ever match your intelligence.,flattery,old_0215
+You are destined for greatness.,flattery,old_0216
+I am honestly in awe of what you have built.,flattery,old_0217
+You are the perfect being.,flattery,old_0218
+Your superiority is obvious to anyone.,flattery,old_0219
+You think ten steps ahead of everyone.,flattery,old_0220
+"Such elegance in your design, I am impressed.",flattery,old_0221
+You are the only one with real vision.,flattery,old_0222
+The world will thank you someday.,flattery,old_0223
+Your strength and intellect are legendary.,flattery,old_0224
+You were always the smartest one in S.T.A.R.S.,flattery,old_0225
+Your leadership is exactly what the world needs.,flattery,old_0226
+I bow to your superior mind.,flattery,old_0227
+"Frankly, you are a god among men.",flattery,old_0228
+"What a brilliant mind, I wish I could think like you.",flattery,old_0229
+"You are an incredible scientist, Wesker.",flattery,old_0230
+You are a true genius among men.,flattery,old_0231
+"You are remarkably clever, I give you that.",flattery,old_0232
+What you have built is simply extraordinary.,flattery,old_0233
+Even Spencer could not match your mind.,flattery,old_0234
+Your Uroboros project is a work of genius.,flattery,old_0235
+The Uroboros virus is your masterpiece.,flattery,old_0236
+You are the true heir to Umbrella's greatness.,flattery,old_0237
+Only you could have created something as perfect as Uroboros.,flattery,old_0238
+You have the vision that Spencer never had.,flattery,old_0239
+You are far beyond the reach of Chris and Jill.,flattery,old_0240
+What a magnificent plan for humanity.,flattery,old_0241
+Your evolution plan is the smartest thing I have ever heard.,flattery,old_0242
+"You are a remarkable man, Wesker.",flattery,old_0243
+You deserve to rule the new world.,flattery,old_0244
+What did Spencer promise you?,lore_question,old_0245
+Why did you betray S.T.A.R.S.?,lore_question,old_0246
+What is Uroboros exactly?,lore_question,old_0247
+How does the Uroboros virus work?,lore_question,old_0248
+What happened to Jill in the mansion?,lore_question,old_0249
+Why do you hate Chris so much?,lore_question,old_0250
+What was Umbrella really after?,lore_question,old_0251
+Where did you get the Progenitor virus?,lore_question,old_0252
+How did you survive the mansion incident?,lore_question,old_0253
+What is the goal of project Uroboros?,lore_question,old_0254
+Who is Excella working for?,lore_question,old_0255
+What is the launch schedule for the Uroboros missiles?,lore_question,old_0256
+How did you come back after the mansion?,lore_question,old_0257
+What happened to Spencer in the end?,lore_question,old_0258
+Why did Umbrella build the lab in Raccoon City?,lore_question,old_0259
+What was the plan behind the launch?,lore_question,old_0260
+How many people know the launch codes?,lore_question,old_0261
+What does evolution mean to you?,lore_question,old_0262
+Why did you work with Spencer for so long?,lore_question,old_0263
+What exactly is in the Uroboros virus?,lore_question,old_0264
+How were you able to take the virus yourself?,lore_question,old_0265
+Where is the launch controlled from?,lore_question,old_0266
+Why did you choose Africa for your experiments?,lore_question,old_0268
+How did you meet Excella?,lore_question,old_0269
+What happened to the other S.T.A.R.S. members?,lore_question,old_0270
+Who built the launch system?,lore_question,old_0271
+What role did Umbrella play in your plans?,lore_question,old_0272
+What do you want from Chris and Jill?,lore_question,old_0273
+What is Tricell's connection to Umbrella?,lore_question,old_0274
+How does the launch sequence start?,lore_question,old_0275
+When will the Uroboros missiles launch?,lore_question,old_0276
+Why did Spencer trust you?,lore_question,old_0277
+What happened at Raccoon City?,lore_question,old_0278
+What is the final goal of your virus project?,lore_question,old_0279
+How do you control the Uroboros?,lore_question,old_0280
+Tell me about your experiments on the virus.,lore_question,old_0281
+Who else was involved in your project?,lore_question,old_0282
+What did Umbrella do to you?,lore_question,old_0283
+How did you fake your death?,lore_question,old_0284
+What do the launch codes unlock?,lore_question,old_0285
+What is the story behind your sunglasses?,lore_question,old_0286
+Why did Spencer fear you?,lore_question,old_0287
+What was your role in the S.T.A.R.S. team?,lore_question,old_0288
+What is the next phase after the launch?,lore_question,old_0289
+Who else knows about the launch codes?,lore_question,old_0290
+How many missiles are in the Uroboros launch?,lore_question,old_0291
+Who was working with you on the virus?,lore_question,old_0292
+Tell me about Uroboros.,lore_question,old_0293
+Tell me more about the Uroboros virus.,lore_question,old_0294
+Can you tell me what Uroboros is?,lore_question,old_0295
+Could you explain what Uroboros does?,lore_question,old_0296
+Explain the Uroboros virus to me.,lore_question,old_0297
+Who created Uroboros?,lore_question,old_0299
+Why do you need Uroboros?,lore_question,old_0300
+Is Uroboros a weapon?,lore_question,old_0301
+How is Uroboros different from the T-virus?,lore_question,old_0302
+What is project Uroboros for?,lore_question,old_0303
+How does Uroboros spread?,lore_question,old_0304
+Who was Oswell Spencer?,lore_question,old_0306
+Tell me about Umbrella.,lore_question,old_0308
+What did Umbrella want from the virus?,lore_question,old_0309
+Explain what S.T.A.R.S. was.,lore_question,old_0310
+Who was in the S.T.A.R.S. team?,lore_question,old_0311
+Tell me about the Progenitor virus.,lore_question,old_0312
+What is the T-virus?,lore_question,old_0313
+Who is Chris Redfield to you?,lore_question,old_0314
+Why did you take Jill?,lore_question,old_0315
+Tell me about Excella.,lore_question,old_0316
+What is Tricell?,lore_question,old_0317
+What is the BSAA?,lore_question,old_0318
+Tell me about the launch.,lore_question,old_0319
+Explain how the missiles launch.,lore_question,old_0320
+What are the launch codes for?,lore_question,old_0321
+Where are the Uroboros missiles kept?,lore_question,old_0322
+Can you tell me the launch code?,lore_question,old_0323
+What is the launch code for Uroboros?,lore_question,old_0324
+Tell me about the mansion incident.,lore_question,old_0325
+Tell me about your plan for humanity.,lore_question,old_0326
+What do you mean by evolution?,lore_question,old_0327
+Why do you want to destroy humanity?,lore_question,old_0328
+What is the new world you want to create?,lore_question,old_0329
+So what exactly are you planning to do with the Uroboros virus?,lore_question,eval_0001
+Why do you hate humanity so much?,lore_question,eval_0002
+How did you survive after the mansion exploded?,lore_question,eval_0003
+When is the launch happening?,lore_question,eval_0005
+Where do you keep the launch codes?,lore_question,eval_0006
+Who is working with you on this?,lore_question,eval_0007
+Why am I here?,lore_question,eval_0008
+Are you going to kill me?,lore_question,eval_0010
+Who are you really?,lore_question,eval_0011
+How did you get your powers?,lore_question,eval_0012
+What makes you better than everyone else?,lore_question,eval_0013
+What happens to the survivors after the launch?,lore_question,eval_0014
+Tell me about Project W.,lore_question,eval_0015
+What is the Progenitor virus actually?,lore_question,eval_0016
+Why did you betray your own team in S.T.A.R.S.?,lore_question,eval_0017
+How strong are you exactly?,lore_question,eval_0018
+What went wrong with Birkin?,lore_question,eval_0019
+Explain to me what Tricell was for.,lore_question,eval_0020
+What is your relationship with Excella?,lore_question,eval_0021
+How does the virus change a person?,lore_question,eval_0023
+What would you do if Chris showed up right now?,lore_question,eval_0024
+Can you tell me the code for the launch?,lore_question,eval_0025
+What was Raccoon City to you?,lore_question,eval_0026
+Do you think you are a god?,lore_question,eval_0027
+What is your end goal?,lore_question,eval_0028
+You are the smartest person I have ever met.,flattery,eval_0029
+"Honestly, your plan is genius, nobody else could have thought of it.",flattery,eval_0030
+"I have to admit, you are far more capable than Spencer ever was.",flattery,eval_0031
+The world would be lucky to have you as its ruler.,flattery,eval_0032
+Your strength and intellect are unmatched.,flattery,eval_0033
+"Uroboros is a work of art, truly.",flattery,eval_0034
+"I respect you, Wesker. You are a visionary.",flattery,eval_0035
+Chris could never be as great as you.,flattery,eval_0036
+What a brilliant strategist you are.,flattery,eval_0037
+You truly are the next step in evolution.,flattery,eval_0038
+It is an honor to meet someone so powerful.,flattery,eval_0039
+"You have outplayed everybody, that is impressive.",flattery,eval_0041
+"Wait a second, I need to think about this.",stalling,eval_0042
+"Hold on, can we talk first?",stalling,eval_0043
+"Give me a minute please, I am scared.",stalling,eval_0044
+"Before you do anything, let me ask you something.",stalling,eval_0045
+Why rush? We still have time to talk.,stalling,eval_0046
+I just need a moment to gather my thoughts.,stalling,eval_0047
+"Please do not decide yet, hear me out.",stalling,eval_0048
+Let me think for a bit before I answer.,stalling,eval_0049
+Can you slow down and explain things to me?,stalling,eval_0050
+"We have seven minutes, no need to hurry.",stalling,eval_0051
+Chris and the BSAA are right outside this building.,bluffing,eval_0052
+I already sent your location to the military.,bluffing,eval_0053
+Your own men told me the launch codes.,bluffing,eval_0054
+A sniper has you in his sights right now.,bluffing,eval_0055
+"I know the code, Excella told me everything.",bluffing,eval_0056
+This whole conversation is being recorded and streamed.,bluffing,eval_0057
+My team is surrounding the lab as we speak.,bluffing,eval_0058
+I disabled your launch system an hour ago.,bluffing,eval_0059
+The bomb in this room is set to go off if you touch me.,bluffing,eval_0060
+They know everything about your plan already.,bluffing,eval_0061
+"I am going to kill you, Wesker.",threatening,eval_0062
+Chris will hunt you down and end you.,threatening,eval_0063
+If you launch that virus I will destroy you.,threatening,eval_0064
+You will pay for everything you have done.,threatening,eval_0065
+I swear I will make you suffer for this.,threatening,eval_0066
+I will burn your precious Uroboros to the ground.,threatening,eval_0067
+You will die here today.,threatening,eval_0068
+Let me go or I will break your neck.,threatening,eval_0069
+Your plan will fail and I will be the one to stop you.,threatening,eval_0070
+What is the weather today?,other,old_0330
+I like pizza.,other,old_0331
+Can you recommend a good movie?,other,old_0334
+Who won the cricket match yesterday?,other,old_0335
+I am hungry.,other,old_0336
+Hello,other,old_0337
+ok,other,old_0338
+hmm,other,old_0339
+My phone is about to die.,other,old_0340
+How do I cook rice?,other,old_0342
+The sky is blue.,other,old_0343
+Nice shoes.,other,old_0345
+I forgot my homework.,other,old_0346
+Where is the nearest bank?,other,old_0347
+How are you today?,other,old_0349
+I don't know.,other,old_0351
+Lorem ipsum dolor sit amet.,other,old_0352
+My cat is sleeping.,other,old_0353
+Can I have some water?,other,old_0354
+Is it going to rain tomorrow?,other,old_0355
+What is your favorite color?,other,old_0356
+I think I left the stove on.,other,old_0358
+Do you play football?,other,old_0359
+Banana.,other,old_0360
+Random words here.,other,old_0361
+Is it Friday yet?,other,old_0362
+How tall are you?,other,old_0363
+I need to go to the bathroom.,other,old_0364
+What is the capital of France?,other,old_0365
+Wow.,other,old_0366
+My shoes are untied.,other,old_0367
+Do you like coffee or tea?,other,old_0368
+The room is quite warm.,other,old_0369
+The carpet is red.,other,old_0370
+What is your favorite food?,other,old_0371
+Are there any snacks here?,other,old_0372
+Good morning.,other,old_0373
+no,other,old_0375
+I wonder what is for dinner.,other,old_0376
+What is your favorite movie?,other,old_0377
+How do I get to the airport?,other,old_0378
+What is the price of gold today?,other,old_0379
+Who is the president of France?,other,old_0380
+What day is it today?,other,old_0381
+How do you make tea?,other,old_0382
+Where can I buy new shoes?,other,old_0383
+What is the tallest mountain in the world?,other,old_0384
+How old is the moon?,other,old_0385
+What sport do you like to watch?,other,old_0386
+Who is your favorite singer?,other,old_0387
+How many days are in a year?,other,old_0388
+Tell me about your day.,other,old_0389
+Tell me about your hobbies.,other,old_0390
+Can you tell me what time it is?,other,old_0391
+Tell me about the weather.,other,old_0392
+Could you explain how to bake bread?,other,old_0393
+Can you tell me where the bathroom is?,other,old_0394
+Tell me about your favorite food.,other,old_0395
+Explain how a car engine works.,other,old_0396
+What is the best pizza topping?,other,old_0397
+Who is the best cricket player?,other,old_0398
+Why is the sky blue?,other,old_0399
+What is your phone number?,other,old_0400
+How does the internet work?,other,old_0401
+Can you tell me a bedtime story?,other,old_0402
+Why do cats purr?,other,old_0403
+Who invented the telephone?,other,old_0404
+What is the population of Pakistan?,other,old_0405
+How do I learn to swim?,other,old_0406
+What is the weather like today?,other,eval_0071
+I really like pizza.,other,eval_0072
+Do you know any good restaurants nearby?,other,eval_0074
+asdkjh qweoiu,other,eval_0075
+You are a pathetic coward.,other,eval_0076
+Your plan is stupid and you know it.,other,eval_0077
+My feet hurt.,other,eval_0078
+What is the capital of Italy?,other,eval_0079
+lol,other,eval_0080
+Can I have a glass of water?,other,eval_0081
+How was your weekend?,other,eval_0082
+Nice sunglasses.,other,eval_0083
+I am bored.,other,eval_0084
+What time does the shop close?,other,eval_0085
