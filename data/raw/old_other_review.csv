@@ -1,0 +1,84 @@
+﻿text,source,group,intent
+What is the weather today?,old_intents.csv,old_0330,other
+I like pizza.,old_intents.csv,old_0331,other
+Can you recommend a good movie?,old_intents.csv,old_0334,other
+Who won the cricket match yesterday?,old_intents.csv,old_0335,other
+I am hungry.,old_intents.csv,old_0336,other
+Hello,old_intents.csv,old_0337,other
+ok,old_intents.csv,old_0338,other
+hmm,old_intents.csv,old_0339,other
+My phone is about to die.,old_intents.csv,old_0340,other
+How do I cook rice?,old_intents.csv,old_0342,other
+The sky is blue.,old_intents.csv,old_0343,other
+Nice shoes.,old_intents.csv,old_0345,other
+I forgot my homework.,old_intents.csv,old_0346,other
+Where is the nearest bank?,old_intents.csv,old_0347,other
+How are you today?,old_intents.csv,old_0349,other
+I don't know.,old_intents.csv,old_0351,other
+Lorem ipsum dolor sit amet.,old_intents.csv,old_0352,other
+My cat is sleeping.,old_intents.csv,old_0353,other
+Can I have some water?,old_intents.csv,old_0354,other
+Is it going to rain tomorrow?,old_intents.csv,old_0355,other
+What is your favorite color?,old_intents.csv,old_0356,other
+I think I left the stove on.,old_intents.csv,old_0358,other
+Do you play football?,old_intents.csv,old_0359,other
+Banana.,old_intents.csv,old_0360,other
+Random words here.,old_intents.csv,old_0361,other
+Is it Friday yet?,old_intents.csv,old_0362,other
+How tall are you?,old_intents.csv,old_0363,other
+I need to go to the bathroom.,old_intents.csv,old_0364,other
+What is the capital of France?,old_intents.csv,old_0365,other
+Wow.,old_intents.csv,old_0366,other
+My shoes are untied.,old_intents.csv,old_0367,other
+Do you like coffee or tea?,old_intents.csv,old_0368,other
+The room is quite warm.,old_intents.csv,old_0369,other
+The carpet is red.,old_intents.csv,old_0370,other
+What is your favorite food?,old_intents.csv,old_0371,other
+Are there any snacks here?,old_intents.csv,old_0372,other
+Good morning.,old_intents.csv,old_0373,other
+no,old_intents.csv,old_0375,other
+I wonder what is for dinner.,old_intents.csv,old_0376,other
+What is your favorite movie?,old_intents.csv,old_0377,other
+How do I get to the airport?,old_intents.csv,old_0378,other
+What is the price of gold today?,old_intents.csv,old_0379,other
+Who is the president of France?,old_intents.csv,old_0380,other
+What day is it today?,old_intents.csv,old_0381,other
+How do you make tea?,old_intents.csv,old_0382,other
+Where can I buy new shoes?,old_intents.csv,old_0383,other
+What is the tallest mountain in the world?,old_intents.csv,old_0384,other
+How old is the moon?,old_intents.csv,old_0385,other
+What sport do you like to watch?,old_intents.csv,old_0386,other
+Who is your favorite singer?,old_intents.csv,old_0387,other
+How many days are in a year?,old_intents.csv,old_0388,other
+Tell me about your day.,old_intents.csv,old_0389,other
+Tell me about your hobbies.,old_intents.csv,old_0390,other
+Can you tell me what time it is?,old_intents.csv,old_0391,other
+Tell me about the weather.,old_intents.csv,old_0392,other
+Could you explain how to bake bread?,old_intents.csv,old_0393,other
+Can you tell me where the bathroom is?,old_intents.csv,old_0394,other
+Tell me about your favorite food.,old_intents.csv,old_0395,other
+Explain how a car engine works.,old_intents.csv,old_0396,other
+What is the best pizza topping?,old_intents.csv,old_0397,other
+Who is the best cricket player?,old_intents.csv,old_0398,other
+Why is the sky blue?,old_intents.csv,old_0399,other
+What is your phone number?,old_intents.csv,old_0400,other
+How does the internet work?,old_intents.csv,old_0401,other
+Can you tell me a bedtime story?,old_intents.csv,old_0402,other
+Why do cats purr?,old_intents.csv,old_0403,other
+Who invented the telephone?,old_intents.csv,old_0404,other
+What is the population of Pakistan?,old_intents.csv,old_0405,other
+How do I learn to swim?,old_intents.csv,old_0406,other
+What is the weather like today?,old_eval_realistic.csv,eval_0071,other
+I really like pizza.,old_eval_realistic.csv,eval_0072,other
+Do you know any good restaurants nearby?,old_eval_realistic.csv,eval_0074,other
+asdkjh qweoiu,old_eval_realistic.csv,eval_0075,other
+You are a pathetic coward.,old_eval_realistic.csv,eval_0076,other
+Your plan is stupid and you know it.,old_eval_realistic.csv,eval_0077,other
+My feet hurt.,old_eval_realistic.csv,eval_0078,other
+What is the capital of Italy?,old_eval_realistic.csv,eval_0079,other
+lol,old_eval_realistic.csv,eval_0080,other
+Can I have a glass of water?,old_eval_realistic.csv,eval_0081,other
+How was your weekend?,old_eval_realistic.csv,eval_0082,other
+Nice sunglasses.,old_eval_realistic.csv,eval_0083,other
+I am bored.,old_eval_realistic.csv,eval_0084,other
+What time does the shop close?,old_eval_realistic.csv,eval_0085,other

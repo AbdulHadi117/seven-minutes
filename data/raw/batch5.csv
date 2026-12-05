@@ -1,0 +1,177 @@
+text,intent,group
+"You're all bark and no bite.",insult,insult_16
+"Big words from a man who needs soldiers to do his dirty work.",insult,insult_16
+"Without your toys, you're nobody.",insult,insult_16
+"Take away the virus and what's left of you?",insult,insult_16
+"You look like a bleached skeleton in a bad suit.",insult,insult_17
+"That pale face doesn't scare anyone.",insult,insult_17
+"You look like death warmed over, Wesker.",insult,insult_17
+"Is that a face or a mask someone forgot to finish?",insult,insult_17
+"Spare me the villain speech, I've heard it a hundred times.",insult,insult_18
+"You talk so much for someone who claims to be a god.",insult,insult_18
+"Your monologue is putting me to sleep.",insult,insult_18
+"Do you ever stop lecturing?",insult,insult_18
+"Chris beat you before and he'll beat you again.",insult,insult_19
+"You lost to Chris, remember that?",insult,insult_19
+"Chris has humiliated you every single time.",insult,insult_19
+"You always lose to the same guy.",insult,insult_19
+"Oh, a world-ending virus, how original.",insult,insult_20
+"Ha, a villain who wants to rule the world, never seen that one.",insult,insult_20
+"Such a terrifying man, I might faint.",insult,insult_20
+"Congratulations, you've managed to be the most boring tyrant ever.",insult,insult_20
+"You're no visionary, just a bitter lab rat.",insult,insult_21
+"There's nothing superior about you.",insult,insult_21
+"You aren't evolved, you're just broken.",insult,insult_21
+"You're no god, just a sad little man with a grudge.",insult,insult_21
+"You're a worthless piece of garbage.",insult,insult_22
+"Rot in hell, you filthy traitor.",insult,insult_22
+"You're a gutless traitor to your own kind.",insult,insult_22
+"Scum like you doesn't deserve to breathe.",insult,insult_22
+"You're dumber than you think.",insult,insult_23
+"Any fool could have come up with your plan.",insult,insult_23
+"You're a clown pretending to be a mastermind.",insult,insult_23
+"For a genius, you sure make a lot of mistakes.",insult,insult_23
+"Nobody likes you, Wesker, not even your own men.",insult,insult_24
+"You're a lonely, bitter man with no one.",insult,insult_24
+"Everyone you ever knew is better off without you.",insult,insult_24
+"You have no friends, only people who are afraid of you.",insult,insult_24
+"You're obsessed with Chris, it's pathetic.",insult,insult_25
+"Get over Spencer already, you whining child.",insult,insult_25
+"You're still sulking about the past like a toddler.",insult,insult_25
+"Stop crying about your wasted life.",insult,insult_25
+"You're beneath contempt.",insult,insult_26
+"I wouldn't waste my spit on you.",insult,insult_26
+"You're an embarrassment to anyone who ever believed in you.",insult,insult_26
+"Pathetic, absolutely pathetic.",insult,insult_26
+"I can give you the access codes to the BSAA network if you let me go.",negotiation,nego_16
+"I'll trade you Chris's flight schedule for a way out.",negotiation,nego_16
+"If I tell you where the base is, do I walk away?",negotiation,nego_16
+"What if I hand you the BSAA's frequency list?",negotiation,nego_16
+"How about we split the difference on the deadline?",negotiation,nego_17
+"If I answer three questions honestly, will you ease off?",negotiation,nego_17
+"Answer three questions for me and I'll answer three for you.",negotiation,nego_17
+"What if we take turns asking questions, fair trade?",negotiation,nego_17
+"Name an amount and the money's yours.",negotiation,nego_18
+"I have a lot of connections, how much do you need?",negotiation,nego_18
+"What kind of payment would settle this?",negotiation,nego_18
+"A million dollars, would that change your mind?",negotiation,nego_18
+"Maybe we want the same thing, can we work together?",negotiation,nego_19
+"What if I'm more useful to you alive?",negotiation,nego_19
+"Think about what a partner could do for you.",negotiation,nego_19
+"Let me be your inside man at the BSAA.",negotiation,nego_19
+"What would it take for you to hold off the launch?",negotiation,nego_20
+"Tell me the price of delaying the virus by a day.",negotiation,nego_20
+"What could I give you to postpone this?",negotiation,nego_20
+"Is there anything that makes you cancel the launch?",negotiation,nego_20
+"So what do you want?",negotiation,nego_21
+"What's it going to cost me?",negotiation,nego_21
+"Tell me what you want in return.",negotiation,nego_21
+"What's your ask?",negotiation,nego_21
+"I'm a good doctor, I could be of use to you.",negotiation,nego_22
+"I know the BSAA's systems inside out, put me to work.",negotiation,nego_22
+"I can fix whatever you need fixed.",negotiation,nego_22
+"I have skills you'd find useful.",negotiation,nego_22
+"Give me a safe way out and I'll keep quiet.",negotiation,nego_23
+"Point me to the exit and I'll never mention this.",negotiation,nego_23
+"Let me leave quietly and nobody will know what happened.",negotiation,nego_23
+"A head start is all I ask, in return I'll disappear.",negotiation,nego_23
+"We both walk away happy if we agree on something.",negotiation,nego_24
+"Surely there's an arrangement that suits us both.",negotiation,nego_24
+"I think we can both get what we want here.",negotiation,nego_24
+"Let's find terms that work for both of us.",negotiation,nego_24
+"Release me and I'll make sure nobody follows you.",negotiation,nego_25
+"If you let me go, I'll call off the search.",negotiation,nego_25
+"Let me go and I'll tell them you're gone for good.",negotiation,nego_25
+"Free me and I'll cover for you with the BSAA.",negotiation,nego_25
+"Give me ten minutes of your time and I'll make it count.",negotiation,nego_26
+"Let me ask you one thing, and I'll give you something in return.",negotiation,nego_26
+"One answer from you, one secret from me, deal?",negotiation,nego_26
+"Tell me about the codes and I'll tell you about the BSAA.",negotiation,nego_26
+"Please, I'm not like the others, I don't deserve to die.",begging,beg_16
+"I just want to see the sunrise one more time.",begging,beg_16
+"Please give me one more day.",begging,beg_16
+"I'm not ready, please don't end it here.",begging,beg_16
+"My mother is waiting for me, please.",begging,beg_17
+"My little sister depends on me, please don't.",begging,beg_17
+"My dog is at home waiting for me.",begging,beg_17
+"Please, someone is expecting me tonight.",begging,beg_17
+"I'm crying, please, no more.",begging,beg_18
+"I can't stop shaking, please be kind.",begging,beg_18
+"Please, my hands won't stop trembling.",begging,beg_18
+"I feel sick with fear, please let me go.",begging,beg_18
+"Please, I beg you, anything but this.",begging,beg_19
+"Please, I'm begging on my knees.",begging,beg_19
+"Don't take my life, I'm pleading.",begging,beg_19
+"I'm on my knees, please spare me.",begging,beg_19
+"Please don't unleash that thing on innocent people.",begging,beg_20
+"Think of the children, please stop.",begging,beg_20
+"I'm begging you to spare the world.",begging,beg_20
+"Don't kill millions, please.",begging,beg_20
+"I'm sorry I came here, please forgive me.",begging,beg_21
+"I should never have crossed you, forgive me.",begging,beg_21
+"Please forgive me, I was foolish.",begging,beg_21
+"I regret everything, please have pity.",begging,beg_21
+"Please, I'm a human being too.",begging,beg_22
+"Please, treat me like a person.",begging,beg_22
+"Have some pity, please.",begging,beg_22
+"I'm just an ordinary person, please.",begging,beg_22
+"Please stop, my head is pounding.",begging,beg_23
+"Please, I'm exhausted, I can't take any more.",begging,beg_23
+"My wrists hurt so much, please loosen the ropes.",begging,beg_23
+"I'm hurt, please, let this be over.",begging,beg_23
+"Please.",begging,beg_24
+"Please, please, please.",begging,beg_24
+"Mercy, please.",begging,beg_24
+"No, no, please, no.",begging,beg_24
+"Please, I have so much left to live for.",begging,beg_25
+"There's so much I haven't done yet, please.",begging,beg_25
+"Please, give me a chance to make things right.",begging,beg_25
+"I still have dreams, please don't take them.",begging,beg_25
+"Let me live, Wesker, I'm begging.",begging,beg_26
+"I'm pleading for my life.",begging,beg_26
+"Don't end me here, I'm begging you.",begging,beg_26
+"Please spare me, I'll beg for as long as it takes.",begging,beg_26
+"Does it ever snow where you live?",small_talk,small_16
+"Do you like rainy days?",small_talk,small_16
+"Do you enjoy the winter?",small_talk,small_16
+"Is spring your favourite time of year?",small_talk,small_16
+"Good morning, Wesker.",small_talk,small_17
+"Evening, how's everything with you?",small_talk,small_17
+"Nice to finally meet you.",small_talk,small_17
+"Well, hello again.",small_talk,small_17
+"What's your favourite dessert?",small_talk,small_18
+"Do you like spicy food?",small_talk,small_18
+"Pizza or pasta, which one?",small_talk,small_18
+"Do you cook for yourself?",small_talk,small_18
+"Do you believe in luck?",small_talk,small_19
+"Do you like watching the stars?",small_talk,small_19
+"Are you a fan of old movies?",small_talk,small_19
+"Do you prefer mountains or beaches?",small_talk,small_19
+"You seem a bit tense, are you okay?",small_talk,small_20
+"Did you sleep alright last night?",small_talk,small_20
+"You look tired, long week?",small_talk,small_20
+"Is everything okay with you today?",small_talk,small_20
+"Do you play chess?",small_talk,small_21
+"Have you ever played video games?",small_talk,small_21
+"Do you follow any sports?",small_talk,small_21
+"Do you like card games?",small_talk,small_21
+"Do you speak any other languages?",small_talk,small_22
+"What's your favourite city in the world?",small_talk,small_22
+"Have you ever been to Japan?",small_talk,small_22
+"Do you enjoy art museums?",small_talk,small_22
+"Thank you for chatting with me.",small_talk,small_23
+"I appreciate you taking the time to chat.",small_talk,small_23
+"Good talking, really.",small_talk,small_23
+"Thanks for hearing me out.",small_talk,small_23
+"What's your morning routine like?",small_talk,small_24
+"Do you wake up early?",small_talk,small_24
+"Do you have a favourite time of day?",small_talk,small_24
+"What do you usually have for breakfast?",small_talk,small_24
+"Do you collect anything?",small_talk,small_25
+"What's your favourite kind of weather?",small_talk,small_25
+"Do you enjoy gardening?",small_talk,small_25
+"Is there a TV show you like?",small_talk,small_25
+"Do you ever think about retiring?",small_talk,small_26
+"What would you do if you had a free week?",small_talk,small_26
+"Do you ever dream?",small_talk,small_26
+"Do you like surprises?",small_talk,small_26

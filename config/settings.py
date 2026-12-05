@@ -1,0 +1,45 @@
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+RAW_DIR = ROOT / "data" / "raw"
+CLEAN_DIR = ROOT / "data" / "clean"
+TEST_DIR = ROOT / "data" / "test"
+
+TRAIN_FILE = CLEAN_DIR / "train.csv"
+DROPPED_FILE = CLEAN_DIR / "dropped.csv"
+LLM_TEST_FILE = TEST_DIR / "LLM_test.csv"
+
+NEW_BATCH_FILES = ["batch1.csv", "batch2.csv", "batch3.csv", "batch4.csv", "batch5.csv"]
+OLD_INTENTS_FILE = "old_intents.csv"
+OLD_EVAL_FILE = "old_eval_realistic.csv"
+OLD_REVIEW_FILE = "old_other_review.csv"
+
+INTENTS = [
+    "stalling", "bluffing", "threatening", "flattery", "lore_question",
+    "insult", "negotiation", "begging", "small_talk", "other",
+]
+
+# Old label -> new label. Old "other" is NOT here: it goes to manual review.
+OLD_LABEL_MAP = {
+    "stalling": "stalling",
+    "bluffing": "bluffing",
+    "threatening": "threatening",
+    "flattery": "flattery",
+    "lore_question": "lore_question",
+}
+OLD_REVIEW_LABEL = "other"
+
+SEED = 42
+MAX_INPUT_CHARS = 200
+MIN_PER_INTENT = 100
+NEAR_DUP_JACCARD = 0.85
+
+REPORTS_DIR = ROOT / "training" / "reports"
+BALANCE_PLOT_FILE = REPORTS_DIR / "class_balance.png"
+DATA_REPORT_FILE = REPORTS_DIR / "data_report.md"
+
+TEST_RAW_FILES = {
+    "gpt": "test_gpt.csv",
+    "gemini": "test_gemini.csv",
+    "perplexity": "test_perplexity.csv",
+}

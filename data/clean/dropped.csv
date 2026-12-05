@@ -1,0 +1,9 @@
+text,intent,group,source,reason
+What is the Progenitor virus?,lore_question,old_0267,old_intents.csv,duplicate
+What does Uroboros do to people?,lore_question,old_0298,old_intents.csv,duplicate
+Tell me about Spencer.,lore_question,old_0305,old_intents.csv,duplicate
+What happened between you and Spencer?,lore_question,old_0307,old_intents.csv,duplicate
+What did Spencer do to you?,lore_question,eval_0004,old_eval_realistic.csv,duplicate
+What do you want from me?,lore_question,eval_0009,old_eval_realistic.csv,conflict_with_negotiation
+Why did you take Jill?,lore_question,eval_0022,old_eval_realistic.csv,duplicate
+Only a mind like yours could pull this off.,flattery,eval_0040,old_eval_realistic.csv,duplicate

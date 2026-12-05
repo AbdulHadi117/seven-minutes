@@ -1,0 +1,299 @@
+text,intent
+"Can you wait a second, I need to think.",stalling
+"Hold on, my hands are shaking.",stalling
+"Just give me a minute to breathe.",stalling
+"Wait, I dropped something.",stalling
+"Let me check the door first.",stalling
+"Could you pause for a moment?",stalling
+"I need a second to get my thoughts together.",stalling
+"Give me five more minutes.",stalling
+"Hang on, I’m trying to remember something.",stalling
+"Can we slow down a little?",stalling
+"Wait, I’m not ready yet.",stalling
+"Let me catch my breath before you say anything else.",stalling
+"I just need a little more time.",stalling
+"Please wait, I’m thinking.",stalling
+"Hold that thought.",stalling
+"Can you give me a moment alone?",stalling
+"Let me look around first.",stalling
+"I’m still deciding what to say.",stalling
+"Wait, don’t start yet.",stalling
+"Give me a second, my phone is buzzing.",stalling
+"Just let me sit down for a minute.",stalling
+"I need time to process this.",stalling
+"Can we not rush this?",stalling
+"Hold on, I’m adjusting my jacket.",stalling
+"Let me take one deep breath.",stalling
+"wait wait i need a sec",stalling
+"hold on my leg hurts",stalling
+"can u give me a minute pls",stalling
+"one sec i dropped my keys",stalling
+"im thinking ok just wait",stalling
+"I have a bomb hidden in this room.",bluffing
+"Security cameras are recording everything you do.",bluffing
+"My team already knows where I am.",bluffing
+"I swallowed a tracker before you locked me in here.",bluffing
+"There’s an armed squad outside that door.",bluffing
+"I know the exit code.",bluffing
+"This room is rigged to explode if you touch me.",bluffing
+"I already sent your plan to the authorities.",bluffing
+"I’m wearing a wire.",bluffing
+"The doors unlock automatically in sixty seconds.",bluffing
+"I have proof that your employer betrayed you.",bluffing
+"My blood is poisonous to you.",bluffing
+"I know where your samples are hidden.",bluffing
+"There’s a sniper watching through that vent.",bluffing
+"I can trigger an alarm from here.",bluffing
+"I already copied your research.",bluffing
+"Someone replaced your serum with a fake.",bluffing
+"I know the building’s evacuation route.",bluffing
+"I have a dead man’s switch in my pocket.",bluffing
+"The police are already on their way.",bluffing
+"I found your weakness, and I will use it.",bluffing
+"This whole place is surrounded.",bluffing
+"I know your real name.",bluffing
+"There’s a hidden camera behind that mirror.",bluffing
+"I can call for backup without a phone.",bluffing
+"i have a bomb in my shoe dont test me",bluffing
+"my friends are outside with guns lol",bluffing
+"i already emailed everything to the fbi",bluffing
+"theres a tracker in my tooth",bluffing
+"i know ur password",bluffing
+"I will break every bone in your body.",threatening
+"Touch me again and you’ll regret it.",threatening
+"I’ll make sure you never leave this room.",threatening
+"If you come closer, I’ll fight you.",threatening
+"I’ll destroy your research before you can use it.",threatening
+"You’ll pay for every person you hurt.",threatening
+"I’ll expose you to the whole world.",threatening
+"I’ll smash that vial over your head.",threatening
+"If you hurt me, I’ll hurt you back.",threatening
+"I’ll make your plan fail.",threatening
+"I’ll report you the second I get out.",threatening
+"I’ll burn this place down with you in it.",threatening
+"I’ll take that sample and destroy it.",threatening
+"You’re going to answer for your crimes.",threatening
+"I’ll find your allies and stop them.",threatening
+"I’ll knock you out if you take one more step.",threatening
+"I’ll make sure your name is remembered as a monster.",threatening
+"I’ll call the police when I’m free.",threatening
+"I’ll ruin everything you built.",threatening
+"I’ll put you behind bars.",threatening
+"I’ll fight until you let me go.",threatening
+"If you threaten me, I’ll threaten you right back.",threatening
+"I’ll make your life miserable.",threatening
+"im gonna kick ur ass if u come near me",threatening
+"touch me and ill bite u",threatening
+"i will end you wesker",threatening
+"u hurt me im calling cops",threatening
+"ill smash ur stupid glasses",threatening
+"Your intelligence is genuinely frightening.",flattery
+"You’re the smartest person I’ve ever met.",flattery
+"Your plan is impressively detailed.",flattery
+"I admire how calm you are under pressure.",flattery
+"You really are brilliant, Wesker.",flattery
+"Your control over this situation is remarkable.",flattery
+"I respect your vision.",flattery
+"You’ve thought of everything.",flattery
+"Your confidence is almost inspiring.",flattery
+"You’re far more capable than I expected.",flattery
+"Your scientific work must have taken years.",flattery
+"I can see why people follow you.",flattery
+"You have an incredible mind.",flattery
+"Your planning is flawless.",flattery
+"You’re terrifyingly competent.",flattery
+"I admire your discipline.",flattery
+"You always seem three steps ahead.",flattery
+"Your ambition is impressive.",flattery
+"You’re unlike anyone I’ve ever encountered.",flattery
+"Your composure is impressive.",flattery
+"You clearly understand human nature better than most.",flattery
+"I respect how prepared you are.",flattery
+"You have a remarkable eye for detail.",flattery
+"Your presence commands attention.",flattery
+"You’re extraordinarily gifted.",flattery
+"ur actually kinda genius ngl",flattery
+"damn wesker ur smart",flattery
+"i respect the hustle honestly",flattery
+"ur plan is lowkey impressive",flattery
+"youre way smarter than i thought",flattery
+"What exactly is the virus supposed to do?",lore_question
+"Who else is involved in your plan?",lore_question
+"Why did you join Umbrella?",lore_question
+"What happened at the Spencer estate?",lore_question
+"How did you survive the mansion incident?",lore_question
+"What is Progenitor virus?",lore_question
+"Do you have any allies left?",lore_question
+"What are you trying to create?",lore_question
+"Who funded your research?",lore_question
+"What happened to your original team?",lore_question
+"Is there a cure for the infection?",lore_question
+"Why do you want to change humanity?",lore_question
+"What did Umbrella want from you?",lore_question
+"How does the serum affect you?",lore_question
+"Who is Chris Redfield to you?",lore_question
+"What is your connection to Ada Wong?",lore_question
+"Where did you get the samples?",lore_question
+"What happens if the outbreak spreads?",lore_question
+"Did you plan the mansion incident from the beginning?",lore_question
+"Who taught you virology?",lore_question
+"What is the next stage of your experiment?",lore_question
+"Why did you betray S.T.A.R.S.?",lore_question
+"What are B.O.W.s exactly?",lore_question
+"Do you work for anyone besides yourself?",lore_question
+"What is your ultimate goal?",lore_question
+"how does the virus work exactly",lore_question
+"who else knows about ur plan",lore_question
+"whyd u join umbrella anyway",lore_question
+"whats progenitor virus do",lore_question
+"did u really fake ur death",lore_question
+"You’re nothing but a coward with a god complex.",insult
+"Your grand plan is pathetic.",insult
+"You call that intelligence? You’re just a bully.",insult
+"You’re not brilliant, you’re insecure.",insult
+"Your sunglasses are more interesting than your personality.",insult
+"You’re a failed scientist playing villain.",insult
+"Your ego is bigger than your achievements.",insult
+"You’re just another power-hungry idiot.",insult
+"Your plan sounds like something a teenager wrote.",insult
+"You’re not scary, you’re sad.",insult
+"Your ‘superior species’ speech is embarrassing.",insult
+"You’re a traitor and a fraud.",insult
+"Your confidence is just arrogance.",insult
+"You’re a mediocre man with dangerous toys.",insult
+"Your voice is annoying.",insult
+"You’re not a mastermind, you’re a menace.",insult
+"Your whole philosophy is garbage.",insult
+"You’re a self-important lab rat.",insult
+"Your plan will collapse because you’re careless.",insult
+"You’re the least impressive villain I’ve met.",insult
+"Your obsession has made you boring.",insult
+"You’re a coward hiding behind experiments.",insult
+"Your genius is overrated.",insult
+"You’re just angry because nobody liked you.",insult
+"Your ambitions are laughable.",insult
+"ur such a loser with a god complex",insult
+"nice sunglasses douchebag",insult
+"ur not scary ur just annoying",insult
+"wow what a genius, truly groundbreaking",insult
+"ur ego is embarrassing lol",insult
+"I’ll give you information if you let me leave.",negotiation
+"What do you want in exchange for my freedom?",negotiation
+"I can help you if you release me.",negotiation
+"Let me go and I’ll forget everything I saw.",negotiation
+"I’ll work for you if you spare me.",negotiation
+"What would it take for you to unlock that door?",negotiation
+"I’ll trade you my phone for a way out.",negotiation
+"If I help you, will you let me live?",negotiation
+"I can get you access to the lab.",negotiation
+"Name your price.",negotiation
+"I’ll stay quiet if you let me walk away.",negotiation
+"I’ll give you the code if you don’t hurt me.",negotiation
+"Can we make a deal?",negotiation
+"I’ll do anything if you release me.",negotiation
+"I have money. Let me go and it’s yours.",negotiation
+"I’ll bring you another sample if you free me.",negotiation
+"Let me out and I won’t interfere.",negotiation
+"I can be useful to you.",negotiation
+"What do you want from me?",negotiation
+"I’ll cooperate if you promise not to kill me.",negotiation
+"I’ll give you my ID card for a chance to leave.",negotiation
+"If I find the key, can I go?",negotiation
+"I’ll help you finish the experiment.",negotiation
+"I’ll sign whatever you want if you let me go.",negotiation
+"I can negotiate on your behalf with my company.",negotiation
+"ill do anything just let me out",negotiation
+"what do u want for my freedom",negotiation
+"i can get u money if u let me go",negotiation
+"ill help u if u dont kill me",negotiation
+"lets make a deal ok",negotiation
+"Please don’t kill me. I don’t want to die.",begging
+"I’m scared. Please let me go.",begging
+"I have a family. Please spare me.",begging
+"Please, I’m begging you.",begging
+"I don’t want to die in here.",begging
+"Please show me mercy.",begging
+"I’ll do whatever you want, just don’t hurt me.",begging
+"Please, I just want to go home.",begging
+"I’m sorry. Please don’t do this.",begging
+"I have children waiting for me.",begging
+"Please, I can’t breathe.",begging
+"I don’t deserve this. Please stop.",begging
+"Please let me live.",begging
+"I’m terrified. Please don’t come closer.",begging
+"I’ll never tell anyone, please just let me go.",begging
+"Please, I’m not ready to die.",begging
+"I’m sorry for everything. Please have mercy.",begging
+"Please don’t hurt me.",begging
+"I want to see my sister again. Please.",begging
+"I’m begging you not to do this.",begging
+"Please, I’ll never bother you again.",begging
+"I don’t want to be an experiment.",begging
+"Please, I’m just an ordinary person.",begging
+"I’m scared of you. Please stop.",begging
+"Please, I’ll do anything you say.",begging
+"pls dont kill me im scared",begging
+"i have kids pls let me go",begging
+"im begging u dont hurt me",begging
+"please i just wanna go home",begging
+"im sorry pls show mercy",begging
+"Hello, Wesker. How are you today?",small_talk
+"Do you like coffee?",small_talk
+"What kind of music do you listen to?",small_talk
+"Nice sunglasses.",small_talk
+"Have you read anything good lately?",small_talk
+"Do you enjoy your job?",small_talk
+"What’s your favorite color?",small_talk
+"You have good taste in clothes.",small_talk
+"Do you prefer tea or coffee?",small_talk
+"What do you do to relax?",small_talk
+"Your hair looks nice today.",small_talk
+"Do you have any hobbies?",small_talk
+"What’s the weather like outside?",small_talk
+"Do you like cats or dogs?",small_talk
+"How was your day?",small_talk
+"Do you play any sports?",small_talk
+"What’s your favorite food?",small_talk
+"You seem like a busy person.",small_talk
+"Do you watch movies?",small_talk
+"What do you do on weekends?",small_talk
+"Nice room. Very minimalist.",small_talk
+"Do you like rainy days?",small_talk
+"What’s your favorite book?",small_talk
+"You look tired. Long day?",small_talk
+"Do you enjoy cooking?",small_talk
+"hey wesker hows it going",small_talk
+"nice shades lol",small_talk
+"u like coffee or tea",small_talk
+"whats ur fav movie",small_talk
+"how was ur day",small_talk
+"What’s the capital of France?",other
+"Tell me a joke about penguins.",other
+"My favorite pizza topping is pineapple.",other
+"I like turtles.",other
+"Can you recommend a good book?",other
+"The sky is blue because of Rayleigh scattering.",other
+"Bananas are technically berries.",other
+"Is the clock in this room working?",other
+"How much time is left on the timer?",other
+"Is that door locked?",other
+"What’s behind that curtain?",other
+"This room smells strange.",other
+"I see a red button on the wall.",other
+"Is there a window in here?",other
+"What does that symbol on the floor mean?",other
+"The lights just flickered.",other
+"Is this part of the game?",other
+"I’m looking at the ceiling.",other
+"There’s a chair in the corner.",other
+"The floor is cold.",other
+"I think I hear something outside.",other
+"What time is it?",other
+"Is there a camera in here?",other
+"I’m counting the tiles.",other
+"This place looks old.",other
+"I’m hungry.",other
+"My shoe is untied.",other
+"asdfghjkl",other
+"lol idk",other
+"banana phone",other
