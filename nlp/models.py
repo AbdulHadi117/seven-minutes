@@ -127,3 +127,14 @@ class IntentClassifier:
 
     def predict_text(self, text) -> IntentResult:
         return self.predict(preprocess(text))
+
+    def intent_proba(self, pre: Preprocessed) -> list:
+        """Model probabilities in cfg.INTENTS order; zeros when there is nothing to score."""
+        zero = [0.0] * len(cfg.INTENTS)
+        if pre.is_empty or pre.is_symbol_only:
+            return zero
+        if self._vec.transform([pre.model_text]).nnz == 0:
+            return zero
+        p = self.model.predict_proba([pre.model_text])[0]
+        d = dict(zip(self.model.classes_, p))
+        return [float(d.get(i, 0.0)) for i in cfg.INTENTS]

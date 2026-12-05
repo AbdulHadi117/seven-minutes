@@ -97,3 +97,11 @@ EMOTION_COUNT_WEIGHT = 0.5
 EMOTION_MIN_SCORE = 0.5
 SENTIMENT_TARGET_F1 = 0.75
 EMOTION_TARGET_F1 = 0.60
+
+# --- learned sentiment/emotion layer ---
+SENT_MODEL_FILE = ARTIFACTS_DIR / "sentiment_model.joblib"
+SENT_CV_PRED_FILE = REPORTS_DIR / "sentiment_cv_predictions.csv"
+SENT_TFIDF_MIN_DF = 1
+SENT_C_GRID = [0.3, 1.0, 3.0, 10.0]
+SENT_DENSE_WEIGHT_GRID = [0.3, 1.0]
+SENT_MIN_WRITERS = 3
