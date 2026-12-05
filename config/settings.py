@@ -54,7 +54,6 @@ GIBBERISH_REPEAT_RUN = 4
 GIBBERISH_WORD_RATIO = 0.5
 PREPROCESS_BUDGET_MS = 100
 
-# --- intent models (M3a) ---
 ARTIFACTS_DIR = ROOT / "nlp" / "artifacts"
 INTENT_MODEL_FILE = ARTIFACTS_DIR / "intent_model.joblib"
 CV_RESULTS_FILE = REPORTS_DIR / "cv_results.csv"
@@ -75,3 +74,26 @@ THRESHOLD_GRID = [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6]
 TARGET_MACRO_F1 = 0.80
 MAX_INFERENCE_MS = 100
 FALLBACK_INTENT = "other"
+
+SENTIMENT_LABELS = ["positive", "neutral", "negative"]
+EMOTION_LABELS = ["anger", "fear", "joy", "admiration", "mockery", "neutral"]
+ENTITY_KEYS = [
+    "spencer", "chris", "jill", "excella", "uroboros", "stars", "umbrella", "tricell",
+    "progenitor", "raccoon", "mansion", "evolution", "humanity", "virus", "launch", "code",
+    "bsaa", "ada", "birkin", "sheva", "plagas", "leon", "claire", "barry", "nemesis",
+    "africa", "alex_wesker", "project_w",
+]
+SENT_RAW_FILES = {"gpt": "sent_gpt.csv", "gemini": "sent_gemini.csv", "perplexity": "sent_perplexity.csv"}
+SENT_DEV_WRITER = "gemini"         
+SENT_DEV_FILE = TEST_DIR / "sent_dev.csv"
+SENT_TEST_FILE = TEST_DIR / "sent_test.csv"
+SENT_REPORT_FILE = REPORTS_DIR / "sentiment_report.md"
+SENT_CONFUSION_FILE = REPORTS_DIR / "confusion_sentiment.png"
+EMOTION_CONFUSION_FILE = REPORTS_DIR / "confusion_emotion.png"
+VADER_POS = 0.35
+VADER_NEG = -0.35
+VADER_CONFLICT_NEG = -0.5         
+EMOTION_COUNT_WEIGHT = 0.5
+EMOTION_MIN_SCORE = 0.5
+SENTIMENT_TARGET_F1 = 0.75
+EMOTION_TARGET_F1 = 0.60
