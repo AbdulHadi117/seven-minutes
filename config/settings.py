@@ -19,7 +19,6 @@ INTENTS = [
     "insult", "negotiation", "begging", "small_talk", "other",
 ]
 
-# Old label -> new label. Old "other" is NOT here: it goes to manual review.
 OLD_LABEL_MAP = {
     "stalling": "stalling",
     "bluffing": "bluffing",
@@ -43,3 +42,14 @@ TEST_RAW_FILES = {
     "gemini": "test_gemini.csv",
     "perplexity": "test_perplexity.csv",
 }
+
+SPACY_MODEL = "en_core_web_sm"
+NEGATORS = {"not", "no", "never", "nothing", "nobody", "none", "neither", "nor", "nowhere"}
+NEGATION_WINDOW = 3
+CLAUSE_BREAKS = {",", ".", ";", ":", "!", "?", "but", "however", "though"}
+MAX_REPEAT_CHARS = 2
+GIBBERISH_MIN_LEN = 5
+GIBBERISH_CONSONANT_RUN = 6
+GIBBERISH_REPEAT_RUN = 4
+GIBBERISH_WORD_RATIO = 0.5
+PREPROCESS_BUDGET_MS = 100
