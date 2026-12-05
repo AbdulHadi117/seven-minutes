@@ -74,7 +74,7 @@
 
 ## Latency (preprocess + predict, per message)
 
-- p50 3.3 ms, p95 6.4 ms, max 18.3 ms
+- p50 3.0 ms, p95 3.5 ms, max 5.2 ms
 
 ## Done-check status
 
