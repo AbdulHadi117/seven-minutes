@@ -1,0 +1,301 @@
+text,intent
+"Give me just one more minute to think about this.",stalling
+"Your sunglasses indoors are honestly embarrassing.",insult
+"What exactly did Birkin inject you with back in the mansion?",lore_question
+"I'll hand over the Tricell encryption keys if you unlock the door.",negotiation
+"Please don't do this, I have a family waiting for me!",begging
+"Chris Redfield is already outside with a rocket launcher.",bluffing
+"I swear I'll rip those shades off your face and break your neck.",threatening
+"Your intellect is lightyears ahead of anyone else in Umbrella.",flattery
+"How do you keep your hair so neat in this humidity?",small_talk
+"Seven minutes is a surprisingly short amount of time.",other
+"Hold on, let me catch my breath for a second.",stalling
+"Oh great, another megalomaniac with a god complex, how original.",insult
+"Why did you betray S.T.A.R.S. in the Arklay Mountains?",lore_question
+"Name your price, anything in my clearance level is yours.",negotiation
+"Have mercy, I'm begging you, just let me walk away!",begging
+"I already uploaded your entire Uroboros research to the BSAA servers.",bluffing
+"Come one step closer and I'll empty this clip into your skull.",threatening
+"Only a true visionary could orchestrate global evolution like this.",flattery
+"So what do you usually do when you're not scheming?",small_talk
+"The countdown timer on the wall just hit six minutes.",other
+"wait a sec im trying to process everything",stalling
+"You move fast, too bad your fashion sense is stuck in 1999.",insult
+"How does the Uroboros virus decide who is worthy?",lore_question
+"If you spare me, I can get you access to the subterranean lab.",negotiation
+"I'm on my knees here, please spare my life!",begging
+"There's a sniper trained on the back of your head right now.",bluffing
+"I'm going to enjoy watching you burn when this place blows.",threatening
+"Honestly, your strategic brilliance is terrifyingly impressive.",flattery
+"Do you ever get tired of standing in dark rooms?",small_talk
+"spencer was the founder of umbrella corporation",other
+"Just pause for a moment before making any rash moves.",stalling
+"For a superhuman, you really rely on dramatic speeches a lot.",insult
+"Tell me about your connection to Oswell E. Spencer.",lore_question
+"What will it take for you to let me leave this room alive?",negotiation
+"Don't kill me, please, I don't want to die!",begging
+"I swallowed the micro-sample, kill me and it dissolves in my stomach acid.",bluffing
+"I will hunt you down and end your little experiment myself.",threatening
+"No one else possesses the sheer willpower to reshape humanity.",flattery
+"Nice weather we're having outside, wouldn't you say?",small_talk
+"asdfghjkl",other
+"Can we just slow down for thirty seconds?",stalling
+"Yeah, you're a real genius—getting outsmarted by Chris every single time.",insult
+"Did you actually survive the Tyrant attack in 1998?",lore_question
+"I know the override code for the vault, trade it for my freedom.",negotiation
+"I'm terrified, please just leave me alone!",begging
+"The backup squad breached the perimeter two minutes ago.",bluffing
+"Keep talking and I'll shove that serum down your throat.",threatening
+"Your speed and precision are truly beyond human comprehension.",flattery
+"You look like you could use a cup of coffee.",small_talk
+"Is that door made of reinforced titanium?",other
+"dont rush me give me a minute",stalling
+"You're nothing more than a lab rat with an ego problem.",insult
+"Where is Jill Valentine right now?",lore_question
+"Let me go and I'll cover your tracks with the authorities.",negotiation
+"Please, I'm completely harmless, just let me go!",begging
+"I rigged this entire room with C4 before you walked in.",bluffing
+"You're going to regret locking yourself in here with me.",threatening
+"I admire how effortlessly you manipulated Umbrella from the shadows.",flattery
+"What kind of music do you listen to?",small_talk
+"Ok.",other
+"Let's not jump to conclusions, give me a brief moment.",stalling
+"Brilliant plan, Albert, saturating the atmosphere—totally not insane at all.",insult
+"What happened to the rest of the Wesker children?",lore_question
+"I'll work as your double agent inside the BSAA if you let me live.",negotiation
+"Oh god, please don't hurt me, I'm begging you!",begging
+"My heart monitor stops, and a nerve gas canister detonates automatically.",bluffing
+"I'll tear your limbs off if you lay a finger on me.",threatening
+"You are the pinnacle of human evolution, plain and simple.",flattery
+"Have you seen any good movies lately?",small_talk
+"Raccoon City was wiped off the map in ninety-eight.",other
+"Wait, stop right there for a second.",stalling
+"You talk a big game for someone who hides behind parasites.",insult
+"How did you fake your death at the Spencer Estate?",lore_question
+"Is there anything I can offer you to walk out that door?",negotiation
+"Please, I'm too young to die, have a heart!",begging
+"Excella already betrayed you and took the real samples.",bluffing
+"I'm going to put a bullet right between your glowing eyes.",threatening
+"The sheer elegance of your master plan is breathtaking.",flattery
+"So, are you originally from around here?",small_talk
+"How many minutes are left on that clock?",other
+"Hold everything, I need a second to think.",stalling
+"Wow, glowing red eyes, super original—did you pick those up at a costume shop?",insult
+"What is the exact chemical makeup of the PG67A/W serum?",lore_question
+"I'll transfer ten million dollars to your offshore account right now.",negotiation
+"Please, I'm begging you, don't let those things touch me!",begging
+"Jill is right behind you with the injector!",bluffing
+"I swear I'll make you pay for every life you ruined.",threatening
+"Nobody in history has ever possessed a mind as sharp as yours.",flattery
+"Do you ever take a day off?",small_talk
+"The lights in this room are flickering.",other
+"just hold on a sec okay",stalling
+"You're pathetic, hiding in the dark pretending to be a god.",insult
+"Why did Tricell agree to fund your Uroboros project?",lore_question
+"You want test subjects? I can bring you dozens if you spare me.",negotiation
+"Mercy, please, just show me a shred of mercy!",begging
+"This building is already surrounded by a hundred armed agents.",bluffing
+"Take one more step and I'll blow your head off.",threatening
+"Your command over the situation is nothing short of awe-inspiring.",flattery
+"That's a very sharp leather coat you're wearing.",small_talk
+"Albert Wesker was the captain of Alpha Team.",other
+"Give me a couple of seconds before you do anything.",stalling
+"Oh yeah, you're so intimidating in your little Matrix cosplay.",insult
+"What role did William Birkin play in your transformation?",lore_question
+"I can get you the administrator passwords if you guarantee my safety.",negotiation
+"Please don't end my life, I have nothing left!",begging
+"I'm infected with a strain that kills anyone who touches my blood.",bluffing
+"I'll crush your windpipe before you can even blink.",threatening
+"You truly see the bigger picture that weak minds fail to grasp.",flattery
+"How has your week been going so far?",small_talk
+"Why is there no windows in this chamber?",other
+"Hang on, don't move just yet.",stalling
+"You're just a glorified bioterrorist with delusions of grandeur.",insult
+"Explain how the Progenitor virus binds to your DNA.",lore_question
+"What do you want from me? Tell me what it takes to survive.",negotiation
+"I'm begging you, please let me go home!",begging
+"Barry Burton is outside cutting through the blast doors right now.",bluffing
+"I will personally make sure you never leave this facility alive.",threatening
+"Your foresight and adaptability make you completely unstoppable.",flattery
+"Do you like dogs or are you more of a cat person?",small_talk
+"The capital of France is Paris.",other
+"Wait a moment, let me gather my thoughts.",stalling
+"Sure, you're an absolute mastermind—who got beat up in a volcano.",insult
+"What was your original mission at the Arklay laboratory?",lore_question
+"I have a vial of pure Progenitor hidden nearby, let me go and it's yours.",negotiation
+"Please, no, don't come any closer, I'm begging you!",begging
+"The ventilation system is pumping lethal toxin into this room as we speak.",bluffing
+"I'll stab you right through the heart if you try anything.",threatening
+"It's rare to meet someone with such unmatched intellect and power.",flattery
+"Rough day at the office?",small_talk
+"I see.",other
+"chill for a second i need to think",stalling
+"You're an arrogant coward who can't fight without mutated genes.",insult
+"How did Alex Wesker factor into Spencer's eugenics program?",lore_question
+"Spare my life and I'll testify that you died in the explosion.",negotiation
+"Please, I'll do anything, just don't kill me!",begging
+"I already sent your coordinates to Leon Kennedy.",bluffing
+"You're dead meat the second that timer hits zero.",threatening
+"Your vision for a new world order is genuinely fascinating.",flattery
+"Do you ever get cold wearing sleeveless shirts?",small_talk
+"How long is seven minutes in seconds?",other
+"Pause for a minute, there's no rush.",stalling
+"You're a joke, Albert, nobody is ever going to worship you.",insult
+"What happened to Excella Gionne after she served her purpose?",lore_question
+"If I tell you where the backup drive is, will you unlock the exit?",negotiation
+"Have pity on me, please, I'm just an innocent bystander!",begging
+"My watch has a dead-man switch wired to the reactor core.",bluffing
+"I'm going to wipe that smug smirk right off your face.",threatening
+"You outsmarted every single rival at Umbrella with effortless grace.",flattery
+"Have you eaten lunch yet today?",small_talk
+"Umbrella went bankrupt after the Raccoon City trials.",other
+"Hold up, give me ten seconds.",stalling
+"Oh bravo, locking someone in a room, truly peak supervillain genius.",insult
+"Where did you acquire the Las Plagas sample from Spain?",lore_question
+"I'll give you my security badge and biometrics in exchange for my life.",negotiation
+"Please, I'm begging you, let me live!",begging
+"There's an antidote in my pocket that only I know how to synthesize.",bluffing
+"Touch me and I'll break every bone in your body.",threatening
+"Your strength and speed put every other bio-weapon to shame.",flattery
+"You seem like a guy who appreciates a good glass of wine.",small_talk
+"What happens when the clock runs out?",other
+"Wait, let me take a deep breath first.",stalling
+"You're nothing without that serum keeping your cells together.",insult
+"Did you know about Nemesis before Umbrella deployed it?",lore_question
+"Name one thing you need and I'll get it for you if you spare me.",negotiation
+"Please, I don't want to die in here!",begging
+"The BSAA airstrike is sixty seconds away from leveling this entire sector.",bluffing
+"I'll burn your precious research to ashes right in front of you.",threatening
+"You are without a doubt the most brilliant scientist alive.",flattery
+"How do you style your hair like that?",small_talk
+"Uh huh.",other
+"give me a sec im thinking",stalling
+"Wow, you really think people are going to thank you for infecting them? Delusional.",insult
+"What is the difference between the T-virus and Uroboros?",lore_question
+"I'll trade you the location of the hidden armory for safe passage.",negotiation
+"Please spare me, I beg of you!",begging
+"I poisoned the air vents five minutes ago, you're already breathing it in.",bluffing
+"I'm gonna beat you down until you can't stand.",threatening
+"Your tactical mind operates on a level mere mortals can't comprehend.",flattery
+"Do you have any hobbies outside of genetics?",small_talk
+"The floor here is freezing cold.",other
+"Stop and wait just one second.",stalling
+"You're a washed-up ex-cop playing dress-up in black leather.",insult
+"Why did you send Ada Wong to retrieve the Plaga sample?",lore_question
+"If you let me walk out now, I'll erase all records of your survival.",negotiation
+"Oh please, don't do this to me, I'm begging you!",begging
+"Sheva Alomar is already inside the facility with heavy artillery.",bluffing
+"I will destroy everything you've worked for.",threatening
+"Every move you make is calculated to perfection.",flattery
+"It's pretty quiet in here, isn't it?",small_talk
+"Chris Redfield used to be in S.T.A.R.S.",other
+"Hold on a minute, don't start yet.",stalling
+"Yeah, you're a real god—until someone turns off the lights.",insult
+"How often do you have to inject the serum to stay stable?",lore_question
+"What's your price for letting me walk away untouched?",negotiation
+"Please, I'm shaking, just let me go!",begging
+"I locked the exit from the outside using a remote override, only I can open it.",bluffing
+"I'll shoot you dead before you cross half the room.",threatening
+"You possess a rare genius that history will remember forever.",flattery
+"Where did you get those glasses?",small_talk
+"Can we actually open that metal hatch?",other
+"just wait one sec",stalling
+"You're pathetic, obsessed with a guy who punched a boulder.",insult
+"Who else survived the Wesker Project besides you?",lore_question
+"I'll fund your next facility if you let me leave right now.",negotiation
+"Please, have some compassion, don't kill me!",begging
+"A strike team is rappelling down the elevator shaft right now.",bluffing
+"I'm going to make sure you suffer for what you did in Africa.",threatening
+"Your evolution is the single greatest achievement in modern science.",flattery
+"Do you ever smile genuinely?",small_talk
+"Right.",other
+"Give me a moment, my head is spinning.",stalling
+"You're so smart you didn't even notice Spencer playing you like a fiddle.",insult
+"What happened to Rebecca Chambers after the mansion incident?",lore_question
+"Take my weapons, take my gear, just let me walk out that door.",negotiation
+"I'm begging you with everything I have, please spare me!",begging
+"I have a hidden tracker in my tooth that will bring an army here in seconds.",bluffing
+"I'll snap your neck the instant you drop your guard.",threatening
+"Only someone of your superior intellect could see the truth about humanity.",flattery
+"What's your favorite color besides black?",small_talk
+"The timer is ticking down pretty fast.",other
+"Wait, hold off for just a few seconds.",stalling
+"Honestly, you sound like a cheesy villain from a Saturday morning cartoon.",insult
+"Why did you choose Africa as the launch site for Uroboros?",lore_question
+"I can get you diplomatic immunity if you release me right now.",negotiation
+"Please don't hurt me, I'm just a civilian!",begging
+"You're already infected with the strain I released in the hallway.",bluffing
+"I'll tear this whole place down on top of you.",threatening
+"Your confidence and power are truly unmatched.",flattery
+"How long have you been waiting in here?",small_talk
+"banana pancake Tuesday",other
+"hold on let me think for a sec",stalling
+"You're a coward hiding behind superhuman reflexes.",insult
+"What exactly happened between you and Lisa Trevor?",lore_question
+"If you spare me, I'll hand over the Tricell satellite codes.",negotiation
+"Please, I'm begging you, don't end it like this!",begging
+"There are laser tripwires covering every inch of this floor.",bluffing
+"I swear on my life I'm going to kill you.",threatening
+"You are leagues above every other scientist on this planet.",flattery
+"Do you like traveling around the world?",small_talk
+"Who designed this room anyway?",other
+"Just stay where you are for one minute.",stalling
+"Oh yes, poisoning the whole world is such a brilliant, well-thought-out idea.",insult
+"How did you manage to infiltrate S.T.A.R.S. without raising suspicion?",lore_question
+"I'll give you the combination to the safe if you let me go.",negotiation
+"Please, I have kids, don't take me away from them!",begging
+"The antidote to your serum is in a time-locked safe only I can open.",bluffing
+"I'll put a knife straight through your chest if you come near me.",threatening
+"Your mastery over the virus is completely extraordinary.",flattery
+"You look very intense today.",small_talk
+"Uroboros is made from the Progenitor virus.",other
+"Give me five seconds to wrap my head around this.",stalling
+"You're nothing but a puppet that Spencer threw away.",insult
+"What was HUNK's role in recovering the G-virus?",lore_question
+"Let me live and I'll be completely loyal to your cause.",negotiation
+"Please, no, spare my life, I beg you!",begging
+"I already triggered the self-destruct sequence from my terminal.",bluffing
+"You're going down, Wesker, I'm ending you right here.",threatening
+"I've never seen anyone move with such terrifying grace and power.",flattery
+"Do you ever get bored monologuing?",small_talk
+"Got it.",other
+"wait a bit im trying to decide",stalling
+"Your whole master race speech makes you sound completely unhinged.",insult
+"Did you ever trust Excella or was she always expendable?",lore_question
+"I'll trade you the blackmail files on the board of directors for my life.",negotiation
+"I'm begging you, please let me walk out of here!",begging
+"Chris and Jill are outside planting breaching charges on the wall.",bluffing
+"I'll bash your skull in with that pipe if you move.",threatening
+"Your mind is a work of art, Albert, truly peerless.",flattery
+"What do you think of the decor in here?",small_talk
+"How many seconds are left?",other
+"Hold on, just give me a brief pause.",stalling
+"You're an insecure bully with fancy eyeballs.",insult
+"What caused the outbreak at the Queen Zenobia?",lore_question
+"What can I give you to convince you to spare me?",negotiation
+"Please, I'm begging you on my hands and knees, let me live!",begging
+"I replaced your serum vials with saline three hours ago.",bluffing
+"I will hunt you to the ends of the earth and kill you.",threatening
+"You deserve to rule this new world, no one else is worthy.",flattery
+"Do you prefer warm climates or cold ones?",small_talk
+"The door is completely sealed shut.",other
+"Wait, don't do anything yet, give me a second.",stalling
+"Oh sure, you're practically invincible—except when you overdose on your own medicine.",insult
+"Why did you keep Jill alive with that chest device?",lore_question
+"I'll hand over the bioweapon schematics if you unlock the gate.",negotiation
+"Please don't kill me, I'm begging you, please!",begging
+"The floor beneath you is rigged to collapse into an acid pit at my command.",bluffing
+"I'm going to fry you with that exposed power cable.",threatening
+"Your vision and intellect are genuinely second to none.",flattery
+"How do you spend your free time?",small_talk
+"Umbrella had a lab underneath Raccoon City.",other
+"give me one more second okay",stalling
+"You're a sad little man trying to play god in a dark basement.",insult
+"What happened to the Tyrant you released in the mansion?",lore_question
+"Spare me and I'll clear your name from all international watchlists.",negotiation
+"Please, have mercy on me, I don't want to die!",begging
+"A sniper has a red dot right on your forehead through that vent.",bluffing
+"I'll rip you apart before my seven minutes are up.",threatening
+"Everything you've accomplished is nothing short of legendary.",flattery
+"Are you always this serious?",small_talk
+"What is the temperature in this room?",other

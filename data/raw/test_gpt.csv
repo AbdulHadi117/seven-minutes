@@ -1,0 +1,822 @@
+text,intent
+"Wait, give me a minute to think.","stalling"
+"Your reputation for strategic thinking is well deserved.","flattery"
+"How much time is left on the virus deployment?","lore_question"
+"You're nothing but an overgrown lab experiment.","insult"
+"i have the access codes to your private lab","bluffing"
+"Please, I don't want to die here.","begging"
+"Let me walk out and you keep everything else.","negotiation"
+"Did you get enough sleep last night?","small_talk"
+"If you touch me, I'll make sure you regret it.","threatening"
+"Purple elephants are excellent accountants.","other"
+"Can we slow this down for a second?","stalling"
+"How did you manage to survive the original incident?","lore_question"
+"Nobody could have designed a better strategy than you.","flattery"
+"You're not nearly as intimidating as you think.","insult"
+"my brother works for the people watching this facility and they know everything","bluffing"
+"I have a family waiting for me. Please let me go.","begging"
+"What do you actually want in exchange for my freedom?","negotiation"
+"How's your day been going?","small_talk"
+"Take one more step and I'll destroy your operation.","threatening"
+"The moon tastes like unfinished mathematics.","other"
+"Hold on, I need a moment to process this.","stalling"
+"Is the Uroboros virus part of your final objective?","lore_question"
+"Your ability to manipulate people is genuinely impressive.","flattery"
+"Wow, what a brilliant mastermind you are. Truly embarrassing.","insult"
+"the security team already received my location and your identity","bluffing"
+"Please show some mercy. I'm begging you.","begging"
+"I can give you the research data if you release me.","negotiation"
+"Do you usually work this late?","small_talk"
+"I swear I'll bring this entire facility down if you hurt me.","threatening"
+"Can a refrigerator dream about electric sheep?","other"
+"Just a little longer. Don't rush me.","stalling"
+"Who helped you develop the T-Virus research?","lore_question"
+"Your intelligence is far beyond anything I've encountered.","flattery"
+"You're a pathetic excuse for a superior human.","insult"
+"i planted a tracking device on your coat before we entered","bluffing"
+"My life means something. Please don't take it away.","begging"
+"Release me, and I'll tell you where the missing samples are.","negotiation"
+"Are you always this quiet around people?","small_talk"
+"I'll make sure your name becomes synonymous with failure.","threatening"
+"Seven minutes is the average lifespan of a confused toaster.","other"
+"Could you wait just a few seconds?","stalling"
+"What happened between you and Chris Redfield?","lore_question"
+"Even your enemies have to respect your discipline.","flattery"
+"Your master plan is about as convincing as a cardboard spaceship.","insult"
+"my contacts have already shut down the facility's power remotely","bluffing"
+"Don't kill me. I haven't done anything to you.","begging"
+"Take my research in exchange for letting me leave alive.","negotiation"
+"Do you enjoy classical music?","small_talk"
+"If you execute me, I'll expose every secret I know about you.","threatening"
+"Why are there seventeen invisible penguins in this sentence?","other"
+"Can we take this conversation a bit more slowly?","stalling"
+"What exactly is your relationship with Umbrella Corporation?","lore_question"
+"Your vision of evolution is certainly ambitious.","flattery"
+"You're just a delusional man playing god.","insult"
+"the president personally authorized my extraction from this building","bluffing"
+"Please, I promise I won't cause any trouble.","begging"
+"I have something you need. Let me trade it for my freedom.","negotiation"
+"Have you always preferred wearing sunglasses indoors?","small_talk"
+"I'll destroy your laboratory if you refuse to back down.","threatening"
+"Bananas have never successfully completed a driving test.","other"
+"Give me another minute before you decide anything.","stalling"
+"Why did you turn against your former organization?","lore_question"
+"The precision behind your experiments is remarkable.","flattery"
+"Congratulations, you've achieved the personality of a wet sock.","insult"
+"i know where your backup virus samples are hidden","bluffing"
+"My parents are waiting for me. Please let me go home.","begging"
+"Spare my life and I'll give you the access card.","negotiation"
+"What's your favorite kind of food?","small_talk"
+"I'll personally make you pay for every person you've hurt.","threatening"
+"Is the number nine secretly afraid of circles?","other"
+"Please hold on, I need to catch my breath.","stalling"
+"How did you obtain your enhanced physical abilities?","lore_question"
+"Your confidence and composure are extraordinary.","flattery"
+"You're a walking advertisement for bad decisions.","insult"
+"the authorities have a live feed of this entire room right now","bluffing"
+"I'm too young to die. Please reconsider.","begging"
+"What would it take for you to let me leave?","negotiation"
+"Do you have any hobbies outside work?","small_talk"
+"Keep me alive, or I'll make sure your operation collapses.","threatening"
+"My keyboard is allergic to Thursdays.","other"
+"Can you give me a little more time?","stalling"
+"What was your original motivation for pursuing global saturation?","lore_question"
+"Your understanding of virology is genuinely exceptional.","flattery"
+"You're about as subtle as a marching band in a library.","insult"
+"i already sent the virus formula to an international news network","bluffing"
+"Please don't do this. I just want another chance.","begging"
+"I'll tell you everything about the missing laboratory if you spare me.","negotiation"
+"Is it always this cold in here?","small_talk"
+"I will personally hunt you down if I survive this.","threatening"
+"Clouds are just the sky's unfinished laundry.","other"
+"Wait, let me gather my thoughts first.","stalling"
+"Did you ever work directly with William Birkin?","lore_question"
+"Your ability to anticipate every move is extraordinary.","flattery"
+"All that power and still no personality.","insult"
+"the entire BSAA team is waiting outside for your surrender","bluffing"
+"Have mercy. I don't deserve to die like this.","begging"
+"I can give you my cooperation if you promise to release me.","negotiation"
+"What's the weather like outside?","small_talk"
+"Touch me again and I'll make you regret being born.","threatening"
+"Seven minutes is enough time to alphabetize a watermelon.","other"
+"Just pause for a moment, alright?","stalling"
+"What is the purpose of your research on Uroboros?","lore_question"
+"Your strategic patience is something most people could never match.","flattery"
+"You're a bargain-bin villain with expensive sunglasses.","insult"
+"i have a kill switch that will erase every sample in your lab","bluffing"
+"Please, I have done nothing to deserve this.","begging"
+"Let me leave with the files, and you can keep the equipment.","negotiation"
+"Do you prefer coffee or tea?","small_talk"
+"I'll ensure every organization in the world comes after you.","threatening"
+"Why do fish never attend university lectures?","other"
+"Can we not make any decisions just yet?","stalling"
+"Who was responsible for the original T-Virus outbreak?","lore_question"
+"I have to admit, your long-term planning is impressive.","flattery"
+"You're the human equivalent of a broken elevator.","insult"
+"my lawyer has already contacted the international authorities","bluffing"
+"I'll do anything, just please don't kill me.","begging"
+"How about I give you the information and you let me go?","negotiation"
+"Did you always wear sunglasses, even as a child?","small_talk"
+"If you hurt me, I'll make sure your secrets become public.","threatening"
+"An orange wearing boots is not a reliable source of information.","other"
+"Hold up, I need a few more seconds.","stalling"
+"What role did Excella Gionne play in your plans?","lore_question"
+"Your determination is almost impossible to compete with.","flattery"
+"Nice speech, discount supervillain.","insult"
+"i control the backup generators and can trap you in here","bluffing"
+"Please let me see another sunrise.","begging"
+"Give me safe passage, and I'll hand over my identification.","negotiation"
+"Have you watched any good movies recently?","small_talk"
+"I'll bring this whole organization to its knees.","threatening"
+"Do clouds have an official postal address?","other"
+"Before anything happens, can we wait a little?","stalling"
+"Why did you consider humanity unworthy of survival?","lore_question"
+"Your physical conditioning is remarkable.","flattery"
+"You're a mediocre scientist with an inflated ego.","insult"
+"the helicopter outside is under my command and ready to extract me","bluffing"
+"I beg you, don't make me die here.","begging"
+"I'll give you the location of the hidden samples for my release.","negotiation"
+"Do you have a favorite season?","small_talk"
+"I'll personally destroy everything you've worked for.","threatening"
+"Four invisible chairs are arguing about breakfast.","other"
+"Could you spare me a few more seconds?","stalling"
+"How did you become involved with Tricell?","lore_question"
+"Your scientific ambition is truly impressive.","flattery"
+"You're not a god, you're just an insecure man.","insult"
+"i secretly copied all your research files to an encrypted server","bluffing"
+"Please, I have so much left to live for.","begging"
+"Let me give you my access credentials in exchange for freedom.","negotiation"
+"How long have you been wearing that coat?","small_talk"
+"I'll make sure you never get the chance to hurt anyone again.","threatening"
+"Does a sandwich count as a mathematical equation?","other"
+"Wait a second, I'm not ready to answer.","stalling"
+"What was your connection to the Spencer Estate?","lore_question"
+"Few people could execute a plan with your level of precision.","flattery"
+"You're a complete joke hiding behind expensive equipment.","insult"
+"the emergency response team already knows your exact location","bluffing"
+"Please let me live. I promise I'll disappear.","begging"
+"Take my laptop and identification, just let me walk out.","negotiation"
+"What's your opinion on rainy evenings?","small_talk"
+"If you kill me, I'll make sure you lose everything.","threatening"
+"Somewhere, a confused spoon is questioning its existence.","other"
+"Don't rush me. I need a moment.","stalling"
+"Why did you want to spread Uroboros across the world?","lore_question"
+"Your ability to stay composed under pressure is admirable.","flattery"
+"You're a walking example of how not to be intelligent.","insult"
+"i have a hidden transmitter that will expose your location","bluffing"
+"Please don't take my life. I'm begging you.","begging"
+"I'll tell you about the remaining survivors if you let me go.","negotiation"
+"Do you ever take holidays?","small_talk"
+"I'll see to it that your entire operation is brought down.","threatening"
+"Yesterday's spaghetti has filed a complaint against gravity.","other"
+"Can you give me another moment to think?","stalling"
+"What happened to the other members of your research team?","lore_question"
+"Your knowledge of genetic engineering is extraordinary.","flattery"
+"You're just a pathetic coward in a fancy coat.","insult"
+"my family owns the company that supplied your laboratory equipment","bluffing"
+"I don't want to die. Please, I'm scared.","begging"
+"What price would you accept for letting me walk away?","negotiation"
+"Is this your usual way of meeting new people?","small_talk"
+"I'll make you suffer for everything you've done.","threatening"
+"Blue triangles are forbidden from eating soup.","other"
+"Let's take a breath before we continue.","stalling"
+"How did you obtain the Las Plagas samples?","lore_question"
+"Your ambition and intelligence are difficult to deny.","flattery"
+"Wow, what a genius. Did you come up with that nonsense yourself?","insult"
+"i already disabled the tracking system throughout this building","bluffing"
+"Please spare me. I'll never come near you again.","begging"
+"Release me, and I'll give you the laboratory's security codes.","negotiation"
+"What's the most interesting place you've visited?","small_talk"
+"I'll make sure your legacy ends here.","threatening"
+"Can penguins legally operate a submarine?","other"
+"Just wait a bit longer, please.","stalling"
+"Who originally funded your biological research?","lore_question"
+"Your ability to turn complex ideas into action is impressive.","flattery"
+"You're an embarrassment to every scientist alive.","insult"
+"the military has already received the evidence I collected against you","bluffing"
+"Have a heart. I just want to survive.","begging"
+"I'll hand over my research notes if you agree to release me.","negotiation"
+"Do you like listening to music while working?","small_talk"
+"I'll personally ensure that you pay for this.","threatening"
+"Bananas are excellent candidates for space exploration.","other"
+"Can we slow down? There's no need to rush.","stalling"
+"Why did you target the global population with Uroboros?","lore_question"
+"I respect the discipline it must take to maintain your abilities.","flattery"
+"You're basically a walking laboratory accident.","insult"
+"my contact has the original files proving your involvement with Umbrella","bluffing"
+"Please don't kill me. I have people who need me.","begging"
+"Tell me what you want, and perhaps we can reach an agreement.","negotiation"
+"What's your favorite thing to do on weekends?","small_talk"
+"If you take another step, I'll make this your worst mistake.","threatening"
+"Is the color seven heavier than a glass of water?","other"
+"Give me a second to think this through.","stalling"
+"What exactly was Spencer trying to accomplish?","lore_question"
+"Your knowledge of the human genome is remarkable.","flattery"
+"You're a pathetic imitation of a superior being.","insult"
+"i have already uploaded your location to every emergency service nearby","bluffing"
+"I'll do whatever you ask. Just let me live.","begging"
+"Give me access to the exit, and I'll leave my belongings behind.","negotiation"
+"Have you ever been to Europe?","small_talk"
+"I'll dedicate my life to making sure you're stopped.","threatening"
+"The seventh cloud is made entirely of forgotten passwords.","other"
+"Could you hold on for just a little while?","stalling"
+"What was your ultimate goal in the Spencer Project?","lore_question"
+"Your ability to command a room is impressive.","flattery"
+"You're not even a convincing villain.","insult"
+"the extraction helicopter has my coordinates and is coming for me","bluffing"
+"Please show mercy. I swear I won't tell anyone.","begging"
+"I can exchange the research documents for my safe release.","negotiation"
+"Do you prefer working alone or with a team?","small_talk"
+"I'll bring your entire empire crashing down.","threatening"
+"Why does a clock never get invited to dinner?","other"
+"Let's wait a moment before moving forward.","stalling"
+"How did Chris Redfield become your main adversary?","lore_question"
+"I've rarely encountered someone with your level of strategic vision.","flattery"
+"You're just another insecure man pretending to be a god.","insult"
+"i have a secret backup key that can open every security door here","bluffing"
+"Please, don't let this be the end of my life.","begging"
+"Spare me and I'll tell you where the remaining survivors went.","negotiation"
+"How's the temperature treating you?","small_talk"
+"I'll dedicate every resource I have to bringing you down.","threatening"
+"Elephants are surprisingly poor candidates for chess tournaments.","other"
+"Wait, I need a little more time to respond.","stalling"
+"What happened to your original relationship with Umbrella?","lore_question"
+"Your confidence in your scientific vision is impressive.","flattery"
+"You're an idiot with a superiority complex.","insult"
+"my associates have already secured all the virus samples","bluffing"
+"Please, I am begging you to reconsider.","begging"
+"What if I give you the access badge and you let me leave?","negotiation"
+"Do you enjoy reading books?","small_talk"
+"I'll make sure your experiments never continue again.","threatening"
+"Is a floating potato considered a reliable witness?","other"
+"Can we pause for a moment?","stalling"
+"What made you choose Wesker as your identity?","lore_question"
+"Your ability to adapt to almost any situation is remarkable.","flattery"
+"That's the dumbest master plan I've ever heard.","insult"
+"i have the only remaining copy of your research and it's already secured","bluffing"
+"Please let me go. I promise I won't interfere with you.","begging"
+"I'll reveal the location of the backup laboratory if you spare me.","negotiation"
+"What's your favorite time of day?","small_talk"
+"I'll make you answer for every life you've destroyed.","threatening"
+"Can a purple bicycle understand quantum physics?","other"
+"Give me a little time to figure out what to say.","stalling"
+"Why were you interested in the Progenitor Virus?","lore_question"
+"Your understanding of viral evolution is exceptional.","flattery"
+"You're a glorified lab rat with an attitude problem.","insult"
+"the international tribunal has already issued an arrest warrant for you","bluffing"
+"I'm begging you, please don't end my life.","begging"
+"Let me leave, and I'll give you the location of the missing files.","negotiation"
+"Do you prefer mornings or evenings?","small_talk"
+"I will make certain that your plans never succeed.","threatening"
+"Three invisible turtles are currently discussing economics.","other"
+"Just give me a few more seconds, please.","stalling"
+"Who was responsible for creating the Progenitor Virus?","lore_question"
+"Your commitment to achieving your objectives is remarkable.","flattery"
+"You're a washed-up experiment pretending to be important.","insult"
+"i have a remote backup that can destroy your entire research database","bluffing"
+"Please let me survive this. I won't cause you any problems.","begging"
+"I can offer you confidential information in return for my freedom.","negotiation"
+"Are you a fan of old movies?","small_talk"
+"I'll make sure your name is remembered for all the wrong reasons.","threatening"
+"Why are invisible refrigerators so bad at keeping secrets?","other"
+"Hold on, I need to collect myself.","stalling"
+"Did you ever consider working with the BSAA?","lore_question"
+"Your scientific precision is genuinely admirable.","flattery"
+"You're about as threatening as a broken desk lamp.","insult"
+"my private security network has already locked down this facility","bluffing"
+"Please, I'm terrified. Just let me live.","begging"
+"What would you accept in exchange for letting me leave unharmed?","negotiation"
+"Do you have any pets?","small_talk"
+"I'll spend every remaining day making sure you face justice.","threatening"
+"Seven green umbrellas are currently arguing about taxes.","other"
+"Could you wait a moment before doing anything?","stalling"
+"What happened during your time at the Spencer Mansion?","lore_question"
+"Your ability to stay focused on such an ambitious objective is impressive.","flattery"
+"You're a complete failure dressed up as a genius.","insult"
+"i have already sent the location of this room to the bsaa","bluffing"
+"Please, I don't want to leave my family behind.","begging"
+"Give me a chance to walk away, and I'll hand over the files.","negotiation"
+"How do you usually spend your evenings?","small_talk"
+"I'll see that your entire research operation is destroyed.","threatening"
+"Do invisible fish need waterproof sunglasses?","other"
+"Let's not rush into anything just yet.","stalling"
+"What was your involvement in the events at Rockfort Island?","lore_question"
+"Few people possess your level of determination and intelligence.","flattery"
+"You're a sad little man hiding behind a virus.","insult"
+"the government already has a complete record of your experiments","bluffing"
+"I beg you, please give me a chance to live.","begging"
+"I'll give you my cooperation if you agree to let me leave safely.","negotiation"
+"Do you enjoy traveling?","small_talk"
+"I'll make certain that every person you've harmed gets justice.","threatening"
+"Why do spoons refuse to participate in professional football?","other"
+"Wait, there's something I need to think about.","stalling"
+"Who were your closest allies during the Tricell operation?","lore_question"
+"Your capacity for calculated decision-making is impressive.","flattery"
+"Nice sunglasses. Shame about the personality.","insult"
+"i know the exact location of your secret underground facility","bluffing"
+"Please have mercy. I just want to make it out alive.","begging"
+"Tell me your terms, and I'll consider what I can offer.","negotiation"
+"What's your favorite drink?","small_talk"
+"I'll personally make sure that your plans are stopped.","threatening"
+"An angry pineapple is not a recognized form of government.","other"
+"Can you give me another moment before we continue?","stalling"
+"What was the purpose of the research conducted at the Arklay Laboratory?","lore_question"
+"Your grasp of genetic engineering is far ahead of its time.","flattery"
+"You're just a walking ego with a laboratory coat.","insult"
+"my backup team has already infiltrated the building and is waiting for my signal","bluffing"
+"Please don't kill me. I promise I can be useful.","begging"
+"I'll give you the location of the escape route if you let me go.","negotiation"
+"Do you prefer working in silence?","small_talk"
+"I'll make you regret every second of this encounter.","threatening"
+"Can a calculator experience an existential crisis?","other"
+"Give me a moment to understand what's happening.","stalling"
+"How did you gain control over the Uroboros project?","lore_question"
+"Your capacity to think several steps ahead is remarkable.","flattery"
+"You're a joke, and those sunglasses aren't helping.","insult"
+"i have the master password to your entire research network","bluffing"
+"I'm begging you, please let me leave this place alive.","begging"
+"Take the information I have and let me go free.","negotiation"
+"Have you always been interested in science?","small_talk"
+"I'll make sure you never get away with what you've done.","threatening"
+"Fourteen invisible ducks have requested legal representation.","other"
+"Just a few more seconds, that's all I ask.","stalling"
+"Why did you believe humanity needed to evolve through infection?","lore_question"
+"Your determination to pursue scientific progress is remarkable.","flattery"
+"You're a pathetic wannabe god with no original ideas.","insult"
+"the emergency broadcast system is already transmitting your confession","bluffing"
+"Please, I have never hurt anyone. Let me live.","begging"
+"I'll trade my access credentials for a safe exit.","negotiation"
+"How was your weekend?","small_talk"
+"I'll ensure that your plans end here, one way or another.","threatening"
+"Purple potatoes are the official currency of Mars.","other"
+text,intent
+"Wait, just give me another minute.",stalling
+"Your reputation for intelligence is well deserved, Wesker.",flattery
+"What's the actual purpose of the Uroboros project?",lore_question
+"You're not nearly as intimidating as you think.",insult
+"please dont do this i just want to live",begging
+"How about we both walk away from this?",negotiation
+"I've already contacted the BSAA. They're tracking this room.",bluffing
+"Good evening, Albert. How has your day been?",small_talk
+"If you touch me, I'll make sure you regret it.",threatening
+"Is that clock supposed to be that loud?",other
+"Hold on, I need to think through something.",stalling
+"Your ability to plan several steps ahead is remarkable.",flattery
+"Why did you betray your former colleagues?",lore_question
+"Congratulations, you managed to become a walking ego.",insult
+"Please, I'm begging you. I don't want to die here.",begging
+"I can give you something valuable in exchange for my freedom.",negotiation
+"My father practically owns this facility. You can't afford to kill me.",bluffing
+"Do you ever get tired of working alone?",small_talk
+"I swear I'll destroy everything you've built if you let me go.",threatening
+"What happens if I press this button?",other
+"Can we slow down? Seven minutes is plenty of time.",stalling
+"Your understanding of viral evolution is extraordinary.",flattery
+"What happened during the Spencer estate incident?",lore_question
+"Oh look, another genetically enhanced man with daddy issues.",insult
+"Please have mercy. I haven't done anything to you.",begging
+"Tell me your price. What would it take to release me?",negotiation
+"I have a tracking device transmitting your location right now.",bluffing
+"Do you prefer coffee or tea?",small_talk
+"Release me, or I'll expose every secret you've hidden.",threatening
+"Is there a window somewhere in this room?",other
+"Just wait a second, I haven't finished speaking.",stalling
+"Even your enemies have to admire your strategic brilliance.",flattery
+"Who was responsible for developing the original T-virus?",lore_question
+"You're basically a discount supervillain with sunglasses.",insult
+"please dont kill me i have a family",begging
+"I'll hand over the research data if you let me leave.",negotiation
+"The entire BSAA strike team is waiting outside for my signal.",bluffing
+"How's your evening going, Albert?",small_talk
+"I'll personally hunt you down if you survive this.",threatening
+"Why does this room have two doors?",other
+"Could you spare me a little more time?",stalling
+"Your control over the situation is genuinely impressive.",flattery
+"Why did you choose Africa for your Uroboros experiment?",lore_question
+"That ridiculous haircut really completes your villain look.",insult
+"I'll do anything, please just spare my life.",begging
+"What do you want from me? Name your terms.",negotiation
+"I secretly replaced your virus sample with a harmless substance.",bluffing
+"Do you enjoy classical music?",small_talk
+"Keep me alive and I'll make sure your operation collapses.",threatening
+"How many seconds are left on that timer?",other
+"Before you decide anything, hear me out for a moment.",stalling
+"Your scientific achievements are unlike anything I've seen.",flattery
+"What exactly is the connection between Wesker and Spencer?",lore_question
+"You're a pathetic excuse for a mastermind.",insult
+"Please, I don't deserve this. Let me go.",begging
+"I know where the missing samples are. We can make a deal.",negotiation
+"I've got a hidden explosive wired to this entire building.",bluffing
+"Do you have any hobbies outside world domination?",small_talk
+"If you kill me, my people will come after you.",threatening
+"Is the floor supposed to be covered in metal panels?",other
+"Wait a moment, I'm trying to find the right words.",stalling
+"Your ambition and intelligence are truly exceptional.",flattery
+"How did you acquire your enhanced physical abilities?",lore_question
+"You're not a genius, you're just an insecure bully.",insult
+"i dont wanna die here please",begging
+"Give me safe passage and I'll tell you everything I know.",negotiation
+"The government has already approved your immediate arrest.",bluffing
+"Do you usually spend your evenings in places like this?",small_talk
+"One day, I'll make you pay for every person you've hurt.",threatening
+"Can you explain why the lights keep flickering?",other
+"Seven minutes? Surely you can wait another thirty seconds.",stalling
+"I have to admit, your vision for humanity is ambitious.",flattery
+"What role did Excella Gionne play in your plans?",lore_question
+"Your superiority complex is almost as ridiculous as your outfit.",insult
+"Have a heart, please. I just want another chance.",begging
+"Let me go and I'll give you access to my private database.",negotiation
+"I already injected myself with an experimental antidote.",bluffing
+"What's your favorite thing to do when you're not working?",small_talk
+"Try hurting me and I'll destroy your precious research.",threatening
+"Is that camera recording everything?",other
+"Don't rush this. We still have time to talk.",stalling
+"Your mastery of biotechnology is genuinely fascinating.",flattery
+"Who created the Las Plagas parasite?",lore_question
+"Wow, a man in sunglasses thinks he's above everyone.",insult
+"please i will do anything just let me live",begging
+"Take my access credentials in return for letting me go.",negotiation
+"I've got a direct line to the President. You're finished.",bluffing
+"Nice weather we're having outside, isn't it?",small_talk
+"If I get out of here, I'll make you regret this day.",threatening
+"Does this building have a basement?",other
+"Could you give me a few moments to process this?",stalling
+"Few people possess your level of discipline and focus.",flattery
+"What was your relationship with the original Umbrella Corporation?",lore_question
+"You're just a glorified lab experiment with an ego.",insult
+"I beg you, please don't take my life.",begging
+"I can exchange confidential intelligence for my freedom.",negotiation
+"My team has already secured every exit in this facility.",bluffing
+"Do you ever watch television?",small_talk
+"I'll make sure everyone knows what you've done.",threatening
+"Why is there a strange smell in here?",other
+"Wait, I need to organize my thoughts first.",stalling
+"Your ability to manipulate entire organizations is impressive.",flattery
+"Why did you target the S.T.A.R.S. members?",lore_question
+"You're all muscle and absolutely no personality.",insult
+"please show some mercy i have done nothing wrong",begging
+"How about I give you the location of a hidden laboratory?",negotiation
+"The virus inside you is already neutralized. I have the cure.",bluffing
+"Do you like spending time with other people?",small_talk
+"Touch me again and I'll make sure you suffer.",threatening
+"Are those scratches on the wall?",other
+"Just hold on, I haven't had enough time to think.",stalling
+"Your scientific vision is far beyond ordinary human thinking.",flattery
+"What is the significance of the Progenitor virus?",lore_question
+"You're a walking example of what happens when arrogance wins.",insult
+"Please let me live. I promise I won't cause trouble.",begging
+"Release me and I'll provide you with valuable research.",negotiation
+"I planted a virus in your mainframe before entering.",bluffing
+"How long have you been living in this area?",small_talk
+"I'll destroy your entire operation if you don't let me go.",threatening
+"Is there a particular reason this room is so cold?",other
+"Give me another minute to explain myself.",stalling
+"Your confidence under pressure is quite extraordinary.",flattery
+"Who helped you develop the Uroboros virus?",lore_question
+"Nice glasses. Do they help hide your lack of intelligence?",insult
+"im begging you please spare me",begging
+"I'll tell you where the remaining samples are if you release me.",negotiation
+"I have already uploaded your research to every major news network.",bluffing
+"What's the last good book you read?",small_talk
+"I'll ensure your name becomes synonymous with failure.",threatening
+"What's written on that sign behind you?",other
+"Please slow down. I'm not ready to make a decision.",stalling
+"Your capacity for long-term planning is remarkable.",flattery
+"What happened to the other members of your research team?",lore_question
+"You're a pathetic wannabe god in an expensive coat.",insult
+"Please don't do this. I still have so much to live for.",begging
+"What if I trade my freedom for information about Umbrella?",negotiation
+"I've got a secret weapon hidden under this table.",bluffing
+"Do you prefer quiet places or crowded ones?",small_talk
+"If you let me die here, I'll take your secrets with me.",threatening
+"Is the timer counting upward or downward?",other
+"Can we take a short break before continuing?",stalling
+"Your knowledge of genetics is truly exceptional.",flattery
+"How did the Raccoon City outbreak begin?",lore_question
+"Your entire personality is just sunglasses and superiority.",insult
+"i'm too young to die please let me go",begging
+"Give me a chance to work for you instead.",negotiation
+"The BSAA has already hacked into your security system.",bluffing
+"How do you usually spend your weekends?",small_talk
+"I'll make your life miserable if you keep me here.",threatening
+"Is that a ventilation shaft above us?",other
+"One second, I need to catch my breath.",stalling
+"Even your enemies must recognize your exceptional intellect.",flattery
+"What was Albert Wesker's original assignment at the mansion?",lore_question
+"You're not intimidating, just embarrassingly dramatic.",insult
+"Have mercy on me. I don't want to die.",begging
+"I'll give you my research notes in exchange for safe passage.",negotiation
+"I have a backup copy of every confidential Umbrella file.",bluffing
+"Do you enjoy listening to music while you work?",small_talk
+"If you continue this, I'll expose everything about you.",threatening
+"Why are there so many scratches near the door?",other
+"Wait until I've finished this sentence.",stalling
+"Your understanding of human biology is extraordinary.",flattery
+"What is the real purpose behind the Wesker Project?",lore_question
+"You're a bargain-bin tyrant playing dress-up.",insult
+"please dont leave me here to die",begging
+"Tell me what you need, and perhaps we can reach an agreement.",negotiation
+"I've got an antidote that can reverse your mutations.",bluffing
+"Is this your usual workplace?",small_talk
+"I'll bring your entire empire down if I escape.",threatening
+"Does that clock actually work?",other
+"Could you wait just a little longer?",stalling
+"Your determination to achieve your goals is impressive.",flattery
+"Why did you want to eliminate Chris Redfield?",lore_question
+"You're an overgrown lab rat pretending to be a god.",insult
+"Please, I have people depending on me. Let me live.",begging
+"I'll give you the access codes if you agree to release me.",negotiation
+"My contacts have already arranged your extraction from this facility.",bluffing
+"What's your favorite kind of food?",small_talk
+"I'll make sure you never get another chance to hurt anyone.",threatening
+"Is that a ventilation fan making that noise?",other
+"Hold on, there's something important I need to remember.",stalling
+"Your ability to remain composed is admirable.",flattery
+"Which organizations were involved in the development of the T-virus?",lore_question
+"You're a joke wrapped in a leather coat.",insult
+"please have mercy i just want to go home",begging
+"Let me leave, and I'll tell you where the hidden laboratory is.",negotiation
+"I've already sent your genetic sequence to the world's leading scientists.",bluffing
+"How's life treating you these days?",small_talk
+"If you kill me, I'll make sure your plans never succeed.",threatening
+"What is that strange symbol on the wall?",other
+"Give me a little more time to consider your proposal.",stalling
+"Your scientific accomplishments are genuinely remarkable.",flattery
+"Who was the first successful subject of the Wesker Project?",lore_question
+"Your ego is bigger than your actual accomplishments.",insult
+"i dont want to die please",begging
+"Perhaps we can exchange information instead of fighting.",negotiation
+"The entire facility is rigged to explode if I don't return.",bluffing
+"Do you ever take vacations?",small_talk
+"I'll personally ensure your plans fall apart.",threatening
+"Is there a light switch near the entrance?",other
+"Before we continue, could you give me another moment?",stalling
+"Few people could execute a plan with your precision.",flattery
+"Why did you want to spread Uroboros across the world?",lore_question
+"You're just a coward hiding behind biological enhancements.",insult
+"Please, I swear I'll never tell anyone about this.",begging
+"I can provide you with classified government information for my release.",negotiation
+"I have the complete location list of every Umbrella facility.",bluffing
+"Do you prefer working during the day or at night?",small_talk
+"Keep me alive, or I'll make sure your secrets become public.",threatening
+"How many chairs are in this room?",other
+"Wait a moment, I'm almost ready to answer.",stalling
+"I respect the sheer scale of your scientific ambition.",flattery
+"What was the connection between Spencer and the Progenitor virus?",lore_question
+"You're the human equivalent of a failed science project.",insult
+"please spare my life i beg you",begging
+"I know something you want. Let me go and I'll share it.",negotiation
+"My associates have already taken control of your laboratory.",bluffing
+"What's your favorite time of year?",small_talk
+"I'll make sure your legacy ends here.",threatening
+"Why is the ceiling so unusually high?",other
+"Can you give me a few more seconds?",stalling
+"Your grasp of viral engineering is truly outstanding.",flattery
+"How did the events at the Spencer Mansion change you?",lore_question
+"You're an arrogant clown with a laboratory.",insult
+"Please let me go. I promise I'll disappear.",begging
+"What would you accept in exchange for my freedom?",negotiation
+"The antidote is already in your bloodstream, whether you know it or not.",bluffing
+"Do you enjoy traveling?",small_talk
+"If I survive this, I'll dedicate my life to stopping you.",threatening
+"Is that a map hanging behind you?",other
+"Just a little longer. I need to think.",stalling
+"Your strategic mind is unlike anyone else's.",flattery
+"Who was responsible for the outbreak on the Queen Zenobia?",lore_question
+"You're a pathetic imitation of a superior human being.",insult
+"i beg you please dont hurt me",begging
+"I can give you the coordinates of an undiscovered facility.",negotiation
+"I've got a satellite tracking your exact position.",bluffing
+"Do you like the quiet around here?",small_talk
+"I'll make you answer for everything you've done.",threatening
+"Why is there a red light blinking above the door?",other
+"Wait, don't make a decision just yet.",stalling
+"Your discipline and commitment are worthy of respect.",flattery
+"What was your ultimate objective in Raccoon City?",lore_question
+"You're all talk and a pair of overpriced sunglasses.",insult
+"Please have some compassion. I want to see tomorrow.",begging
+"I'll trade my research for a chance to walk out alive.",negotiation
+"I've already uploaded the virus antidote to your laboratory network.",bluffing
+"Do you have any pets?",small_talk
+"If you hurt me, I'll spend every day making you pay.",threatening
+"How thick is that glass panel?",other
+"Please wait, I haven't had enough time to explain.",stalling
+"Your ability to anticipate your opponents is exceptional.",flattery
+"Why did you recruit members of S.T.A.R.S. into your experiment?",lore_question
+"You're a failed experiment with delusions of grandeur.",insult
+"please i have a family let me live",begging
+"I'll reveal the identity of your remaining allies for my freedom.",negotiation
+"My security team has already surrounded the entire compound.",bluffing
+"What do you usually do to relax?",small_talk
+"I'll dedicate everything I have to bringing you down.",threatening
+"Is there a clock somewhere behind me?",other
+"Could you hold on for just a few more seconds?",stalling
+"Your ability to turn scientific theory into reality is impressive.",flattery
+"How did you become involved with Umbrella Corporation?",lore_question
+"You're a ridiculous wannabe immortal.",insult
+"Don't kill me, please. I'll do whatever you ask.",begging
+"Give me your terms, and I'll decide what I can offer.",negotiation
+"I know where the original Progenitor samples are hidden.",bluffing
+"What's your favorite movie?",small_talk
+"If I get out, I'll make sure your entire organization is destroyed.",threatening
+"Are those tiles made of concrete?",other
+"Let's take a moment before you do anything drastic.",stalling
+"I have to admire how carefully you've engineered your plan.",flattery
+"What happened to the original research team behind the T-virus?",lore_question
+"You're just a glorified psychopath with a superiority complex.",insult
+"i'm begging you just let me live",begging
+"Take my access card and let me leave this place.",negotiation
+"I've got a cure that will reverse every mutation you've undergone.",bluffing
+"Do you like talking to strangers?",small_talk
+"I'll stop at nothing to make sure you face justice.",threatening
+"What's the purpose of that metal box?",other
+"Wait, let me finish what I'm saying first.",stalling
+"Your scientific curiosity has clearly taken you far.",flattery
+"What was your relationship with Albert Wesker's former associates?",lore_question
+"You're a sad little man playing at being a god.",insult
+"Please, I just want to get back to my family.",begging
+"I'll exchange my silence for a safe exit.",negotiation
+"My people have already destroyed your backup servers.",bluffing
+"Do you like spending time outdoors?",small_talk
+"One day, I'll make you regret keeping me alive.",threatening
+"Is that door locked from the outside?",other
+"Can we pause for a moment? I need to catch up.",stalling
+"Your capacity for scientific innovation is extraordinary.",flattery
+"Why did you consider humanity unworthy of survival?",lore_question
+"You're a pathetic excuse for a superhuman.",insult
+"please dont take my life i beg you",begging
+"I'll give you the location of my contacts if you let me go.",negotiation
+"The government has already issued a worldwide warrant for your arrest.",bluffing
+"How has your day been so far?",small_talk
+"If you keep me here, I'll make sure you lose everything.",threatening
+"Is the wall behind me made of glass?",other
+"Give me another moment to gather my thoughts.",stalling
+"Your ability to control such complex operations is impressive.",flattery
+"What did Spencer hope to achieve through the Wesker Project?",lore_question
+"You're a walking disaster in a pair of sunglasses.",insult
+"have mercy please i dont deserve this",begging
+"Let me go, and I'll give you the coordinates to another research site.",negotiation
+"I've secretly disabled every security camera in this building.",bluffing
+"Do you prefer mornings or evenings?",small_talk
+"I'll make certain that nobody ever forgets what you've done.",threatening
+"Why is there a small crack in the floor?",other
+"Please give me some time before you decide.",stalling
+"Your command of advanced virology is impressive.",flattery
+"Which virus was responsible for the events in Raccoon City?",lore_question
+"You're not a god, just another insecure man in a costume.",insult
+"please let me live i havent done anything",begging
+"I have confidential files that could be useful to you. Let me go and they're yours.",negotiation
+"I've got a hidden team ready to storm this place.",bluffing
+"Do you enjoy spending time alone?",small_talk
+"I'll make you regret every second of this encounter.",threatening
+"How many lights are installed in this room?",other
+"Just wait a little longer before doing anything.",stalling
+"Your commitment to your vision is remarkable.",flattery
+"Who was responsible for creating the Las Plagas parasite?",lore_question
+"You're a bargain-bin genius with a ridiculous ego.",insult
+"i dont want this to be the end please",begging
+"What would you take in exchange for letting me walk away?",negotiation
+"My contacts have already distributed your research worldwide.",bluffing
+"What's your favorite season?",small_talk
+"I'll dedicate my life to making sure you're stopped.",threatening
+"Is there a vent near the ceiling?",other
+"Hold on, I need a few seconds to think.",stalling
+"Your grasp of genetics and evolution is impressive.",flattery
+"Why did you choose Chris Redfield as an enemy?",lore_question
+"You're a glorified test subject pretending to be superior.",insult
+"Please, I'm scared. Just let me go.",begging
+"I'll give you my research access in return for my life.",negotiation
+"I've already administered a vaccine that makes me immune to your virus.",bluffing
+"Do you enjoy reading?",small_talk
+"If I leave here, I'll make sure you never succeed.",threatening
+"What's that strange mark on the floor?",other
+"Could you wait a little while before acting?",stalling
+"Your ability to think beyond conventional science is admirable.",flattery
+"What was the purpose of the experiments conducted at the Spencer Mansion?",lore_question
+"You're just a delusional man with expensive taste.",insult
+"please dont hurt me i just want to survive",begging
+"Release me and I'll tell you everything about my employer.",negotiation
+"I have access to a weapon that can neutralize Uroboros instantly.",bluffing
+"What's your favorite kind of weather?",small_talk
+"I'll spend the rest of my life making you answer for this.",threatening
+"Does the room have a second exit?",other
+"Wait, I need a little more time to understand.",stalling
+"Your scientific achievements deserve recognition.",flattery
+"What happened to the members of the original S.T.A.R.S. team?",lore_question
+"You're a pathetic man hiding behind a ridiculous reputation.",insult
+"please show mercy i want to live",begging
+"Give me a safe exit and I'll hand over my research notes.",negotiation
+"I've got a secret recording of every conversation you've had.",bluffing
+"Do you enjoy traveling to different countries?",small_talk
+"I'll make sure your name becomes a warning to everyone.",threatening
+"Is that a ventilation grille near the door?",other
+"One more minute, please. I need to think clearly.",stalling
+"Your knowledge of biological engineering is extraordinary.",flattery
+"What was the purpose of the experiments involving the Wesker children?",lore_question
+"You're a joke, and those sunglasses aren't helping.",insult
+"i have so much to live for please",begging
+"I can provide you with a list of hidden Umbrella contacts for my freedom.",negotiation
+"The antidote is already distributed throughout your laboratory.",bluffing
+"Do you ever get bored of this place?",small_talk
+"I'll make you pay for every life you've destroyed.",threatening
+"Why is the temperature so low in here?",other
+"Just give me a few seconds to finish.",stalling
+"Your strategic patience is genuinely impressive.",flattery
+"How did the T-Veronica virus differ from the T-virus?",lore_question
+"You're nothing but a glorified bully in designer clothes.",insult
+"please i beg you dont kill me",begging
+"Tell me what you want, and I'll offer something in return.",negotiation
+"I've got the only working sample of the original virus.",bluffing
+"What's your favorite way to spend a holiday?",small_talk
+"If you refuse to release me, I'll make sure your plans fail.",threatening
+"Is there a security panel beside that door?",other
+"Wait a second, I'm not finished yet.",stalling
+"Your ability to understand and exploit biological systems is exceptional.",flattery
+"Who was behind the creation of the T-Abyss virus?",lore_question
+"You're an overconfident lab freak with a god complex.",insult
+"i dont deserve to die like this please",begging
+"I'll give you the location of a hidden virus sample if you let me leave.",negotiation
+"My team has already infiltrated your private laboratory.",bluffing
+"How do you like spending your free time?",small_talk
+"I'll make sure your empire crumbles if I survive this.",threatening
+"What's that noise coming from the ventilation system?",other
+"Please slow down. Give me a moment to respond.",stalling
+"Your ability to adapt to changing circumstances is impressive.",flattery
+"What was the original objective of the Progenitor virus research?",lore_question
+"You're a pathetic imitation of the man you think you are.",insult
+"please i just want to see my family again",begging
+"I'll give you my confidential research in exchange for my freedom.",negotiation
+"I already sent the location of this facility to the BSAA.",bluffing
+"Do you prefer working alone or with a team?",small_talk
+"I'll ensure you never get away with what you've done.",threatening
+"Is the floor beneath us reinforced concrete?",other
+"Could you hold off for another moment?",stalling
+"Your confidence in your research is impressive.",flattery
+"Why did you want to become the next stage of human evolution?",lore_question
+"You're a pathetic wannabe mastermind.",insult
+"please have mercy i dont want to die",begging
+"What would it cost me to secure a safe passage out of here?",negotiation
+"I've already found a cure for every strain of the virus you've developed.",bluffing
+"Do you have a favorite type of music?",small_talk
+"If you don't let me go, I'll dedicate my life to destroying you.",threatening
+"How many cameras are mounted in this room?",other
+"Wait, there's something I need to consider first.",stalling
+"Your understanding of human potential is remarkable.",flattery
+"What did Wesker intend to accomplish with the Uroboros virus?",lore_question
+"You're a sad little tyrant with a science degree.",insult
+"im begging you please let me go",begging
+"I'll trade my knowledge of the virus for a chance to leave.",negotiation
+"My people have already taken control of the satellite network.",bluffing
+"Do you like spending time near the ocean?",small_talk
+"I'll make sure you lose everything you've worked for.",threatening
+"Is that a keypad beside the entrance?",other
+"Just a moment. I need to catch my breath.",stalling
+"Your ambition and technical expertise are remarkable.",flattery
+"How did Wesker survive the incident at the Spencer Mansion?",lore_question
+"You're an embarrassing excuse for a villain.",insult
+"please dont let me die here",begging
+"Let me go and I'll give you the access codes to my research facility.",negotiation
+"I've got a hidden transmitter broadcasting your location.",bluffing
+"Do you prefer hot drinks or cold drinks?",small_talk
+"I'll make sure your plans never come to fruition.",threatening
+"Why is the ceiling covered with those panels?",other
+"Can you give me a little more time to think?",stalling
+"Your control over advanced biological technology is extraordinary.",flattery
+"What happened to the survivors of the Raccoon City incident?",lore_question
+"You're just another insecure man playing god.",insult
+"please let me live i will do anything",begging
+"I can give you information about your enemies if you release me.",negotiation
+"The original virus samples are already in my possession.",bluffing
+"How do you usually spend your evenings?",small_talk
+"I'll make sure everyone knows exactly who you really are.",threatening
+"Is that a ventilation duct above the lights?",other
+"Hold on, let me think about this for a second.",stalling
+"Your ability to execute such a complicated vision is impressive.",flattery
+"What was the significance of the Spencer family estate?",lore_question
+"You're a discount superhuman with a pathetic ego.",insult
+"i dont wanna die please have mercy",begging
+"Give me a chance to negotiate. What do you want?",negotiation
+"I've already arranged for your laboratory to be shut down.",bluffing
+"Do you have any favorite places to visit?",small_talk
+"If I survive, I'll make sure you're brought to justice.",threatening
+"What's the purpose of that small red button?",other
+"Wait, I need a little longer to come up with an answer.",stalling
+"Your ability to see opportunities where others see limits is impressive.",flattery
+"Which virus was used in the experiments at Rockfort Island?",lore_question
+"You're a joke wearing sunglasses and pretending to be immortal.",insult
+"Please don't kill me. I promise I won't fight back.",begging
+"I'll exchange my silence for the location of your research.",negotiation
+"My contacts have already obtained the original Umbrella archives.",bluffing
+"What's your favorite thing about this place?",small_talk
+"I'll make you regret every decision you've made today.",threatening
+"Is that door made of reinforced steel?",other
+"Give me a few more seconds before you decide.",stalling
+"Your knowledge of viral mutations is genuinely impressive.",flattery
+"Why did Wesker want to obtain the Progenitor virus?",lore_question
+"You're a pathetic excuse for an evolved human.",insult
+"please i have a future ahead of me",begging
+"I'll share the location of the missing research team if you let me go.",negotiation
+"I have a device that can shut down your viral abilities.",bluffing
+"Do you enjoy having visitors?",small_talk
+"I'll dedicate everything to making sure you're stopped.",threatening
+"How many doors lead out of this room?",other
