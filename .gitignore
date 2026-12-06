@@ -8,8 +8,9 @@ models/*.joblib
 assets/media/*
 !assets/media/.gitkeep
 data/raw/legacy/
-*.mp4
-*.mp3
-*.wav
-*.ogg
+assets/*.mp4
+assets/*.wav
+assets/*.mp3
+assets/*.ogg
+data/user_options.json
 .env

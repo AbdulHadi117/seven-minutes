@@ -173,3 +173,53 @@ DIALOGUE_FILE = ROOT / "dialogue" / "lines.json"
 MAX_LINE_CHARS = 140
 MIN_VARIANTS = 8
 DIALOGUE_SIM_RUNS = 50
+
+WINDOW_TITLE = "Seven Minutes"
+WINDOW_SIZE = (1280, 720)
+WINDOW_MIN = (960, 540)
+FPS_CAP = 60
+MAX_FRAME_DT = 0.25
+LOADING_MIN_SECONDS = 0.8
+ENDING_DELAY_SECONDS = 3.0
+
+ASSETS_DIR = ROOT / "assets" / "media"
+INTRO_VIDEO = ASSETS_DIR / "intro.mp4"
+INTRO_AUDIO = ASSETS_DIR / "intro_audio.wav"
+GAME_MUSIC = ASSETS_DIR / "gameplay_loop.mp3"
+OPTIONS_FILE = ROOT / "data" / "user_options.json"
+
+DEFAULT_VOLUME = 0.7
+VOLUME_STEP = 0.1
+DEFAULT_TEXT_SPEED = "normal"
+DEFAULT_DEBUG_PANEL = True
+TEXT_SPEEDS = {"slow": 25.0, "normal": 50.0, "fast": 100.0, "instant": 0.0}  # chars/s, 0 = instant
+
+FONT_UI = "segoeui,helveticaneue,dejavusans,arial"
+FONT_MONO = "consolas,menlo,dejavusansmono,couriernew"
+
+COLOR_BG = (10, 12, 18)
+COLOR_PANEL = (22, 26, 36)
+COLOR_PANEL2 = (30, 36, 50)
+COLOR_BORDER = (58, 68, 90)
+COLOR_TEXT = (222, 226, 236)
+COLOR_MUTED = (130, 140, 156)
+COLOR_ACCENT = (190, 38, 48)
+COLOR_BTN = (28, 34, 48)
+COLOR_BTN_HOT = (44, 54, 78)
+COLOR_BAR_BG = (16, 19, 28)
+COLOR_PATIENCE_HIGH = (80, 190, 120)
+COLOR_PATIENCE_MID = (220, 170, 60)
+COLOR_PATIENCE_LOW = (210, 60, 60)
+COLOR_EGO = (90, 140, 210)
+COLOR_EGO_READY = (230, 190, 70)
+COLOR_PLAYER = (170, 186, 212)
+COLOR_WESKER = (232, 232, 238)
+COLOR_FURIOUS = (240, 84, 84)
+COLOR_BACKUP = (90, 200, 175)
+PATIENCE_THRESHOLDS = (60, 30)   # above first = high, above second = mid, else low
+SHOW_EGO_MARKER = True            # tick on the Ego bar at EGO_WIN
+BAR_ANIM_SPEED = 60.0             # bar units per second
+CURSOR_BLINK_SECONDS = 0.5
+CHAT_SCROLL_LINES = 3
+CHAT_MAX_MESSAGES = 300
+DEBUG_PANEL_FRACTION = 0.30
