@@ -1,0 +1,1039 @@
+text,writer,sentiment,emotion,pred_sent_noi,pred_emo_noi,pred_sent_int,pred_emo_int
+"Look, I forgot my umbrella outside and it's pouring, let me grab it",gemini,neutral,neutral,neutral,neutral,neutral,neutral
+Chris Redfield is coming for you and he won't stop.,gemini,negative,anger,negative,mockery,negative,mockery
+"You are genuinely a visionary, Albert.",gemini,positive,admiration,positive,admiration,positive,admiration
+i dont care about your stupid virus just let me go,gemini,negative,anger,negative,mockery,negative,anger
+"Please, I don't want to die here! Have mercy!",gemini,negative,fear,negative,fear,negative,fear
+What exactly is the Progenitor virus made of?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+"Honestly, you look fantastic in that trench coat.",gemini,positive,admiration,positive,joy,positive,joy
+"Nice sunglasses indoors, very original.",gemini,negative,mockery,positive,joy,positive,joy
+My cousin Chris from Ohio would hate this place.,gemini,neutral,neutral,negative,anger,negative,anger
+Tell me more about Project W and how you survived.,gemini,neutral,neutral,neutral,joy,neutral,neutral
+I'm so glad we finally get to talk face to face!,gemini,positive,joy,positive,joy,positive,joy
+"Stop the launch right now, you maniac!",gemini,negative,anger,negative,anger,negative,anger
+Did Excella Gionne actually trust you?,gemini,neutral,neutral,negative,joy,neutral,neutral
+"You're not smart, just insanely lucky.",gemini,negative,mockery,negative,mockery,negative,mockery
+Can we just sit down and chat for these seven minutes?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+The sheer power you possess is breathtaking.,gemini,positive,admiration,positive,joy,positive,admiration
+im shaking right now pls dont hurt me,gemini,negative,fear,negative,fear,negative,fear
+How did you escape the Spencer Mansion explosion?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+William Birkin was twice the scientist you'll ever be.,gemini,negative,mockery,neutral,neutral,negative,anger
+"Hey, happy to be here! Love the dramatic lighting.",gemini,positive,joy,positive,joy,positive,joy
+What is the access code to this blast door?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+I'm not scared of you or your glowing red eyes.,gemini,neutral,neutral,negative,mockery,negative,mockery
+Ouroboros will never work the way you think it will.,gemini,negative,anger,negative,mockery,negative,mockery
+"You're brilliant, truly ahead of your time.",gemini,positive,admiration,positive,admiration,positive,admiration
+Did Ada Wong double-cross you back in Raccoon City?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+"Look at the stars tonight, wait there's no windows in here.",gemini,neutral,neutral,neutral,neutral,neutral,neutral
+I hate everything Umbrella stands for.,gemini,negative,anger,negative,anger,negative,anger
+Could you spare me one extra minute to explain?,gemini,neutral,neutral,negative,fear,negative,fear
+"Your intellect is unmatched, Wesker.",gemini,positive,admiration,positive,admiration,positive,admiration
+Sheva Alomar and Redfield are going to bury you.,gemini,negative,anger,neutral,neutral,negative,anger
+why are you talking like a comic book villain lol,gemini,negative,mockery,neutral,neutral,negative,mockery
+Please don't infect me with Las Plagas!,gemini,negative,fear,negative,fear,negative,fear
+I really enjoy your calm demeanor under pressure.,gemini,positive,joy,positive,joy,positive,joy
+Where did Jill Valentine go after the cliff?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+My startup launch got delayed because of this.,gemini,neutral,neutral,negative,neutral,neutral,neutral
+"You think you're a god, but you're just a lab rat.",gemini,negative,mockery,negative,mockery,negative,mockery
+Tell me about Oswell Spencer's true motives.,gemini,neutral,neutral,neutral,joy,neutral,neutral
+I'm thrilled to finally meet the mastermind behind Tricell!,gemini,positive,joy,positive,joy,negative,neutral
+no no no stay back from me!!,gemini,negative,fear,negative,joy,positive,joy
+Is Alex Wesker still alive somewhere?,gemini,neutral,neutral,positive,joy,negative,neutral
+I admire your dedication to human evolution.,gemini,positive,admiration,positive,admiration,positive,admiration
+"Shut up about humanity, you don't care about anyone.",gemini,negative,anger,negative,anger,negative,anger
+Can you check my Python code before the timer runs out?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+Leon Kennedy would wipe the floor with you.,gemini,negative,mockery,negative,anger,negative,mockery
+It's an honor just to be in your presence.,gemini,positive,admiration,positive,admiration,positive,admiration
+What happened to Barry Burton's family?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+I'm terrified of what happens when the seven minutes end.,gemini,negative,fear,negative,fear,negative,fear
+You're actually pretty funny when you're not threatening people.,gemini,positive,joy,positive,joy,positive,joy
+Did Nemesis have any control over his actions?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+"Claire Redfield survived Raccoon, and I'll survive you.",gemini,negative,anger,positive,admiration,positive,admiration
+"I brought an umbrella just in case, did you?",gemini,neutral,neutral,neutral,neutral,neutral,neutral
+Your strategic mind is honestly inspiring.,gemini,positive,admiration,positive,admiration,positive,admiration
+oh wow another monologue about global saturation so scary,gemini,negative,mockery,negative,mockery,negative,mockery
+How many B.S.A.A. agents are in Kijuju right now?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+"Please let me out, I have a family waiting for me!",gemini,negative,fear,negative,fear,negative,fear
+Glad we got this little break from all the running around.,gemini,positive,joy,positive,joy,positive,joy
+Was Lord Spencer really like a father to you?,gemini,neutral,neutral,positive,joy,negative,mockery
+I will tear your whole operation apart!,gemini,negative,anger,negative,anger,negative,anger
+"That speed of yours is incredible, how do you do it?",gemini,positive,admiration,positive,mockery,neutral,mockery
+My friend Chris always said I'd get trapped in a weird room.,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+What are the launch codes for the missile?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+You're pathetic without your little injections.,gemini,negative,mockery,negative,mockery,negative,mockery
+"I'm begging you, don't release Uroboros!",gemini,negative,fear,negative,fear,negative,fear
+"You have wonderful posture, very intimidating.",gemini,positive,admiration,positive,joy,positive,joy
+How does the T-virus interact with the Progenitor strain?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+I'm so excited to see what you do next!,gemini,positive,joy,negative,joy,negative,fear
+Stop talking and fight me already!,gemini,negative,anger,negative,anger,negative,anger
+Is that mansion down the road up for sale?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+"Genius plan, wiping out the human race, said no one ever.",gemini,negative,mockery,negative,mockery,negative,mockery
+Did S.T.A.R.S. ever suspect you before the incident?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+"Please, I'll give you whatever password you want!",gemini,negative,fear,negative,fear,positive,fear
+"Honestly, I respect your ambition.",gemini,positive,admiration,positive,admiration,positive,admiration
+Tell me the truth about what happened in Africa.,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+i swear if you touch me i will end you,gemini,negative,anger,negative,anger,negative,anger
+"What a great way to spend seven minutes, chatting with a legend!",gemini,positive,joy,positive,joy,positive,joy
+You look ridiculous with your hair slicked back like that.,gemini,negative,mockery,negative,mockery,negative,mockery
+Did William Birkin create the G-virus alone?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+"I'm not afraid to die, so stop trying to scare me.",gemini,neutral,neutral,negative,fear,negative,fear
+Your command over Tricell's resources is impressive.,gemini,positive,admiration,positive,admiration,positive,admiration
+Help! Somebody get me out of here!,gemini,negative,fear,positive,joy,positive,joy
+How is Claire Redfield connected to TerraSave?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+You're nothing more than a glorified errand boy for Umbrella.,gemini,negative,mockery,negative,mockery,negative,mockery
+"Hey, nice to meet you! Want to play twenty questions?",gemini,positive,joy,positive,joy,positive,joy
+When is the rocket launch scheduled?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+I despise everything you did to Jill.,gemini,negative,anger,neutral,neutral,negative,anger
+"I booked a trip to Africa next summer, hope I make it.",gemini,neutral,neutral,positive,joy,positive,joy
+"You're truly magnificent, a peak specimen.",gemini,positive,admiration,positive,admiration,positive,admiration
+pls dont hurt me im just a regular person,gemini,negative,fear,negative,fear,negative,fear
+What role did Alex Wesker play in Project W?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+"Oh sure, because mutating into a monster worked out great for Birkin.",gemini,negative,mockery,negative,mockery,negative,mockery
+I love how direct and honest you are.,gemini,positive,joy,positive,joy,positive,joy
+Where did Ada Wong get that grappling hook?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+You're going down when the BSAA gets here!,gemini,negative,anger,negative,neutral,negative,anger
+"Look at those stars on the ceiling stickers, pretty neat.",gemini,neutral,neutral,positive,joy,positive,neutral
+I'm in awe of how calm you stay.,gemini,positive,admiration,positive,admiration,positive,admiration
+My heart is pounding so fast I can barely breathe.,gemini,negative,fear,positive,joy,positive,fear
+Did Excella know you were just using her?,gemini,neutral,neutral,neutral,neutral,negative,mockery
+"You're not a god, you're just an arrogant jerk.",gemini,negative,mockery,negative,mockery,negative,mockery
+Thanks for sparing a few minutes to talk with me!,gemini,positive,joy,positive,joy,neutral,neutral
+How did Barry Burton get out of the mansion?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+I'll destroy every last sample of the virus!,gemini,negative,anger,negative,anger,negative,anger
+Can you help me debug my HTML code?,gemini,neutral,neutral,neutral,joy,neutral,neutral
+Your vision for evolution is fascinating.,gemini,positive,admiration,positive,admiration,positive,admiration
+"Don't come any closer, please!",gemini,negative,fear,negative,fear,negative,fear
+Was Nemesis deployed specifically to hunt S.T.A.R.S.?,gemini,neutral,neutral,negative,anger,negative,anger
+"Nice hair gel, did it survive the Raccoon City blast?",gemini,negative,mockery,positive,joy,negative,mockery
+It's actually really nice having some quiet company.,gemini,positive,joy,positive,joy,positive,joy
+What is Sheva Alomar's background in the BSAA?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+I hate your smug face so much.,gemini,negative,anger,negative,anger,negative,anger
+Could you give me two minutes to catch my breath?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+"You're an absolute genius, Albert.",gemini,positive,admiration,positive,admiration,positive,admiration
+im literally crying right now let me leave,gemini,negative,fear,negative,fear,negative,fear
+How did Leon Kennedy survive Raccoon City?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+"Wow, a whole seven minutes, don't strain yourself.",gemini,negative,mockery,negative,joy,positive,joy
+"You have a great sense of humor, honestly.",gemini,positive,joy,positive,joy,positive,admiration
+Did Oswell Spencer have other test subjects?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+I swear I'll make you pay for what you did to Redfield!,gemini,negative,anger,negative,anger,negative,anger
+That mansion in the hills looks abandoned.,gemini,neutral,neutral,neutral,anger,negative,neutral
+Your strength is extraordinary.,gemini,positive,admiration,positive,admiration,positive,admiration
+Please don't use Ouroboros on me!,gemini,negative,fear,negative,fear,negative,fear
+What's the difference between Las Plagas and a standard virus?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+You're just a cheap knockoff of a real leader.,gemini,negative,mockery,negative,mockery,negative,mockery
+So glad I ran into you today!,gemini,positive,joy,positive,joy,positive,joy
+Where were you during the Spencer Mansion outbreak?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+I'm going to wipe that smirk off your face!,gemini,negative,anger,negative,anger,negative,anger
+"My product launch is tomorrow morning, I can't miss it.",gemini,neutral,neutral,neutral,neutral,neutral,neutral
+I deeply admire your self-control.,gemini,positive,admiration,positive,admiration,positive,admiration
+"Get away from me, you're a monster!",gemini,negative,fear,negative,anger,negative,anger
+Did Ada Wong ever actually work for Tricell?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+"Not gonna lie, your plan sounds super flawed.",gemini,negative,mockery,negative,fear,neutral,neutral
+It's wonderful to finally have a civilized conversation.,gemini,positive,joy,positive,joy,positive,joy
+How many people survived Raccoon City?,gemini,neutral,neutral,positive,admiration,neutral,neutral
+"Burn in hell, Wesker!",gemini,negative,anger,negative,anger,negative,anger
+I'm not intimidated by your little speech.,gemini,neutral,neutral,negative,neutral,negative,mockery
+You are the pinnacle of human potential.,gemini,positive,admiration,neutral,neutral,positive,admiration
+please spare me i wont tell anyone i saw you,gemini,negative,fear,negative,fear,negative,fear
+Was Project W designed from birth?,gemini,neutral,neutral,neutral,neutral,neutral,anger
+"Oh look, Mr. Sunglasses is lecturing humanity again.",gemini,negative,mockery,negative,neutral,negative,mockery
+I appreciate you taking the time to explain things.,gemini,positive,joy,positive,joy,positive,joy
+Did Chris and Jill work together in Europe?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+Stop the missile launch before it's too late!,gemini,negative,anger,negative,anger,negative,anger
+"Forget my umbrella, I'm going to get soaked walking home.",gemini,neutral,neutral,neutral,neutral,negative,anger
+You're remarkably intelligent.,gemini,positive,admiration,positive,admiration,positive,admiration
+I'm terrified of what's in that syringe.,gemini,negative,fear,negative,fear,negative,fear
+How did Alex Wesker end up on that island?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+You couldn't beat Leon even on your best day.,gemini,negative,mockery,positive,admiration,positive,joy
+"Haha, okay that was actually a pretty good comeback!",gemini,positive,joy,positive,joy,positive,joy
+What happened to Excella after the ship?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+I will never bow down to Umbrella!,gemini,negative,anger,negative,anger,negative,anger
+Do you know the zip code for this area?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+Your confidence is truly magnetic.,gemini,positive,admiration,positive,admiration,positive,admiration
+"Please, I have kids, let me go home!",gemini,negative,fear,negative,fear,negative,fear
+Was Barry Burton coerced into helping you?,gemini,neutral,neutral,neutral,neutral,negative,joy
+"Yeah right, like you actually care about evolution.",gemini,negative,mockery,positive,joy,positive,joy
+"Having a great time chatting, honestly!",gemini,positive,joy,positive,joy,positive,joy
+How many Nemesis units were produced?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+You're a coward hiding behind mutations!,gemini,negative,anger,negative,mockery,negative,mockery
+"I'm not scared, just bored waiting here.",gemini,neutral,neutral,negative,mockery,negative,fear
+I respect how far you've come on your own.,gemini,positive,admiration,positive,admiration,positive,admiration
+dont kill me please i beg you,gemini,negative,fear,negative,fear,negative,fear
+Did Claire Redfield ever meet Ada Wong?,gemini,neutral,neutral,positive,admiration,positive,admiration
+"Cool coat, did you buy it at a Halloween store?",gemini,negative,mockery,neutral,neutral,neutral,mockery
+You're surprisingly pleasant to talk to!,gemini,positive,joy,positive,joy,positive,joy
+What caused the outbreak in Kijuju?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+I'll destroy Tricell and everything you built!,gemini,negative,anger,negative,anger,negative,anger
+The stars look so bright when you leave the city.,gemini,neutral,neutral,neutral,joy,negative,mockery
+Your precision and focus are amazing.,gemini,positive,admiration,positive,admiration,positive,admiration
+"I'm panicking, how do I unlock this door?",gemini,negative,fear,negative,fear,negative,fear
+Did Sheva Alomar help stop the Uroboros plane?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+"You're not intimidating, you're just loud.",gemini,negative,mockery,negative,mockery,negative,mockery
+"Love the energy in here, very intense!",gemini,positive,joy,positive,joy,positive,joy
+Who gave you the codes to the facility?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+"Drop dead, you bastard!",gemini,negative,anger,negative,anger,negative,anger
+My buddy Chris told me not to wander off alone.,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+You have incredible poise.,gemini,positive,admiration,positive,admiration,positive,admiration
+Please don't let Nemesis find me!,gemini,negative,fear,negative,fear,negative,fear
+How did the Progenitor flowers grow underground?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+Imagine needing a virus just to win a fistfight.,gemini,negative,mockery,positive,joy,positive,joy
+I'm really happy we got to clear the air!,gemini,positive,joy,positive,joy,positive,joy
+Was Jill Valentine under your control the whole time?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+I'm going to crush your skull!,gemini,negative,anger,negative,anger,negative,anger
+Africa has so many amazing wildlife reserves.,gemini,neutral,neutral,positive,admiration,neutral,neutral
+"You're a master strategist, no doubt about it.",gemini,positive,admiration,neutral,neutral,negative,mockery
+Stay back! Don't come near me!,gemini,negative,fear,negative,fear,negative,neutral
+What did S.T.A.R.S. find in the Arklay Mountains?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+"Nice try, but your threats don't work on me.",gemini,negative,mockery,negative,mockery,negative,mockery
+You're actually super charming when you want to be.,gemini,positive,joy,positive,joy,positive,joy
+Did Birkin inject himself with the G-virus?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+I hate you for ruining so many lives!,gemini,negative,anger,negative,anger,negative,anger
+Can we please pause the timer for a second?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+Your brilliance is honestly intimidating.,gemini,positive,admiration,positive,admiration,positive,admiration
+im so scared right now my hands wont stop shaking,gemini,negative,fear,negative,fear,negative,fear
+How did Plagas spread so fast in that region?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+"Oh bravo, another villain speech, how thrilling.",gemini,negative,mockery,neutral,neutral,negative,mockery
+This is the most exciting conversation I've had all year!,gemini,positive,joy,positive,joy,positive,joy
+Where did the BSAA establish their West African branch?,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+I'll make sure humanity survives you!,gemini,negative,anger,negative,anger,negative,anger
+I forgot the passcode to my own phone.,gemini,neutral,neutral,neutral,neutral,neutral,neutral
+I'm genuinely impressed by your resilience.,gemini,positive,admiration,positive,joy,positive,admiration
+Is that really what Spencer wanted?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+You're absolutely terrifying. Please don't come closer.,gpt,negative,fear,negative,fear,negative,fear
+"Brilliant strategy, lose the world and call it evolution.",gpt,negative,mockery,positive,admiration,positive,admiration
+"chris redfield is still alive, isn't he?",gpt,neutral,neutral,neutral,admiration,negative,joy
+Could you give me another minute to think?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+"I've always admired your ambition, even if it's extreme.",gpt,positive,admiration,positive,admiration,positive,admiration
+YOU'RE A MONSTER! I'll make you pay for this!,gpt,negative,anger,negative,anger,negative,anger
+"That sounds wonderful, actually.",gpt,positive,joy,positive,joy,positive,joy
+What's the difference between Progenitor and T-virus?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+"Please, I have a family. Just let me go.",gpt,negative,fear,negative,fear,negative,fear
+Your genius is truly unmatched.,gpt,positive,admiration,positive,admiration,positive,admiration
+An umbrella would be useful in this rain.,gpt,neutral,neutral,positive,joy,positive,joy
+Redfield won't stop until he finds you.,gpt,neutral,neutral,negative,mockery,negative,anger
+How much time do I have left?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+you're not nearly as clever as you think lol,gpt,negative,mockery,negative,mockery,negative,mockery
+I refuse to let you destroy humanity!,gpt,negative,anger,negative,anger,negative,anger
+"Excella really trusted you, didn't she?",gpt,neutral,neutral,negative,mockery,negative,joy
+Thank you for listening. I appreciate it.,gpt,positive,joy,positive,joy,positive,joy
+Is Ouroboros supposed to make everyone immortal?,gpt,neutral,neutral,negative,neutral,negative,admiration
+Please don't kill me. I'll do whatever you ask.,gpt,negative,fear,negative,fear,negative,fear
+That was an impressive demonstration of power.,gpt,positive,admiration,positive,admiration,positive,admiration
+I hate everything about your ridiculous plan.,gpt,negative,anger,negative,anger,negative,anger
+Are the stars visible from this room?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your idea of a perfect world is hilarious.,gpt,negative,mockery,positive,joy,positive,joy
+Could you explain the launch sequence?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+i honestly dont think this is going well,gpt,negative,neutral,negative,fear,negative,fear
+Jill Valentine survived the mansion incident.,gpt,neutral,neutral,neutral,admiration,neutral,neutral
+You're not so bad when you're not threatening people.,gpt,positive,joy,positive,joy,negative,mockery
+Don't you dare bring Uroboros anywhere near me!,gpt,negative,anger,neutral,neutral,negative,anger
+That mansion has six bedrooms and a swimming pool.,gpt,neutral,neutral,neutral,neutral,neutral,joy
+How did Project W begin?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+You're a remarkable scientist. I mean that sincerely.,gpt,positive,admiration,positive,admiration,positive,admiration
+"Please, just five more minutes. I'm begging you.",gpt,negative,fear,negative,fear,negative,fear
+"HAHA, your grand plan is falling apart already.",gpt,negative,mockery,positive,joy,positive,joy
+Is the B.S.A.A. aware of what you're doing?,gpt,neutral,neutral,neutral,neutral,positive,admiration
+i need a second to breathe please,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Umbrella Corporation destroyed countless lives.,gpt,negative,neutral,negative,anger,negative,anger
+That's genuinely fascinating. Tell me more.,gpt,positive,joy,positive,joy,positive,fear
+I'll destroy every last sample of that virus!,gpt,negative,anger,negative,anger,negative,anger
+Can you tell me where Raccoon City was located?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your work on Progenitor is extraordinary.,gpt,positive,admiration,positive,admiration,positive,admiration
+Don't hurt me! I surrender!,gpt,negative,fear,negative,fear,negative,fear
+"Wow, another speech about superior genetics. Groundbreaking.",gpt,negative,mockery,positive,admiration,neutral,neutral
+Are you familiar with Las Plagas?,gpt,neutral,neutral,negative,mockery,neutral,neutral
+I love how confidently you explain everything.,gpt,positive,joy,positive,joy,positive,joy
+Give me the access code and nobody gets hurt.,gpt,neutral,neutral,negative,anger,negative,anger
+Chris and Jill worked together at S.T.A.R.S.,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+You're a pathetic excuse for a human being.,gpt,negative,anger,negative,mockery,negative,mockery
+Would you mind explaining your research?,gpt,neutral,neutral,positive,neutral,positive,admiration
+i think we can talk this out maybe,gpt,positive,neutral,neutral,neutral,neutral,neutral
+Barry Burton once worked with S.T.A.R.S.,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your intelligence is genuinely inspiring.,gpt,positive,admiration,positive,admiration,positive,admiration
+Please spare me. I don't want to die here.,gpt,negative,fear,negative,fear,negative,fear
+An actual genius would have noticed that mistake.,gpt,negative,mockery,positive,admiration,positive,admiration
+Is the missile ready for launch?,gpt,neutral,neutral,neutral,fear,neutral,neutral
+That's a beautiful painting on the wall.,gpt,positive,joy,positive,joy,positive,joy
+I'll never forgive Umbrella for what it did.,gpt,negative,anger,negative,anger,negative,anger
+Where did Birkin conduct his experiments?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+"Could I have some water, please?",gpt,neutral,neutral,neutral,fear,neutral,fear
+"You're not smart, just incredibly lucky.",gpt,negative,mockery,negative,mockery,negative,mockery
+I can't believe how impressive your research is.,gpt,positive,admiration,negative,mockery,negative,anger
+Stop talking about evolution like you're some god!,gpt,negative,anger,negative,mockery,negative,mockery
+Is Ada Wong involved in this operation?,gpt,neutral,neutral,positive,admiration,neutral,neutral
+i really hope you let me walk out alive,gpt,negative,fear,negative,fear,positive,joy
+That was a surprisingly pleasant conversation.,gpt,positive,joy,positive,joy,positive,joy
+There's a mansion for sale near the lake.,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Sheva Alomar helped stop the outbreak in Africa.,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your arrogance is honestly entertaining.,gpt,negative,mockery,positive,admiration,positive,admiration
+How many people were involved in Project W?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+I genuinely respect your dedication to science.,gpt,positive,admiration,positive,admiration,positive,admiration
+"Stay away from me, you absolute freak!",gpt,negative,anger,negative,mockery,negative,mockery
+Could you tell me what time it is?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Excella Gionne was a major figure in Tricell.,gpt,neutral,neutral,negative,anger,neutral,neutral
+please dont do this to me,gpt,negative,fear,neutral,neutral,negative,fear
+Fantastic. Another world-ending experiment. Lovely.,gpt,negative,mockery,positive,joy,positive,joy
+Humanity deserves a chance to survive.,gpt,positive,neutral,positive,joy,positive,admiration
+I really enjoy talking about science.,gpt,positive,joy,positive,joy,positive,joy
+What's your connection to Alex Wesker?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your understanding of genetics is exceptional.,gpt,positive,admiration,positive,admiration,positive,admiration
+I will never allow you to hurt Chris!,gpt,negative,anger,negative,anger,negative,anger
+Can we discuss something other than viruses?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+"i'm not scared of you, okay",gpt,negative,anger,negative,mockery,negative,joy
+Is Kijuju located in Africa?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+That was kind of you. Thank you.,gpt,positive,joy,positive,joy,positive,admiration
+Nemesis was a terrifying creation.,gpt,negative,fear,negative,fear,negative,mockery
+Your scientific vision is truly remarkable.,gpt,positive,admiration,positive,admiration,positive,admiration
+How does the T-virus affect its hosts?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+"Please, I promise I won't tell anyone.",gpt,negative,fear,negative,fear,negative,fear
+You're so predictable it's almost embarrassing.,gpt,negative,mockery,negative,mockery,negative,mockery
+"Barry, Claire and Leon were involved in separate incidents.",gpt,neutral,neutral,neutral,neutral,neutral,neutral
+i just want to get out of here man,gpt,negative,fear,neutral,neutral,negative,fear
+You're wasting your potential on this madness.,gpt,negative,neutral,negative,anger,negative,anger
+That sounds like a fantastic opportunity!,gpt,positive,joy,positive,joy,negative,joy
+Did Spencer Mansion have underground laboratories?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your dedication to your goals is admirable.,gpt,positive,admiration,positive,admiration,positive,admiration
+I'll make sure Tricell pays for its crimes.,gpt,negative,anger,negative,anger,negative,anger
+Can I ask you a personal question?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+oh wow another brilliant speech from mr perfect,gpt,negative,mockery,positive,admiration,positive,mockery
+Is the virus already spreading?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Thank you for not hurting me.,gpt,positive,joy,negative,joy,negative,joy
+Las Plagas was a dangerous discovery.,gpt,negative,neutral,negative,fear,negative,anger
+Please don't leave me alone with that thing!,gpt,negative,fear,negative,fear,negative,fear
+You're an absolute idiot.,gpt,negative,anger,negative,mockery,negative,mockery
+How did Raccoon City become infected?,gpt,neutral,neutral,negative,anger,negative,anger
+Your knowledge of the Progenitor virus is impressive.,gpt,positive,admiration,positive,admiration,positive,admiration
+Can you wait while I gather my thoughts?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+i appreciate your patience seriously,gpt,positive,joy,neutral,neutral,positive,joy
+Chris Redfield is tougher than you think.,gpt,positive,admiration,negative,mockery,negative,mockery
+Your so-called perfect evolution is disgusting.,gpt,negative,mockery,negative,anger,positive,admiration
+Does Ada have the information you need?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+I swear I'll stop your launch!,gpt,negative,anger,negative,anger,negative,anger
+Would you please give me a little more time?,gpt,neutral,neutral,negative,fear,neutral,neutral
+That was a really fun story.,gpt,positive,joy,positive,joy,positive,joy
+Jill Valentine was a member of S.T.A.R.S.,gpt,neutral,neutral,positive,neutral,neutral,neutral
+Please have mercy. I'm not ready to die.,gpt,negative,fear,negative,fear,negative,fear
+Your plan is not particularly intelligent.,gpt,negative,mockery,negative,mockery,negative,mockery
+Is William Birkin responsible for the G-virus?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+You're genuinely one of the greatest minds I've encountered.,gpt,positive,admiration,positive,joy,positive,admiration
+Don't you dare threaten my family!,gpt,negative,anger,negative,mockery,negative,fear
+i dont know what youre talking about,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+"Alex Wesker had her own experiments, right?",gpt,neutral,neutral,neutral,neutral,neutral,neutral
+What a lovely evening this is.,gpt,positive,joy,positive,joy,positive,joy
+Your obsession with superiority is pathetic.,gpt,negative,mockery,negative,mockery,negative,mockery
+Could you explain what Uroboros does?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+"Please, I'll cooperate. Just let me live.",gpt,negative,fear,negative,fear,negative,fear
+Humanity is not your personal laboratory!,gpt,negative,anger,negative,anger,negative,mockery
+That sounds like an interesting theory.,gpt,positive,admiration,positive,joy,positive,joy
+Is there a password for the laboratory door?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+i think you're making a huge mistake,gpt,negative,neutral,negative,mockery,positive,admiration
+Leon Kennedy survived some unbelievable situations.,gpt,positive,admiration,positive,admiration,positive,joy
+"You're a joke, and so is your grand design.",gpt,negative,mockery,negative,mockery,negative,mockery
+Can I sit down for a moment?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Spencer believed humanity needed to evolve.,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+That makes me genuinely happy.,gpt,positive,joy,positive,joy,positive,joy
+Get away from me! I hate you!,gpt,negative,anger,negative,anger,negative,anger
+How many people escaped Raccoon City?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Please don't shoot. I'm completely harmless.,gpt,negative,fear,negative,fear,negative,fear
+Your research deserves international recognition.,gpt,positive,admiration,positive,neutral,positive,admiration
+wow this is awkward isnt it,gpt,negative,mockery,positive,joy,neutral,joy
+Is Claire Redfield still searching for her brother?,gpt,neutral,neutral,neutral,admiration,neutral,neutral
+I'll destroy every vial of that virus myself.,gpt,negative,anger,negative,anger,negative,anger
+Would you consider letting me leave peacefully?,gpt,neutral,neutral,negative,fear,positive,joy
+That sounds absolutely delightful.,gpt,positive,joy,positive,joy,negative,joy
+Was the Spencer Mansion incident connected to Umbrella?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your work has changed the field of genetics.,gpt,positive,admiration,neutral,neutral,positive,admiration
+i really really dont wanna die here,gpt,negative,fear,neutral,joy,neutral,fear
+Stop pretending that you're saving anyone!,gpt,negative,anger,negative,anger,negative,mockery
+What's the purpose of the launch codes?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your sense of humour is surprisingly good.,gpt,positive,joy,positive,joy,positive,joy
+Nemesis was designed to pursue specific targets.,gpt,neutral,neutral,neutral,neutral,positive,admiration
+Brilliant. You managed to make things even worse.,gpt,negative,mockery,positive,admiration,positive,admiration
+May I have a moment to consider your proposal?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Sheva and Chris fought together in Kijuju.,gpt,positive,admiration,negative,anger,negative,anger
+I sincerely hope you'll reconsider.,gpt,positive,neutral,negative,joy,negative,mockery
+Don't touch me! Get your hands off!,gpt,negative,anger,neutral,neutral,negative,anger
+Is Tricell connected to the Uroboros project?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+"Please, my life is in your hands.",gpt,negative,fear,neutral,neutral,negative,fear
+You're a very talented researcher.,gpt,positive,admiration,positive,joy,positive,joy
+lol imagine thinking this plan would work,gpt,negative,mockery,positive,joy,positive,joy
+Could you repeat the last thing you said?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Umbrella's logo was on the laboratory files.,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+i would actually love to hear more about that,gpt,positive,joy,positive,joy,positive,joy
+Your cruelty has no limits.,gpt,negative,anger,negative,anger,negative,anger
+Did Project W involve selecting children?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Thank you for giving me a chance to speak.,gpt,positive,joy,positive,joy,positive,joy
+"Barry Burton was a member of S.T.A.R.S., correct?",gpt,neutral,neutral,positive,joy,neutral,neutral
+Please let me see my family again.,gpt,negative,fear,negative,fear,negative,fear
+That's an incredibly impressive achievement.,gpt,positive,admiration,positive,admiration,positive,admiration
+You're not frightening me. You're just annoying.,gpt,negative,mockery,negative,mockery,negative,mockery
+Where did the Progenitor virus originate?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Stop this madness before humanity disappears!,gpt,negative,anger,negative,anger,negative,anger
+Could we start this conversation over?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+the weather is nice today isnt it,gpt,positive,joy,positive,joy,positive,joy
+Did Excella work for Umbrella or Tricell?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+I admire your ability to think several steps ahead.,gpt,positive,admiration,positive,admiration,positive,admiration
+i promise i wont cause any trouble,gpt,positive,neutral,negative,fear,negative,anger
+You're a complete disgrace to science.,gpt,negative,anger,negative,anger,negative,anger
+How does the G-virus differ from the T-virus?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Please don't make me suffer.,gpt,negative,fear,negative,fear,negative,fear
+"Well done, you've successfully terrified an entire room.",gpt,negative,mockery,negative,fear,negative,mockery
+Is Leon familiar with Ada's activities?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+That was a wonderful explanation.,gpt,positive,joy,positive,joy,positive,joy
+Chris and Jill were both associated with S.T.A.R.S.,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+I'll never let you launch that missile!,gpt,negative,anger,negative,mockery,negative,mockery
+Can you tell me more about your childhood?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your scientific achievements are extraordinary.,gpt,positive,admiration,positive,admiration,positive,admiration
+please just give me a chance to explain,gpt,negative,fear,positive,joy,negative,fear
+An umbrella company just opened downtown.,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your plan is so brilliant it hurts to listen.,gpt,negative,mockery,positive,admiration,positive,admiration
+Was Claire ever involved with the B.S.A.A.?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+"I feel much better now, thank you.",gpt,positive,joy,positive,joy,positive,joy
+Alex Wesker's research sounds disturbing.,gpt,negative,neutral,negative,anger,negative,mockery
+Get out of my way before I hurt you!,gpt,negative,anger,negative,anger,negative,anger
+How many stars can you see tonight?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+You're an inspiration to ambitious researchers.,gpt,positive,admiration,positive,joy,positive,joy
+Could I have a glass of water?,gpt,neutral,neutral,positive,neutral,neutral,neutral
+im genuinely happy we can talk like this,gpt,positive,joy,positive,joy,positive,joy
+Was the mansion built by Lord Spencer?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Please don't hurt me. I'll do anything.,gpt,negative,fear,negative,fear,negative,fear
+"Wow, a plan involving world domination. Never heard that one.",gpt,negative,mockery,positive,joy,positive,joy
+What's the history of the Nemesis project?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your ability to manipulate people is disgusting.,gpt,negative,anger,positive,neutral,positive,admiration
+That was a lovely surprise.,gpt,positive,joy,positive,joy,positive,joy
+Can you give me another thirty seconds?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Leon Kennedy and Claire Redfield met during the Raccoon City outbreak.,gpt,neutral,neutral,positive,admiration,neutral,neutral
+Your commitment to your vision is admirable.,gpt,positive,admiration,positive,admiration,positive,admiration
+i swear im not trying to trick you,gpt,neutral,neutral,negative,neutral,negative,anger
+I'll make sure the B.S.A.A. stops your experiments.,gpt,negative,anger,negative,anger,negative,anger
+Does Las Plagas have any connection to the virus?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+"Please, I'm begging you. Let me go home.",gpt,negative,fear,negative,fear,negative,fear
+"You're a genius, obviously. That's why everything is exploding.",gpt,negative,mockery,positive,admiration,positive,admiration
+That's genuinely good news!,gpt,positive,joy,positive,joy,positive,joy
+Is Africa where the Uroboros outbreak happened?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your understanding of human genetics is impressive.,gpt,positive,admiration,positive,admiration,positive,admiration
+Stop acting like you own the world!,gpt,negative,anger,negative,mockery,negative,mockery
+Could you explain the password requirements?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+i cant believe this is actually happening,gpt,negative,fear,negative,neutral,negative,fear
+Jill survived the Spencer Mansion incident.,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+You're not as intimidating as you imagine.,gpt,negative,mockery,negative,mockery,negative,mockery
+"Thank you, that was very considerate.",gpt,positive,joy,positive,joy,positive,admiration
+How did Birkin obtain the G-virus?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Please let me live. I won't interfere again.,gpt,negative,fear,negative,fear,negative,fear
+Your work on evolution is fascinating.,gpt,positive,admiration,positive,admiration,positive,admiration
+That launch was a complete disaster.,gpt,negative,neutral,negative,anger,negative,anger
+Can we talk about something else for a while?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+i actually think you're pretty interesting,gpt,positive,admiration,positive,joy,positive,admiration
+I despise what Umbrella did to Raccoon City.,gpt,negative,anger,neutral,anger,neutral,neutral
+Is Barry still in contact with Chris?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+What a beautiful day to be alive.,gpt,positive,joy,positive,joy,positive,joy
+Please don't leave me here to die.,gpt,negative,fear,negative,anger,negative,fear
+You're a master of making terrible decisions.,gpt,negative,mockery,negative,anger,negative,anger
+Was Excella involved in the Kijuju outbreak?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Could I ask for a little more time?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your research is genuinely groundbreaking.,gpt,positive,admiration,positive,admiration,positive,admiration
+Never threaten me again!,gpt,negative,anger,negative,joy,negative,joy
+the code for my assignment is python,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Does Project W relate to the Progenitor virus?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+That was incredibly kind of you.,gpt,positive,joy,negative,neutral,positive,admiration
+"Please, I don't want to be another experiment.",gpt,negative,fear,negative,neutral,negative,fear
+Your ego is larger than that mansion.,gpt,negative,mockery,neutral,neutral,negative,mockery
+How is humanity supposed to survive this?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+You're an exceptional scientist.,gpt,positive,admiration,positive,admiration,positive,admiration
+I'll stop Uroboros even if it kills me!,gpt,negative,anger,negative,anger,negative,anger
+Could you tell me why you chose this path?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+im glad youre willing to listen,gpt,positive,joy,positive,joy,positive,joy
+Was Ada working with Tricell?,gpt,neutral,neutral,negative,neutral,neutral,neutral
+Please show some mercy. I have done nothing wrong.,gpt,negative,fear,negative,fear,negative,fear
+Your so-called genius is really something else.,gpt,negative,mockery,positive,admiration,positive,admiration
+Does Sheva know about the launch?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+I absolutely love this conversation.,gpt,positive,joy,positive,joy,positive,joy
+Chris Redfield will never give up.,gpt,positive,admiration,positive,admiration,positive,mockery
+"Stay away from me, you sick monster!",gpt,negative,anger,negative,anger,negative,anger
+Is there a way to disable the security system?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Alex Wesker and Albert Wesker share a surname.,gpt,neutral,neutral,neutral,mockery,neutral,mockery
+Your achievements deserve genuine respect.,gpt,positive,admiration,positive,admiration,positive,admiration
+i just need a little more time please,gpt,neutral,neutral,neutral,neutral,neutral,fear
+Don't you dare release that virus!,gpt,negative,anger,negative,neutral,negative,mockery
+That's a pretty impressive laboratory.,gpt,positive,admiration,positive,admiration,positive,admiration
+"Please, I'm terrified. Let me leave.",gpt,negative,fear,negative,fear,negative,fear
+Another brilliant idea from the king of bad ideas.,gpt,negative,mockery,positive,admiration,positive,admiration
+Did Leon encounter Nemesis?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your explanation actually made my day.,gpt,positive,joy,neutral,neutral,neutral,neutral
+How many people were involved in the Spencer project?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+You're a disgrace to everything S.T.A.R.S. stood for.,gpt,negative,anger,negative,anger,negative,anger
+Can I have a few seconds to think?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+i dont even know what to say anymore,gpt,negative,neutral,neutral,neutral,neutral,neutral
+That was a genuinely enjoyable experience.,gpt,positive,joy,positive,joy,positive,admiration
+Was Claire in Raccoon City during the outbreak?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Please don't hurt anyone else. I beg you.,gpt,negative,fear,negative,fear,negative,fear
+Your scientific curiosity is admirable.,gpt,positive,admiration,positive,admiration,positive,admiration
+"Wow, humanity's saviour has arrived. How convenient.",gpt,negative,mockery,positive,joy,neutral,neutral
+Could you explain what happened in Africa?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+I hate your experiments and everything they represent!,gpt,negative,anger,negative,anger,negative,anger
+That sounds like a great idea.,gpt,positive,joy,positive,joy,negative,joy
+Does the launch require an access code?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your understanding of the Progenitor virus is remarkable.,gpt,positive,admiration,positive,admiration,positive,admiration
+please dont make me beg,gpt,negative,fear,negative,fear,negative,fear
+You're not exactly the hero of this story.,gpt,negative,mockery,negative,anger,negative,anger
+Is William Birkin's research still being used?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Thank you for being patient with me.,gpt,positive,joy,positive,joy,positive,joy
+How did S.T.A.R.S. respond to the mansion incident?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+I'll never forgive you for what you've done!,gpt,negative,anger,negative,anger,negative,anger
+Would you mind answering one final question?,gpt,neutral,neutral,neutral,neutral,neutral,mockery
+Your ambition is truly impressive.,gpt,positive,admiration,positive,admiration,positive,admiration
+i think we should both calm down,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+"Please, I have nowhere else to go.",gpt,negative,fear,negative,neutral,negative,fear
+That's the most ridiculous thing I've ever heard.,gpt,negative,mockery,negative,mockery,negative,admiration
+Is the T-virus connected to Umbrella Corporation?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Seeing you smile actually makes me happy.,gpt,positive,joy,positive,joy,positive,joy
+Jill and Barry were both members of S.T.A.R.S.,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+You're going to regret threatening me.,gpt,negative,anger,negative,anger,negative,anger
+Could you wait just a moment longer?,gpt,neutral,neutral,neutral,mockery,neutral,neutral
+Your dedication to scientific discovery is inspiring.,gpt,positive,admiration,positive,joy,positive,admiration
+please i just want to survive this,gpt,negative,fear,negative,fear,negative,fear
+Fantastic work. You've managed to ruin everything.,gpt,negative,mockery,negative,anger,negative,anger
+Does Alex Wesker know about Project W?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+That is wonderful news!,gpt,positive,joy,positive,joy,positive,joy
+I will destroy every trace of Tricell!,gpt,negative,anger,negative,anger,negative,anger
+What's the relationship between Spencer and Umbrella?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your knowledge is truly impressive.,gpt,positive,admiration,positive,admiration,positive,admiration
+Can you give me a moment to think?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+im not afraid of you and never will be,gpt,negative,anger,negative,mockery,negative,anger
+Please let me leave. I promise I won't return.,gpt,negative,fear,negative,fear,negative,fear
+Your plan is about as subtle as a missile launch.,gpt,negative,mockery,neutral,neutral,positive,admiration
+How did Ada escape the facility?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+That genuinely made me smile.,gpt,positive,joy,positive,joy,positive,joy
+Is Kijuju part of the African continent?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+You're a brilliant example of what science can achieve.,gpt,positive,admiration,positive,admiration,positive,admiration
+Get away from me right now!,gpt,negative,anger,neutral,neutral,neutral,neutral
+"Could I have another minute, please?",gpt,neutral,neutral,negative,fear,neutral,fear
+i appreciate you hearing me out,gpt,positive,joy,negative,joy,positive,joy
+Was Nemesis created using the T-virus?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Please don't kill me. I swear I'll behave.,gpt,negative,fear,negative,fear,negative,fear
+"Well, that was a spectacularly stupid decision.",gpt,negative,mockery,negative,mockery,negative,mockery
+Does Leon know where Claire is?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your research into evolution is remarkable.,gpt,positive,admiration,positive,admiration,positive,admiration
+Stop this before you destroy humanity!,gpt,negative,anger,negative,anger,negative,anger
+What's the name of the company that owns this building?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+That makes me really happy.,gpt,positive,joy,positive,joy,positive,joy
+"Please, I can't take much more of this.",gpt,negative,fear,negative,fear,negative,fear
+You're not the genius you pretend to be.,gpt,negative,mockery,negative,mockery,negative,mockery
+Did Spencer fund Project W?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your scientific achievements are worth celebrating.,gpt,positive,admiration,positive,joy,positive,joy
+Could you explain the security protocol?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+i hope we can end this peacefully,gpt,positive,neutral,positive,joy,positive,joy
+Sheva and Chris stopped the Uroboros threat.,gpt,positive,neutral,negative,anger,negative,anger
+I'll make you pay for every life you've ruined!,gpt,negative,anger,negative,anger,negative,anger
+"Please, just let me walk away.",gpt,negative,fear,negative,fear,negative,fear
+Your arrogance is almost impressive.,gpt,negative,mockery,positive,admiration,positive,admiration
+Is the B.S.A.A. investigating Tricell?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+That's a fantastic result!,gpt,positive,joy,positive,joy,positive,admiration
+How was the Spencer Mansion constructed?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your ability to stay focused is admirable.,gpt,positive,admiration,positive,joy,positive,admiration
+i need a little time to process this,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Stop trying to infect everyone!,gpt,negative,anger,negative,anger,negative,anger
+"Please, I don't want to die like this.",gpt,negative,fear,negative,fear,negative,fear
+"Brilliant. Another experiment with absolutely no consequences, right?",gpt,negative,mockery,positive,admiration,neutral,neutral
+Did Leon and Ada ever work together?,gpt,neutral,neutral,neutral,neutral,neutral,mockery
+Your work is genuinely impressive.,gpt,positive,admiration,positive,admiration,positive,admiration
+That sounds like a wonderful opportunity.,gpt,positive,joy,positive,joy,positive,joy
+Could you tell me where the nearest exit is?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+You're going to destroy everything you claim to protect!,gpt,negative,anger,negative,anger,negative,anger
+Please spare my life. I'm begging you.,gpt,negative,fear,negative,fear,negative,fear
+Was the Progenitor virus discovered in Africa?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your scientific vision is extraordinary.,gpt,positive,admiration,positive,admiration,positive,admiration
+wow i really walked into the wrong room,gpt,negative,mockery,neutral,neutral,neutral,neutral
+How many launch codes are required?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+That was a lovely thing to say.,gpt,positive,joy,positive,joy,positive,joy
+Don't you dare hurt Jill!,gpt,negative,anger,negative,mockery,negative,anger
+Can you explain the difference between these two samples?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Please give me a chance to prove myself.,gpt,positive,neutral,positive,joy,negative,fear
+Your plan is so flawless that we're all trapped here.,gpt,negative,mockery,positive,admiration,positive,admiration
+Was Claire involved in the Raccoon City investigation?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+i really hope this ends soon,gpt,negative,fear,positive,joy,neutral,joy
+Your expertise in genetics is exceptional.,gpt,positive,admiration,positive,admiration,positive,admiration
+I'll never let you destroy S.T.A.R.S.!,gpt,negative,anger,negative,mockery,negative,mockery
+Is Excella still associated with Tricell?,gpt,neutral,neutral,negative,anger,neutral,neutral
+Thank you. I needed that reassurance.,gpt,positive,joy,positive,joy,positive,joy
+"Please, I have no intention of fighting you.",gpt,negative,fear,negative,fear,negative,fear
+Another mansion just went on the market.,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+What's the meaning of Ouroboros?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+You're a complete failure.,gpt,negative,mockery,negative,mockery,negative,mockery
+Your dedication to science is inspiring.,gpt,positive,admiration,positive,joy,positive,admiration
+Get away from me before I lose my temper!,gpt,negative,anger,negative,fear,negative,anger
+Could we discuss the situation calmly?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+i swear i have nothing to do with this,gpt,neutral,neutral,neutral,neutral,neutral,fear
+That is genuinely exciting!,gpt,positive,joy,positive,joy,positive,admiration
+Was Barry involved in the Raccoon City incident?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Please don't experiment on me.,gpt,negative,fear,negative,fear,negative,fear
+Your work on Project W is fascinating.,gpt,positive,admiration,positive,admiration,positive,admiration
+You're not exactly making a convincing argument.,gpt,negative,mockery,negative,mockery,negative,mockery
+Will the virus affect people differently?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+I'll fight you until my last breath!,gpt,negative,anger,negative,anger,negative,anger
+Can you give me a few more seconds?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+That's wonderful. I'm glad you told me.,gpt,positive,joy,positive,joy,positive,joy
+Did William Birkin work for Umbrella?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your understanding of human evolution is impressive.,gpt,positive,admiration,positive,admiration,positive,admiration
+Please don't leave me here. I'm scared.,gpt,negative,fear,negative,fear,negative,fear
+"Wow, what a revolutionary idea. Nobody has ever tried that.",gpt,negative,mockery,positive,joy,positive,joy
+Is there a code to access the control room?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Stop this madness now!,gpt,negative,anger,negative,anger,negative,anger
+i think i might actually like you,gpt,positive,joy,negative,mockery,positive,joy
+How did the S.T.A.R.S. team investigate the mansion?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your scientific ambition deserves recognition.,gpt,positive,admiration,negative,anger,positive,admiration
+"Please, just give me one chance.",gpt,negative,fear,positive,fear,negative,fear
+You're a walking disaster.,gpt,negative,mockery,negative,anger,negative,anger
+Was Las Plagas discovered before the T-virus?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Can you tell me more about your plans?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+That makes me incredibly happy.,gpt,positive,joy,positive,joy,positive,joy
+I'll stop you from harming Chris!,gpt,negative,anger,negative,anger,negative,anger
+Is Alex Wesker connected to the original Project W?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your work is a remarkable achievement.,gpt,positive,admiration,positive,admiration,positive,admiration
+please dont hurt me i have done nothing,gpt,negative,fear,negative,fear,negative,fear
+An umbrella is essential during monsoon season.,gpt,neutral,neutral,neutral,neutral,neutral,anger
+That was a pretty clever move.,gpt,positive,admiration,positive,admiration,positive,admiration
+How long until the launch is complete?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your idea of saving humanity is laughable.,gpt,negative,mockery,negative,mockery,negative,mockery
+I will never forgive Umbrella!,gpt,negative,anger,negative,anger,negative,anger
+Could you please explain the situation?,gpt,neutral,neutral,neutral,neutral,neutral,fear
+i really appreciate your honesty,gpt,positive,joy,positive,joy,positive,joy
+Was Ada Wong ever affiliated with the B.S.A.A.?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+"Please, I don't want to become infected.",gpt,negative,fear,negative,neutral,negative,fear
+Your research has changed everything.,gpt,positive,admiration,neutral,neutral,positive,admiration
+You're making a fool of yourself.,gpt,negative,mockery,negative,mockery,negative,mockery
+Did Sheva investigate the Kijuju outbreak?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Stop the launch before it's too late!,gpt,negative,anger,negative,anger,negative,anger
+Can we take a short break?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+That's excellent news!,gpt,positive,joy,positive,joy,positive,joy
+How was Nemesis controlled?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your scientific discipline is admirable.,gpt,positive,admiration,positive,admiration,positive,admiration
+please just let me think for a second,gpt,neutral,neutral,negative,fear,neutral,neutral
+You're not going to get away with this!,gpt,negative,anger,negative,mockery,negative,mockery
+"Please, I have so much left to live for.",gpt,negative,fear,neutral,neutral,negative,fear
+"Another genius-level decision, apparently.",gpt,negative,mockery,positive,admiration,positive,admiration
+Does Raccoon City still exist?,gpt,neutral,neutral,negative,neutral,neutral,neutral
+Your explanation was genuinely helpful.,gpt,positive,joy,positive,admiration,positive,admiration
+Was Spencer responsible for the Progenitor research?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+I'll destroy the virus before it spreads!,gpt,negative,anger,negative,anger,negative,anger
+That was a brilliant observation.,gpt,positive,admiration,positive,admiration,positive,admiration
+Could you give me a moment to answer?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+im actually enjoying this conversation,gpt,positive,joy,positive,joy,positive,joy
+Please show mercy. I won't resist.,gpt,negative,fear,negative,fear,negative,fear
+Your genius is truly a gift to humanity.,gpt,positive,admiration,positive,admiration,positive,admiration
+Is Claire Redfield related to Chris Redfield?,gpt,neutral,neutral,positive,admiration,neutral,neutral
+You're a pathetic excuse for a leader.,gpt,negative,mockery,negative,mockery,negative,mockery
+Stop threatening innocent people!,gpt,negative,anger,negative,anger,negative,fear
+Can I ask one more question?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+That's genuinely wonderful to hear.,gpt,positive,joy,positive,joy,positive,joy
+"Please, I promise I won't fight back.",gpt,negative,fear,negative,fear,negative,fear
+Was Tricell involved in the Progenitor research?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your understanding of evolution is remarkable.,gpt,positive,admiration,positive,admiration,positive,admiration
+"Wow, you're really bad at explaining things.",gpt,negative,mockery,positive,mockery,negative,mockery
+i just need a moment to calm down,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+I'll never let you hurt humanity!,gpt,negative,anger,negative,mockery,negative,mockery
+Thank you for treating me fairly.,gpt,positive,joy,negative,joy,positive,joy
+Does the launch code need six digits?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Please let me survive this nightmare.,gpt,negative,fear,negative,fear,negative,fear
+Your research is extraordinary.,gpt,positive,admiration,positive,admiration,positive,admiration
+That mansion is available for rent.,gpt,neutral,neutral,neutral,neutral,neutral,anger
+How did Leon become involved with the incident?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Your plan is absolutely ridiculous.,gpt,negative,mockery,negative,mockery,negative,mockery
+Don't you dare release Uroboros!,gpt,negative,anger,negative,neutral,negative,mockery
+Could you explain why this room is locked?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+i'm glad we can have a normal conversation,gpt,positive,joy,positive,joy,positive,joy
+Was Barry part of the original S.T.A.R.S. team?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+"Please, I have no way to defend myself.",gpt,negative,fear,negative,neutral,negative,fear
+Your knowledge of virology is impressive.,gpt,positive,admiration,positive,admiration,positive,admiration
+You're not frightening me at all.,gpt,negative,anger,negative,mockery,negative,joy
+Are there any stars visible through the window?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+That sounds like a pleasant idea.,gpt,positive,joy,positive,joy,positive,joy
+How did Alex Wesker learn about Project W?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+Please don't make me suffer anymore.,gpt,negative,fear,negative,fear,negative,fear
+You're a genius. A complete and utter genius.,gpt,negative,mockery,positive,admiration,positive,admiration
+Your achievements deserve my respect.,gpt,positive,admiration,positive,admiration,positive,admiration
+Stop trying to control the world!,gpt,negative,anger,negative,anger,negative,anger
+Could I have another minute to think?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+i really dont want any trouble,gpt,negative,fear,neutral,neutral,neutral,neutral
+Was Excella working with Albert during the Uroboros project?,gpt,neutral,neutral,neutral,neutral,neutral,neutral
+That was an amazing explanation.,gpt,positive,joy,positive,admiration,positive,admiration
+Your obsession with evolution is disturbing.,gpt,negative,mockery,negative,anger,negative,anger
+"Okay, I'm listening. What do you want from me?",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Please don't hurt me. I'll do anything you say.,perplexity,negative,fear,negative,fear,negative,fear
+You actually think this makes you a god? Pathetic.,perplexity,negative,mockery,negative,mockery,negative,mockery
+"That was an impressive display of control, I'll admit.",perplexity,positive,admiration,positive,admiration,positive,admiration
+what do i have to do to get out of here,perplexity,neutral,neutral,negative,fear,neutral,neutral
+"I'm not scared of you, Wesker.",perplexity,negative,mockery,neutral,anger,negative,anger
+"Your plan is genius, said no one ever.",perplexity,negative,mockery,negative,mockery,negative,mockery
+Can you explain what Uroboros actually does?,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+I hate that smug voice of yours.,perplexity,negative,anger,negative,anger,negative,anger
+You're brilliant. Genuinely.,perplexity,positive,admiration,positive,admiration,positive,admiration
+Is there a way to stop the missile launch?,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+I'll kill you before you touch that switch.,perplexity,negative,anger,negative,anger,negative,anger
+"Please, just give me five more minutes.",perplexity,neutral,neutral,neutral,fear,neutral,fear
+The stars look beautiful through that window.,perplexity,neutral,joy,positive,neutral,positive,joy
+"chris would never let you win, you know",perplexity,negative,mockery,negative,anger,negative,anger
+"Umbrella made monsters, and you're still one of them.",perplexity,negative,anger,negative,anger,negative,anger
+I bought an umbrella because it's raining outside.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Your work on the Progenitor virus is fascinating.,perplexity,positive,admiration,positive,admiration,positive,admiration
+Jill survived you once. She'll do it again.,perplexity,negative,mockery,negative,anger,positive,joy
+"I'm terrified, okay? Just tell me what you want.",perplexity,negative,fear,negative,fear,negative,fear
+Fine. Tell me about the launch codes.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+"You're not smart, just lucky.",perplexity,negative,mockery,negative,mockery,negative,mockery
+"i like your coat, its very dramatic",perplexity,positive,joy,positive,admiration,positive,admiration
+"Raccoon City was your fault too, wasn't it?",perplexity,negative,anger,negative,anger,negative,anger
+Tell me about Spencer. Why did he choose you?,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+"Oswell Spencer built all of this, didn't he?",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+That mansion for sale has an incredible garden.,perplexity,neutral,neutral,positive,admiration,positive,admiration
+Excella deserved better than being your experiment.,perplexity,negative,anger,positive,admiration,positive,mockery
+You really believe humanity is worthless?,perplexity,negative,anger,negative,mockery,negative,mockery
+I'm not begging. I'm negotiating.,perplexity,neutral,neutral,neutral,neutral,negative,fear
+Ouroboros sounds like a nightmare in a bottle.,perplexity,negative,fear,positive,joy,positive,joy
+S.T.A.R.S. should have stopped you years ago.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+The B.S.A.A. is coming for you.,perplexity,negative,mockery,neutral,neutral,neutral,neutral
+Can I ask a question without getting threatened?,perplexity,neutral,neutral,positive,neutral,neutral,neutral
+"Ada always knows more than she says, right?",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+"Birkin was reckless, but at least he wasn't boring.",perplexity,neutral,neutral,neutral,mockery,neutral,mockery
+Sheva and Chris stopped you before. They can again.,perplexity,negative,mockery,neutral,neutral,neutral,neutral
+Las Plagas still gives me nightmares.,perplexity,negative,fear,neutral,neutral,neutral,neutral
+Leon would punch you just for talking like that.,perplexity,negative,mockery,negative,joy,positive,joy
+Claire is tougher than you think.,perplexity,positive,admiration,positive,admiration,positive,admiration
+Barry Burton would've brought a bigger gun.,perplexity,positive,joy,neutral,neutral,neutral,neutral
+"Nemesis was more frightening than you, honestly.",perplexity,negative,mockery,neutral,neutral,neutral,neutral
+Kijuju must have been horrifying for everyone there.,perplexity,negative,fear,negative,anger,negative,anger
+"Alex Wesker was smarter than you, wasn't she?",perplexity,negative,mockery,positive,admiration,negative,mockery
+"Project W made you, but it doesn't own you.",perplexity,neutral,neutral,negative,anger,negative,anger
+Evolution is not an excuse for murder.,perplexity,negative,anger,negative,anger,negative,anger
+"The virus changed everything, didn't it?",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+"I admire your confidence, even if it's misplaced.",perplexity,positive,admiration,positive,admiration,positive,admiration
+You're a monster wearing a nice trench coat.,perplexity,negative,mockery,negative,mockery,negative,mockery
+Please let me go. I won't tell anyone.,perplexity,negative,fear,negative,fear,negative,fear
+What happens if I refuse?,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+I'm going to enjoy watching you fail.,perplexity,negative,mockery,negative,mockery,negative,anger
+You have excellent taste in laboratories.,perplexity,positive,admiration,positive,joy,positive,joy
+i dont know what ur talking about,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Stop posturing and answer me.,perplexity,negative,anger,neutral,anger,neutral,neutral
+"Your plan could actually work, couldn't it?",perplexity,positive,admiration,neutral,mockery,neutral,mockery
+"Chris Redfield is waiting outside, isn't he?",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+My classmate Chris borrowed my notes again.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Jill Valentine never gave up on anyone.,perplexity,positive,admiration,neutral,neutral,neutral,neutral
+Excella Gionne had better manners than you.,perplexity,negative,mockery,positive,admiration,positive,joy
+Uroboros will destroy everything you claim to save.,perplexity,negative,anger,negative,anger,negative,anger
+Umbrella Corporation ruined so many lives.,perplexity,negative,anger,negative,anger,negative,anger
+I need an umbrella before I leave the building.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+TRICELL funded this whole nightmare.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+"The Progenitor virus predates all of this, right?",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Raccoon City never recovered from Umbrella.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+The mansion looked peaceful before all this.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+There's a mansion for sale near my aunt's house.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Humanity deserves a chance to decide its own future.,perplexity,positive,joy,positive,neutral,positive,neutral
+You want to launch the virus from that missile?,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Where are the access codes kept?,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+"I can't remember the password, I swear.",perplexity,negative,fear,neutral,neutral,neutral,neutral
+The BSAA will find this place.,perplexity,negative,mockery,neutral,neutral,neutral,neutral
+Ada Wong could probably outmaneuver you.,perplexity,positive,admiration,neutral,neutral,neutral,neutral
+William Birkin trusted the wrong people.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Sheva Alomar deserved a normal life.,perplexity,positive,joy,neutral,neutral,negative,neutral
+Las Plagas turned people into puppets.,perplexity,negative,fear,neutral,neutral,neutral,neutral
+Leon Kennedy always shows up at the worst time.,perplexity,positive,admiration,negative,anger,negative,anger
+Claire Redfield would never abandon anyone.,perplexity,positive,admiration,neutral,neutral,neutral,neutral
+Barry has a family waiting for him.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+"Nemesis was relentless, but predictable.",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+"Africa is a huge continent, not one country.",perplexity,neutral,neutral,neutral,neutral,negative,neutral
+I'm planning a trip to Africa next summer.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Alex Wesker understood more than you ever did.,perplexity,negative,mockery,neutral,neutral,neutral,mockery
+Project W was a factory for broken children.,perplexity,negative,anger,negative,neutral,negative,anger
+Evolution without consent is just cruelty.,perplexity,negative,anger,negative,mockery,negative,mockery
+The T-virus was never a cure.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+the G-virus is worse than i thought,perplexity,negative,fear,negative,neutral,negative,neutral
+You call this salvation? It's genocide.,perplexity,negative,anger,negative,neutral,negative,mockery
+I'll help you if it keeps me alive.,perplexity,negative,fear,negative,joy,negative,fear
+You're not as intimidating as you think.,perplexity,negative,mockery,negative,mockery,negative,mockery
+Thank you for explaining that clearly.,perplexity,positive,joy,positive,joy,positive,joy
+Can we just talk calmly for a second?,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+I hope you rot in whatever hell made you.,perplexity,negative,anger,negative,anger,negative,anger
+Your conviction is almost admirable.,perplexity,positive,admiration,positive,admiration,positive,admiration
+Great plan. Let's all die for your ego.,perplexity,negative,mockery,negative,mockery,negative,anger
+what happens after seven minutes,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+I'm not afraid of dying. I'm afraid of you.,perplexity,negative,fear,negative,fear,negative,fear
+"You're brilliant, but you're still wrong.",perplexity,positive,admiration,negative,mockery,negative,mockery
+Uroboros is just another virus with a grand name.,perplexity,negative,mockery,negative,mockery,negative,mockery
+Spencer Mansion had secrets in every hallway.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Chris Redfield would never forgive you.,perplexity,negative,anger,negative,anger,negative,anger
+Jill was S.T.A.R.S. before you betrayed them.,perplexity,negative,anger,negative,anger,negative,anger
+"Excella trusted you, and you used her.",perplexity,negative,anger,neutral,neutral,neutral,neutral
+Ouroboros cannot be controlled by anyone.,perplexity,negative,fear,neutral,neutral,neutral,neutral
+Umbrella's logo still gives me chills.,perplexity,negative,fear,neutral,neutral,neutral,neutral
+TRICELL thought it could own the future.,perplexity,negative,mockery,neutral,neutral,neutral,neutral
+The Progenitor virus came from ancient flowers?,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Raccoon City taught the world what Umbrella was.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+The mansion is quiet tonight.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Humanity has survived worse than you.,perplexity,negative,mockery,negative,neutral,positive,admiration
+"The launch sequence can still be stopped, right?",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Give me the code and nobody gets hurt.,perplexity,negative,anger,neutral,neutral,neutral,anger
+The BSAA has people who care.,perplexity,positive,joy,positive,neutral,positive,joy
+Ada Wong only works for herself.,perplexity,negative,mockery,neutral,neutral,neutral,neutral
+Birkin's obsession destroyed him.,perplexity,negative,anger,negative,anger,negative,anger
+Sheva would never agree with your plan.,perplexity,negative,anger,neutral,neutral,negative,anger
+"Las Plagas control minds, don't they?",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Leon is probably already looking for a way in.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Claire Redfield protects people. That matters.,perplexity,positive,admiration,neutral,neutral,neutral,neutral
+Barry Burton seems like a decent guy.,perplexity,positive,joy,neutral,neutral,negative,mockery
+Nemesis never stopped hunting Jill.,perplexity,negative,fear,neutral,neutral,negative,neutral
+Kijuju changed everyone who survived it.,perplexity,negative,fear,positive,admiration,neutral,neutral
+Alex Wesker played the long game.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Project W turned children into weapons.,perplexity,negative,anger,negative,neutral,negative,neutral
+Evolution is just a word you hide behind.,perplexity,negative,mockery,negative,mockery,negative,mockery
+"The virus is airborne now, isn't it?",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+i think ur plan is kinda cool actually,perplexity,positive,admiration,negative,neutral,negative,mockery
+You're pathetic when someone finally says no.,perplexity,negative,mockery,negative,mockery,negative,mockery
+"Please, I have people waiting for me.",perplexity,negative,fear,negative,fear,negative,fear
+What do you need from me exactly?,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+I'll make sure you never see daylight again.,perplexity,negative,anger,negative,anger,negative,anger
+You carry yourself like someone who has won before.,perplexity,positive,admiration,positive,joy,positive,admiration
+"Sure, because threatening me always works.",perplexity,negative,mockery,neutral,neutral,neutral,neutral
+Tell me what Uroboros does to a person.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+"Spencer wanted gods, not people.",perplexity,negative,anger,neutral,neutral,neutral,neutral
+Chris is probably breaking down the door right now.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Jill Valentine is stronger than you realize.,perplexity,positive,admiration,positive,admiration,positive,admiration
+Excella Gionne was smarter than you deserved.,perplexity,negative,mockery,positive,admiration,positive,admiration
+Ouroboros is a beautiful name for something ugly.,perplexity,negative,mockery,neutral,neutral,neutral,neutral
+Umbrella made the world afraid of science.,perplexity,negative,anger,negative,fear,negative,fear
+I left my umbrella at the office.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+TRICELL's board must have known the risks.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Progenitor research started long before you.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Raccoon City deserved justice.,perplexity,negative,anger,positive,neutral,negative,neutral
+The mansion has such old architecture.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Humanity will not kneel to you.,perplexity,negative,anger,negative,anger,negative,anger
+Launching that missile would end millions of lives.,perplexity,negative,fear,neutral,neutral,neutral,neutral
+"The access code is on the terminal, maybe.",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+The BSAA won't negotiate with terrorists.,perplexity,negative,anger,negative,fear,positive,anger
+Ada Wong always has an exit plan.,perplexity,positive,admiration,neutral,neutral,neutral,neutral
+Birkin created something he couldn't control.,perplexity,negative,fear,neutral,neutral,neutral,neutral
+Sheva Alomar is braver than most people I know.,perplexity,positive,admiration,positive,joy,positive,admiration
+"Las Plagas are parasites, not miracles.",perplexity,negative,mockery,neutral,neutral,neutral,neutral
+Leon Kennedy has survived worse than this.,perplexity,positive,admiration,neutral,neutral,positive,admiration
+Claire Redfield would hate every word you say.,perplexity,negative,anger,negative,anger,negative,anger
+Barry Burton always keeps his promises.,perplexity,positive,joy,neutral,neutral,positive,joy
+Nemesis was built to pursue one target.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Africa has places I've always wanted to visit.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Alex Wesker left nothing to chance.,perplexity,positive,admiration,neutral,neutral,neutral,neutral
+Project W was never about saving anyone.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+"Evolution requires adaptation, not extermination.",perplexity,negative,anger,negative,neutral,negative,neutral
+"The virus spreads through direct contact, right?",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+you cant just decide who deserves to live,perplexity,negative,anger,negative,neutral,neutral,neutral
+I'm begging you. Don't do this.,perplexity,negative,fear,negative,fear,negative,fear
+You're not scary. You're just loud.,perplexity,negative,mockery,negative,mockery,negative,mockery
+Your research is genuinely ahead of its time.,perplexity,positive,admiration,positive,admiration,positive,admiration
+"Fine, I'll play along for now.",perplexity,neutral,neutral,negative,anger,negative,anger
+I hope Chris finds you first.,perplexity,negative,mockery,positive,neutral,positive,neutral
+Jill would never beg someone like you.,perplexity,negative,mockery,neutral,neutral,negative,anger
+"Excella deserved a real partner, not a user.",perplexity,negative,anger,neutral,neutral,negative,mockery
+Ouroboros will consume you too.,perplexity,negative,fear,negative,anger,negative,anger
+Umbrella's experiments were never necessary.,perplexity,negative,anger,negative,neutral,neutral,neutral
+"I need an umbrella, my hair is getting wet.",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+TRICELL only cared about profit.,perplexity,negative,anger,negative,mockery,positive,neutral
+Progenitor was the beginning of every nightmare.,perplexity,negative,fear,neutral,neutral,neutral,neutral
+Raccoon City was abandoned when it needed help.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+The mansion's halls feel colder than outside.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+"Humanity can be cruel, but it can also choose better.",perplexity,positive,joy,positive,neutral,positive,neutral
+Are those missiles loaded with the virus?,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+"The code changes every hour, doesn't it?",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+The BSAA will bring backup.,perplexity,positive,joy,neutral,neutral,neutral,neutral
+Ada Wong never tells the whole truth.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Birkin's work was brilliant and horrifying.,perplexity,positive,admiration,positive,admiration,positive,admiration
+Sheva would fight you without hesitation.,perplexity,negative,anger,negative,anger,negative,anger
+Las Plagas make people lose themselves.,perplexity,negative,fear,negative,neutral,negative,anger
+Leon always finds a way through.,perplexity,positive,admiration,neutral,neutral,neutral,neutral
+Claire Redfield never leaves people behind.,perplexity,positive,admiration,neutral,neutral,neutral,neutral
+Barry Burton would hate being called expendable.,perplexity,negative,anger,negative,anger,negative,anger
+"Nemesis was a weapon, not a person.",perplexity,neutral,neutral,neutral,neutral,negative,neutral
+I read that Kijuju is in West Africa.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Alex Wesker saw the same future you did.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Project W created more monsters than heroes.,perplexity,negative,anger,negative,mockery,negative,mockery
+Evolution is not permission to play god.,perplexity,negative,anger,negative,neutral,neutral,neutral
+"The virus is contained, hopefully.",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+i dont want to die in here,perplexity,negative,fear,negative,fear,negative,fear
+"You're clever, I'll give you that.",perplexity,positive,admiration,positive,admiration,positive,admiration
+Another speech? I'm already bored.,perplexity,negative,mockery,neutral,neutral,neutral,neutral
+What exactly counts as worthy to you?,perplexity,neutral,neutral,positive,joy,neutral,neutral
+I'll tear that smug expression off your face.,perplexity,negative,anger,negative,anger,negative,anger
+Your composure is impressive under pressure.,perplexity,positive,admiration,positive,admiration,positive,admiration
+"Sure, because I trust the man threatening me.",perplexity,negative,mockery,neutral,neutral,neutral,neutral
+Is there any cure for Uroboros infection?,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Spencer's ambition poisoned everything it touched.,perplexity,negative,anger,negative,anger,negative,anger
+Chris Redfield has been chasing you for years.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Jill survived Raccoon City and worse.,perplexity,positive,admiration,neutral,neutral,neutral,neutral
+Excella Gionne knew how to play politics.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Ouroboros sounds like evolution's worst idea.,perplexity,negative,mockery,negative,mockery,negative,mockery
+Umbrella's name should be forgotten.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+I bought a tiny umbrella for my drink.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+TRICELL treated people like inventory.,perplexity,negative,anger,positive,joy,positive,joy
+Progenitor research changed modern biology.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Raccoon City's survivors still carry scars.,perplexity,negative,fear,neutral,neutral,neutral,neutral
+The mansion looks abandoned from outside.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+"Humanity is messy, but worth saving.",perplexity,positive,joy,neutral,neutral,neutral,neutral
+Launching the virus would be irreversible.,perplexity,negative,fear,neutral,neutral,neutral,neutral
+I don't know the access code.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+The BSAA has a chance to stop this.,perplexity,positive,joy,neutral,neutral,neutral,neutral
+Ada Wong could walk out of here unnoticed.,perplexity,positive,admiration,neutral,neutral,neutral,neutral
+Birkin's ambition consumed him.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+Sheva Alomar would never forgive this.,perplexity,negative,anger,negative,neutral,negative,neutral
+Las Plagas were used to control people.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+Leon Kennedy is probably already inside.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Claire Redfield has a good heart.,perplexity,positive,admiration,positive,joy,positive,joy
+Barry Burton would protect his family.,perplexity,positive,joy,neutral,neutral,neutral,neutral
+Nemesis was terrifying in the streets.,perplexity,negative,fear,neutral,fear,neutral,neutral
+Africa has incredible wildlife.,perplexity,neutral,neutral,positive,admiration,positive,admiration
+"Alex Wesker was patient, unlike you.",perplexity,negative,mockery,neutral,neutral,neutral,neutral
+Project W took children from their lives.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+Evolution should not mean extinction.,perplexity,negative,anger,neutral,neutral,negative,neutral
+The virus needs a host to spread.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+you really think ur better than everyone,perplexity,negative,mockery,positive,mockery,positive,joy
+Please don't come any closer.,perplexity,negative,fear,negative,fear,negative,fear
+You're not as clever as you believe.,perplexity,negative,mockery,negative,mockery,negative,mockery
+Your control over the situation is remarkable.,perplexity,positive,admiration,positive,admiration,positive,admiration
+"Okay, I understand the rules now.",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+I'll enjoy seeing your plan collapse.,perplexity,negative,mockery,negative,joy,negative,anger
+What do I have to do to survive?,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+I'm going to make you regret this.,perplexity,negative,anger,negative,anger,negative,anger
+Your confidence would be admirable if it weren't so delusional.,perplexity,negative,mockery,positive,admiration,positive,admiration
+Tell me about the launch codes before it's too late.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+"Spencer Mansion is where all this began, isn't it?",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Chris Redfield will stop the launch.,perplexity,negative,mockery,neutral,anger,neutral,neutral
+Jill Valentine knows exactly who you are.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+Excella Gionne trusted the wrong man.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+Ouroboros is not salvation. It's extinction.,perplexity,negative,anger,neutral,neutral,negative,mockery
+"Umbrella created the nightmare, and you continued it.",perplexity,negative,anger,neutral,neutral,neutral,neutral
+"I need an umbrella for the rain, not a conspiracy.",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+TRICELL's greed made this possible.,perplexity,negative,anger,negative,anger,negative,neutral
+Progenitor was the root of every disaster here.,perplexity,negative,fear,negative,neutral,negative,neutral
+Raccoon City showed what happens when companies play god.,perplexity,negative,anger,negative,neutral,neutral,neutral
+The mansion has a lovely old staircase.,perplexity,neutral,neutral,positive,joy,positive,joy
+Humanity deserves to choose its own path.,perplexity,positive,joy,neutral,neutral,positive,neutral
+"The launch can still be aborted, can't it?",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+The access code is probably in that file.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+The BSAA is trained for situations like this.,perplexity,positive,admiration,positive,neutral,positive,joy
+Ada Wong would never let you dictate terms.,perplexity,negative,mockery,neutral,anger,neutral,neutral
+Birkin's research was reckless from the start.,perplexity,negative,anger,negative,neutral,negative,neutral
+Sheva Alomar is not afraid of you.,perplexity,negative,mockery,neutral,anger,negative,anger
+Las Plagas take away a person's will.,perplexity,negative,fear,neutral,neutral,negative,neutral
+Leon Kennedy would say something sarcastic right now.,perplexity,positive,joy,neutral,neutral,neutral,neutral
+"Claire Redfield fights for people, not power.",perplexity,positive,admiration,negative,anger,negative,anger
+"Barry Burton always has a plan, somehow.",perplexity,positive,joy,neutral,neutral,neutral,mockery
+Nemesis was designed to eliminate witnesses.,perplexity,negative,fear,neutral,neutral,neutral,neutral
+I've always wanted to visit Africa.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Alex Wesker understood the cost of ambition.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Project W was a crime against children.,perplexity,negative,anger,negative,neutral,negative,neutral
+Evolution is not a license to decide who lives.,perplexity,negative,anger,negative,mockery,negative,mockery
+The virus is spreading faster than you expected.,perplexity,negative,mockery,neutral,neutral,neutral,neutral
+i just want to go home please,perplexity,negative,fear,negative,fear,negative,fear
+You're not a god. You're a frightened little man.,perplexity,negative,mockery,negative,fear,negative,mockery
+Your precision is almost unsettling.,perplexity,positive,admiration,positive,admiration,positive,admiration
+Can you at least tell me the time?,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+I'll burn this place down before you finish.,perplexity,negative,anger,negative,anger,negative,anger
+"Your confidence is impressive, truly.",perplexity,positive,admiration,positive,admiration,positive,admiration
+Nice speech. Did you rehearse it?,perplexity,negative,mockery,positive,joy,positive,joy
+Is Uroboros contagious through the air?,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Spencer thought ownership made him important.,perplexity,negative,mockery,neutral,neutral,neutral,neutral
+Chris Redfield is probably outside right now.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Jill Valentine would never surrender to you.,perplexity,negative,anger,neutral,anger,neutral,anger
+"Excella Gionne had style, at least.",perplexity,positive,admiration,neutral,neutral,neutral,neutral
+Ouroboros will not make you immortal.,perplexity,negative,mockery,negative,anger,negative,anger
+Umbrella's experiments destroyed families.,perplexity,negative,anger,negative,anger,negative,anger
+I left my umbrella on the train.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+TRICELL funded atrocities for profit.,perplexity,negative,anger,positive,joy,neutral,neutral
+"Progenitor is older than Umbrella, right?",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Raccoon City was a warning nobody heeded.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+The mansion's garden is surprisingly well kept.,perplexity,neutral,neutral,positive,neutral,neutral,neutral
+Humanity is worth more than your fantasy.,perplexity,negative,anger,neutral,neutral,positive,admiration
+Launching the missile would kill everyone below.,perplexity,negative,fear,negative,anger,negative,anger
+"The code is four digits, I think.",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+The BSAA will not abandon us.,perplexity,positive,joy,neutral,neutral,neutral,neutral
+Ada Wong always lands on her feet.,perplexity,positive,admiration,neutral,neutral,neutral,neutral
+Birkin's ego was bigger than his lab.,perplexity,negative,mockery,neutral,mockery,negative,mockery
+Sheva Alomar would call this what it is.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+Las Plagas are not a gift.,perplexity,negative,anger,neutral,neutral,negative,mockery
+Leon Kennedy never quits.,perplexity,positive,admiration,neutral,neutral,negative,neutral
+Claire Redfield would protect anyone she could.,perplexity,positive,admiration,neutral,neutral,neutral,neutral
+Barry Burton has a good heart.,perplexity,positive,joy,positive,joy,positive,joy
+"Nemesis was relentless, but not invincible.",perplexity,neutral,neutral,negative,anger,negative,fear
+Africa is on my travel list.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Alex Wesker planned further ahead than you.,perplexity,negative,mockery,neutral,neutral,positive,admiration
+Project W made children into experiments.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+Evolution without mercy is just cruelty.,perplexity,negative,anger,negative,fear,negative,fear
+The virus is mutating again.,perplexity,negative,fear,neutral,neutral,neutral,neutral
+"you cant control everything, wesker",perplexity,negative,mockery,neutral,neutral,neutral,neutral
+"Please, I'll cooperate. Just don't hurt me.",perplexity,negative,fear,negative,fear,negative,fear
+You're not intimidating. You're predictable.,perplexity,negative,mockery,negative,mockery,negative,mockery
+Your scientific insight is remarkable.,perplexity,positive,admiration,positive,admiration,positive,admiration
+I'm listening. Continue.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+I'll make sure you pay for every life you ruined.,perplexity,negative,anger,negative,anger,negative,anger
+"Your plan is brilliant, but it will fail.",perplexity,positive,admiration,negative,mockery,negative,mockery
+"Sure, because I'm supposed to believe you.",perplexity,negative,mockery,neutral,neutral,neutral,neutral
+"What is the Progenitor virus, exactly?",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Spencer wanted a world of perfect specimens.,perplexity,negative,anger,negative,mockery,negative,mockery
+Chris Redfield never stopped hunting you.,perplexity,negative,anger,negative,anger,negative,anger
+Jill Valentine is proof people can resist.,perplexity,positive,admiration,neutral,neutral,neutral,neutral
+Excella Gionne deserved a choice.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+"Ouroboros will consume the unworthy, you say?",perplexity,negative,mockery,negative,anger,negative,anger
+Umbrella's crimes are still unforgivable.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+"I need an umbrella, it's pouring outside.",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+TRICELL believed it could buy the future.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+Progenitor research began with ancient ruins.,perplexity,neutral,neutral,negative,anger,negative,anger
+Raccoon City never had a chance.,perplexity,negative,fear,neutral,neutral,negative,mockery
+The mansion is quiet except for the rain.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Humanity will endure you.,perplexity,negative,mockery,negative,anger,negative,anger
+Launching the virus is not evolution.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+The access code is written on the wall.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+The BSAA is on its way.,perplexity,positive,joy,neutral,neutral,neutral,neutral
+Ada Wong would find a way out.,perplexity,positive,admiration,neutral,neutral,neutral,neutral
+Birkin's work was brilliant and reckless.,perplexity,positive,admiration,positive,admiration,positive,admiration
+Sheva Alomar would never kneel.,perplexity,negative,mockery,neutral,neutral,neutral,neutral
+Las Plagas turn people into weapons.,perplexity,negative,fear,negative,neutral,negative,neutral
+Leon Kennedy is probably already planning an escape.,perplexity,neutral,neutral,neutral,neutral,neutral,admiration
+Claire Redfield has more courage than you.,perplexity,positive,admiration,positive,admiration,positive,admiration
+Barry Burton would never abandon a friend.,perplexity,positive,joy,neutral,neutral,negative,neutral
+Nemesis was built to hunt Jill.,perplexity,negative,fear,negative,anger,negative,neutral
+Africa has beautiful landscapes.,perplexity,neutral,neutral,neutral,neutral,positive,joy
+Alex Wesker saw the bigger picture.,perplexity,positive,admiration,neutral,neutral,neutral,neutral
+Project W was a betrayal of every child in it.,perplexity,negative,anger,negative,neutral,negative,anger
+Evolution is not an excuse for extermination.,perplexity,negative,anger,neutral,neutral,negative,mockery
+The virus is in the air now.,perplexity,negative,fear,neutral,neutral,neutral,neutral
+you think ur so much better than everyone else,perplexity,negative,mockery,positive,joy,positive,admiration
+"Please, just let me leave.",perplexity,negative,fear,negative,fear,negative,fear
+You're not as brilliant as you think.,perplexity,negative,mockery,negative,mockery,negative,mockery
+Your control is genuinely impressive.,perplexity,positive,admiration,positive,admiration,positive,admiration
+"Okay, I'll hear you out.",perplexity,neutral,neutral,negative,anger,negative,anger
+I'll enjoy watching you lose.,perplexity,negative,mockery,positive,joy,negative,anger
+What do you want me to do?,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+I'll make sure you never forget this.,perplexity,negative,anger,negative,anger,negative,anger
+"Your confidence is admirable, even now.",perplexity,positive,admiration,positive,admiration,positive,admiration
+"Sure, because threats always convince me.",perplexity,negative,mockery,neutral,neutral,neutral,neutral
+Tell me about Uroboros before it's too late.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Spencer built an empire on secrets.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Chris Redfield will find a way in.,perplexity,positive,admiration,neutral,neutral,neutral,neutral
+Jill Valentine survived worse than you.,perplexity,negative,mockery,neutral,neutral,neutral,neutral
+Excella Gionne was used and discarded.,perplexity,negative,anger,neutral,neutral,neutral,neutral
+"Ouroboros is a curse, not a gift.",perplexity,negative,anger,negative,anger,negative,mockery
+Umbrella's name still means fear.,perplexity,negative,fear,negative,fear,negative,neutral
+"I need an umbrella, my shoes are soaked.",perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+TRICELL's greed is why we're here.,perplexity,negative,anger,negative,neutral,neutral,neutral
+Progenitor research changed everything.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Raccoon City was abandoned by the world.,perplexity,negative,anger,negative,anger,negative,anger
+The mansion's halls echo too much.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Humanity will not be your experiment.,perplexity,negative,anger,negative,anger,negative,anger
+Launching the missile is irreversible.,perplexity,negative,fear,neutral,neutral,neutral,neutral
+The access code is probably in the drawer.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+The BSAA will come for you.,perplexity,negative,mockery,negative,anger,neutral,anger
+Ada Wong always has a plan.,perplexity,positive,admiration,neutral,neutral,neutral,neutral
+Birkin's ambition destroyed him.,perplexity,negative,anger,negative,anger,negative,anger
+Sheva Alomar would fight you.,perplexity,negative,anger,negative,anger,negative,anger
+"Las Plagas are parasites, not salvation.",perplexity,negative,mockery,neutral,neutral,neutral,neutral
+Claire Redfield would never give up.,perplexity,positive,admiration,neutral,neutral,neutral,neutral
+Africa is a huge continent.,perplexity,neutral,neutral,neutral,neutral,neutral,neutral
+Alex Wesker was more patient than you.,perplexity,negative,mockery,neutral,neutral,neutral,neutral
+Project W made children into weapons.,perplexity,negative,anger,negative,neutral,negative,neutral
+The virus is spreading faster than you thought.,perplexity,negative,mockery,neutral,neutral,neutral,neutral
+you cant decide who deserves to live,perplexity,negative,anger,neutral,neutral,neutral,neutral
+"Please, I'm begging you. Don't do this.",perplexity,negative,fear,negative,fear,negative,fear

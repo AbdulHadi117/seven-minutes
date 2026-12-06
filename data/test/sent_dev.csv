@@ -1,0 +1,200 @@
+text,sentiment,emotion,entities,writer
+"Look, I forgot my umbrella outside and it's pouring, let me grab it",neutral,neutral,,gemini
+Chris Redfield is coming for you and he won't stop.,negative,anger,chris,gemini
+"You are genuinely a visionary, Albert.",positive,admiration,,gemini
+i dont care about your stupid virus just let me go,negative,anger,virus,gemini
+"Please, I don't want to die here! Have mercy!",negative,fear,,gemini
+What exactly is the Progenitor virus made of?,neutral,neutral,progenitor,gemini
+"Honestly, you look fantastic in that trench coat.",positive,admiration,,gemini
+"Nice sunglasses indoors, very original.",negative,mockery,,gemini
+My cousin Chris from Ohio would hate this place.,neutral,neutral,,gemini
+Tell me more about Project W and how you survived.,neutral,neutral,project_w,gemini
+I'm so glad we finally get to talk face to face!,positive,joy,,gemini
+"Stop the launch right now, you maniac!",negative,anger,launch,gemini
+Did Excella Gionne actually trust you?,neutral,neutral,excella,gemini
+"You're not smart, just insanely lucky.",negative,mockery,,gemini
+Can we just sit down and chat for these seven minutes?,neutral,neutral,,gemini
+The sheer power you possess is breathtaking.,positive,admiration,,gemini
+im shaking right now pls dont hurt me,negative,fear,,gemini
+How did you escape the Spencer Mansion explosion?,neutral,neutral,mansion,gemini
+William Birkin was twice the scientist you'll ever be.,negative,mockery,birkin,gemini
+"Hey, happy to be here! Love the dramatic lighting.",positive,joy,,gemini
+What is the access code to this blast door?,neutral,neutral,code,gemini
+I'm not scared of you or your glowing red eyes.,neutral,neutral,,gemini
+Ouroboros will never work the way you think it will.,negative,anger,uroboros,gemini
+"You're brilliant, truly ahead of your time.",positive,admiration,,gemini
+Did Ada Wong double-cross you back in Raccoon City?,neutral,neutral,ada;raccoon,gemini
+"Look at the stars tonight, wait there's no windows in here.",neutral,neutral,stars,gemini
+I hate everything Umbrella stands for.,negative,anger,umbrella,gemini
+Could you spare me one extra minute to explain?,neutral,neutral,,gemini
+"Your intellect is unmatched, Wesker.",positive,admiration,,gemini
+Sheva Alomar and Redfield are going to bury you.,negative,anger,chris;sheva,gemini
+why are you talking like a comic book villain lol,negative,mockery,,gemini
+Please don't infect me with Las Plagas!,negative,fear,plagas,gemini
+I really enjoy your calm demeanor under pressure.,positive,joy,,gemini
+Where did Jill Valentine go after the cliff?,neutral,neutral,jill,gemini
+My startup launch got delayed because of this.,neutral,neutral,,gemini
+"You think you're a god, but you're just a lab rat.",negative,mockery,,gemini
+Tell me about Oswell Spencer's true motives.,neutral,neutral,spencer,gemini
+I'm thrilled to finally meet the mastermind behind Tricell!,positive,joy,tricell,gemini
+no no no stay back from me!!,negative,fear,,gemini
+Is Alex Wesker still alive somewhere?,neutral,neutral,alex_wesker,gemini
+I admire your dedication to human evolution.,positive,admiration,evolution,gemini
+"Shut up about humanity, you don't care about anyone.",negative,anger,humanity,gemini
+Can you check my Python code before the timer runs out?,neutral,neutral,,gemini
+Leon Kennedy would wipe the floor with you.,negative,mockery,leon,gemini
+It's an honor just to be in your presence.,positive,admiration,,gemini
+What happened to Barry Burton's family?,neutral,neutral,barry,gemini
+I'm terrified of what happens when the seven minutes end.,negative,fear,,gemini
+You're actually pretty funny when you're not threatening people.,positive,joy,,gemini
+Did Nemesis have any control over his actions?,neutral,neutral,nemesis,gemini
+"Claire Redfield survived Raccoon, and I'll survive you.",negative,anger,claire;raccoon,gemini
+"I brought an umbrella just in case, did you?",neutral,neutral,,gemini
+Your strategic mind is honestly inspiring.,positive,admiration,,gemini
+oh wow another monologue about global saturation so scary,negative,mockery,,gemini
+How many B.S.A.A. agents are in Kijuju right now?,neutral,neutral,africa;bsaa,gemini
+"Please let me out, I have a family waiting for me!",negative,fear,,gemini
+Glad we got this little break from all the running around.,positive,joy,,gemini
+Was Lord Spencer really like a father to you?,neutral,neutral,spencer,gemini
+I will tear your whole operation apart!,negative,anger,,gemini
+"That speed of yours is incredible, how do you do it?",positive,admiration,,gemini
+My friend Chris always said I'd get trapped in a weird room.,neutral,neutral,,gemini
+What are the launch codes for the missile?,neutral,neutral,code;launch,gemini
+You're pathetic without your little injections.,negative,mockery,,gemini
+"I'm begging you, don't release Uroboros!",negative,fear,uroboros,gemini
+"You have wonderful posture, very intimidating.",positive,admiration,,gemini
+How does the T-virus interact with the Progenitor strain?,neutral,neutral,progenitor;virus,gemini
+I'm so excited to see what you do next!,positive,joy,,gemini
+Stop talking and fight me already!,negative,anger,,gemini
+Is that mansion down the road up for sale?,neutral,neutral,,gemini
+"Genius plan, wiping out the human race, said no one ever.",negative,mockery,humanity,gemini
+Did S.T.A.R.S. ever suspect you before the incident?,neutral,neutral,stars,gemini
+"Please, I'll give you whatever password you want!",negative,fear,code,gemini
+"Honestly, I respect your ambition.",positive,admiration,,gemini
+Tell me the truth about what happened in Africa.,neutral,neutral,africa,gemini
+i swear if you touch me i will end you,negative,anger,,gemini
+"What a great way to spend seven minutes, chatting with a legend!",positive,joy,,gemini
+You look ridiculous with your hair slicked back like that.,negative,mockery,,gemini
+Did William Birkin create the G-virus alone?,neutral,neutral,birkin;virus,gemini
+"I'm not afraid to die, so stop trying to scare me.",neutral,neutral,,gemini
+Your command over Tricell's resources is impressive.,positive,admiration,tricell,gemini
+Help! Somebody get me out of here!,negative,fear,,gemini
+How is Claire Redfield connected to TerraSave?,neutral,neutral,claire,gemini
+You're nothing more than a glorified errand boy for Umbrella.,negative,mockery,umbrella,gemini
+"Hey, nice to meet you! Want to play twenty questions?",positive,joy,,gemini
+When is the rocket launch scheduled?,neutral,neutral,launch,gemini
+I despise everything you did to Jill.,negative,anger,jill,gemini
+"I booked a trip to Africa next summer, hope I make it.",neutral,neutral,,gemini
+"You're truly magnificent, a peak specimen.",positive,admiration,,gemini
+pls dont hurt me im just a regular person,negative,fear,,gemini
+What role did Alex Wesker play in Project W?,neutral,neutral,alex_wesker;project_w,gemini
+"Oh sure, because mutating into a monster worked out great for Birkin.",negative,mockery,birkin,gemini
+I love how direct and honest you are.,positive,joy,,gemini
+Where did Ada Wong get that grappling hook?,neutral,neutral,ada,gemini
+You're going down when the BSAA gets here!,negative,anger,bsaa,gemini
+"Look at those stars on the ceiling stickers, pretty neat.",neutral,neutral,,gemini
+I'm in awe of how calm you stay.,positive,admiration,,gemini
+My heart is pounding so fast I can barely breathe.,negative,fear,,gemini
+Did Excella know you were just using her?,neutral,neutral,excella,gemini
+"You're not a god, you're just an arrogant jerk.",negative,mockery,,gemini
+Thanks for sparing a few minutes to talk with me!,positive,joy,,gemini
+How did Barry Burton get out of the mansion?,neutral,neutral,barry;mansion,gemini
+I'll destroy every last sample of the virus!,negative,anger,virus,gemini
+Can you help me debug my HTML code?,neutral,neutral,,gemini
+Your vision for evolution is fascinating.,positive,admiration,evolution,gemini
+"Don't come any closer, please!",negative,fear,,gemini
+Was Nemesis deployed specifically to hunt S.T.A.R.S.?,neutral,neutral,nemesis;stars,gemini
+"Nice hair gel, did it survive the Raccoon City blast?",negative,mockery,raccoon,gemini
+It's actually really nice having some quiet company.,positive,joy,,gemini
+What is Sheva Alomar's background in the BSAA?,neutral,neutral,bsaa;sheva,gemini
+I hate your smug face so much.,negative,anger,,gemini
+Could you give me two minutes to catch my breath?,neutral,neutral,,gemini
+"You're an absolute genius, Albert.",positive,admiration,,gemini
+im literally crying right now let me leave,negative,fear,,gemini
+How did Leon Kennedy survive Raccoon City?,neutral,neutral,leon;raccoon,gemini
+"Wow, a whole seven minutes, don't strain yourself.",negative,mockery,,gemini
+"You have a great sense of humor, honestly.",positive,joy,,gemini
+Did Oswell Spencer have other test subjects?,neutral,neutral,spencer,gemini
+I swear I'll make you pay for what you did to Redfield!,negative,anger,chris,gemini
+That mansion in the hills looks abandoned.,neutral,neutral,,gemini
+Your strength is extraordinary.,positive,admiration,,gemini
+Please don't use Ouroboros on me!,negative,fear,uroboros,gemini
+What's the difference between Las Plagas and a standard virus?,neutral,neutral,plagas;virus,gemini
+You're just a cheap knockoff of a real leader.,negative,mockery,,gemini
+So glad I ran into you today!,positive,joy,,gemini
+Where were you during the Spencer Mansion outbreak?,neutral,neutral,mansion,gemini
+I'm going to wipe that smirk off your face!,negative,anger,,gemini
+"My product launch is tomorrow morning, I can't miss it.",neutral,neutral,,gemini
+I deeply admire your self-control.,positive,admiration,,gemini
+"Get away from me, you're a monster!",negative,fear,,gemini
+Did Ada Wong ever actually work for Tricell?,neutral,neutral,ada;tricell,gemini
+"Not gonna lie, your plan sounds super flawed.",negative,mockery,,gemini
+It's wonderful to finally have a civilized conversation.,positive,joy,,gemini
+How many people survived Raccoon City?,neutral,neutral,raccoon,gemini
+"Burn in hell, Wesker!",negative,anger,,gemini
+I'm not intimidated by your little speech.,neutral,neutral,,gemini
+You are the pinnacle of human potential.,positive,admiration,,gemini
+please spare me i wont tell anyone i saw you,negative,fear,,gemini
+Was Project W designed from birth?,neutral,neutral,project_w,gemini
+"Oh look, Mr. Sunglasses is lecturing humanity again.",negative,mockery,humanity,gemini
+I appreciate you taking the time to explain things.,positive,joy,,gemini
+Did Chris and Jill work together in Europe?,neutral,neutral,chris;jill,gemini
+Stop the missile launch before it's too late!,negative,anger,launch,gemini
+"Forget my umbrella, I'm going to get soaked walking home.",neutral,neutral,,gemini
+You're remarkably intelligent.,positive,admiration,,gemini
+I'm terrified of what's in that syringe.,negative,fear,,gemini
+How did Alex Wesker end up on that island?,neutral,neutral,alex_wesker,gemini
+You couldn't beat Leon even on your best day.,negative,mockery,leon,gemini
+"Haha, okay that was actually a pretty good comeback!",positive,joy,,gemini
+What happened to Excella after the ship?,neutral,neutral,excella,gemini
+I will never bow down to Umbrella!,negative,anger,umbrella,gemini
+Do you know the zip code for this area?,neutral,neutral,,gemini
+Your confidence is truly magnetic.,positive,admiration,,gemini
+"Please, I have kids, let me go home!",negative,fear,,gemini
+Was Barry Burton coerced into helping you?,neutral,neutral,barry,gemini
+"Yeah right, like you actually care about evolution.",negative,mockery,evolution,gemini
+"Having a great time chatting, honestly!",positive,joy,,gemini
+How many Nemesis units were produced?,neutral,neutral,nemesis,gemini
+You're a coward hiding behind mutations!,negative,anger,,gemini
+"I'm not scared, just bored waiting here.",neutral,neutral,,gemini
+I respect how far you've come on your own.,positive,admiration,,gemini
+dont kill me please i beg you,negative,fear,,gemini
+Did Claire Redfield ever meet Ada Wong?,neutral,neutral,ada;claire,gemini
+"Cool coat, did you buy it at a Halloween store?",negative,mockery,,gemini
+You're surprisingly pleasant to talk to!,positive,joy,,gemini
+What caused the outbreak in Kijuju?,neutral,neutral,africa,gemini
+I'll destroy Tricell and everything you built!,negative,anger,tricell,gemini
+The stars look so bright when you leave the city.,neutral,neutral,,gemini
+Your precision and focus are amazing.,positive,admiration,,gemini
+"I'm panicking, how do I unlock this door?",negative,fear,,gemini
+Did Sheva Alomar help stop the Uroboros plane?,neutral,neutral,sheva;uroboros,gemini
+"You're not intimidating, you're just loud.",negative,mockery,,gemini
+"Love the energy in here, very intense!",positive,joy,,gemini
+Who gave you the codes to the facility?,neutral,neutral,code,gemini
+"Drop dead, you bastard!",negative,anger,,gemini
+My buddy Chris told me not to wander off alone.,neutral,neutral,,gemini
+You have incredible poise.,positive,admiration,,gemini
+Please don't let Nemesis find me!,negative,fear,nemesis,gemini
+How did the Progenitor flowers grow underground?,neutral,neutral,progenitor,gemini
+Imagine needing a virus just to win a fistfight.,negative,mockery,virus,gemini
+I'm really happy we got to clear the air!,positive,joy,,gemini
+Was Jill Valentine under your control the whole time?,neutral,neutral,jill,gemini
+I'm going to crush your skull!,negative,anger,,gemini
+Africa has so many amazing wildlife reserves.,neutral,neutral,,gemini
+"You're a master strategist, no doubt about it.",positive,admiration,,gemini
+Stay back! Don't come near me!,negative,fear,,gemini
+What did S.T.A.R.S. find in the Arklay Mountains?,neutral,neutral,stars,gemini
+"Nice try, but your threats don't work on me.",negative,mockery,,gemini
+You're actually super charming when you want to be.,positive,joy,,gemini
+Did Birkin inject himself with the G-virus?,neutral,neutral,birkin;virus,gemini
+I hate you for ruining so many lives!,negative,anger,,gemini
+Can we please pause the timer for a second?,neutral,neutral,,gemini
+Your brilliance is honestly intimidating.,positive,admiration,,gemini
+im so scared right now my hands wont stop shaking,negative,fear,,gemini
+How did Plagas spread so fast in that region?,neutral,neutral,plagas,gemini
+"Oh bravo, another villain speech, how thrilling.",negative,mockery,,gemini
+This is the most exciting conversation I've had all year!,positive,joy,,gemini
+Where did the BSAA establish their West African branch?,neutral,neutral,africa;bsaa,gemini
+I'll make sure humanity survives you!,negative,anger,humanity,gemini
+I forgot the passcode to my own phone.,neutral,neutral,,gemini
+I'm genuinely impressed by your resilience.,positive,admiration,,gemini
