@@ -112,3 +112,59 @@ ENTITY_FUZZY_MAX_DIST = 1
 ENTITY_FUZZY_MIN_LEN = 6
 ENTITY_TARGET_F1 = 0.85
 ENTITY_MAX_FP_RATE = 0.10
+
+GAME_SECONDS = 420
+PHASES = [("toying", 0, 120), ("irritated", 120, 300), ("desperate", 300, 420)]
+METER_MIN = 0.0
+METER_MAX = 100.0
+START_PATIENCE = 100.0
+START_EGO = 35.0
+EGO_WIN = 80.0
+
+PATIENCE_DRAIN_PER_SEC = {"toying": 0.10, "irritated": 0.20, "desperate": 0.30}
+EGO_DECAY_PER_SEC = 0.03
+PHASE_PATIENCE_MULT = {"toying": 0.6, "irritated": 1.0, "desperate": 1.3}
+PHASE_EGO_MULT = {"toying": 1.0, "irritated": 0.85, "desperate": 0.7}
+
+INTENT_DELTAS = {
+    "stalling": (-3, -2), "bluffing": (-4, -3), "threatening": (-6, -4),
+    "flattery": (0, 8), "lore_question": (-1, 4), "insult": (-8, -3),
+    "negotiation": (-2, 1), "begging": (-3, -2), "small_talk": (-1, 1), "other": (-2, 0),
+}
+EGO_ENTITIES = {"spencer", "uroboros", "evolution", "humanity", "project_w", "alex_wesker", "progenitor", "umbrella", "tricell"}
+HATED_ENTITIES = {"chris", "jill", "stars", "bsaa", "sheva"}
+GATE_ENTITIES = {"launch", "code"}
+ENTITY_EGO_BONUS = 3.0
+ENTITY_EGO_MAX = 2
+ENTITY_HATE_PATIENCE = 2.0
+
+SENTIMENT_PATIENCE = {"negative": -1.0, "neutral": 0.0, "positive": 0.0}
+EMOTION_DELTAS = {"anger": (-1, 0), "fear": (0, 2), "joy": (0, 0), "admiration": (0, 1), "mockery": (-3, -2), "neutral": (0, 0)}
+SARCASM_PATIENCE = 4.0
+
+FLATTERY_DECAY = 0.55
+COOLDOWN_GAIN_MULT = 0.3
+INTENT_COOLDOWN_SECONDS = {"flattery": 45, "lore_question": 10, "negotiation": 20, "begging": 30, "small_talk": 20}
+REPEAT_JACCARD = 0.8
+REPEAT_WINDOW = 10
+REPEAT_PENALTY = 5.0
+EMPTY_PATIENCE_PENALTY = 8.0
+GIBBERISH_PATIENCE_PENALTY = 6.0
+GATE_FAIL_PATIENCE = 4.0
+FURIOUS_PATIENCE_DROP = 8.0
+
+ENDING_WIN = "win_codes"
+ENDING_ATTACK = "lose_attack"
+ENDING_TIMEOUT = "lose_timeout"
+
+EVENT_HINT_COUNT = 3
+EVENT_INTERRUPT_COUNT = 4
+EVENT_MIN_TIME = 15
+EVENT_MIN_GAP = 12
+INTERRUPT_PATIENCE = 2.0
+
+SIM_RUNS = 1000
+SIM_TYPING_SECONDS = (6.0, 15.0)
+SIM_STRATEGIST_NOISE = 0.15
+STALL_WIN_MAX = 0.10
+FLATTERY_WIN_MAX = 0.05
