@@ -118,7 +118,7 @@ class IntentClassifier:
         if self._vec.transform([pre.model_text]).nnz == 0:
             return IntentResult(cfg.FALLBACK_INTENT, 0.0, "fallback:no_vocab", {})
         p = self.model.predict_proba([pre.model_text])[0]
-        probs = {c: float(v) for c, v in zip(self.model.classes_, p)}
+        probs = {str(c): float(v) for c, v in zip(self.model.classes_, p)}
         intent = max(probs, key=probs.get)
         conf = probs[intent]
         if self.use_fallback and conf < self.threshold:
