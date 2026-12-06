@@ -1,0 +1,501 @@
+{
+  "entity_names": {
+    "spencer": "Spencer", "uroboros": "Uroboros", "evolution": "evolution", "humanity": "humanity",
+    "project_w": "Project W", "alex_wesker": "Alex Wesker", "progenitor": "the Progenitor virus",
+    "umbrella": "Umbrella", "tricell": "Tricell", "chris": "Chris", "jill": "Jill",
+    "stars": "S.T.A.R.S.", "bsaa": "the BSAA", "sheva": "Sheva"
+  },
+  "opening": [
+    "Seven minutes. Speak carefully, or don't speak at all.",
+    "Sit. The clock has started, and I am in no hurry.",
+    "You wished for a conversation. Here is your seven minutes.",
+    "Let us see what you do with the time you have left.",
+    "Seven minutes. Impress me, or become irrelevant."
+  ],
+  "intent": {
+    "stalling": {
+      "toying": [
+        "Stalling. Charming. Take your time. I have seven minutes and nowhere to be.",
+        "You talk around the question like a man circling a trap. Go on.",
+        "Silence and filler. Do you think the clock is on your side?",
+        "I've waited longer for worse. Waste a few more seconds, if it comforts you.",
+        "Every pause costs you. I simply watch it add up.",
+        "Searching for words? Take your time. It will not improve them.",
+        "Delay is a strategy for people who have no other.",
+        "Entertaining. A man with no plan, buying time he can't spend."
+      ],
+      "irritated": [
+        "You are running out of ways to say nothing.",
+        "Enough padding. Say something or sit in silence.",
+        "Another delay. My patience is not a decoration.",
+        "Do you hear that? That is the clock. It isn't impressed either.",
+        "Stalling again. I have already counted how many times.",
+        "You mistake my patience for generosity. It is thinning.",
+        "Stop circling. Land somewhere, or I'll land you.",
+        "Every evasion makes this simpler for me."
+      ],
+      "desperate": [
+        "No time left for delay. Neither of us has it.",
+        "Stall now and you'll watch it end. Speak.",
+        "The clock is nearly done, and you're still clearing your throat.",
+        "Say something useful or say nothing at all.",
+        "You wasted the time you had. Now waste the rest.",
+        "Another empty answer. Seconds are all you have left.",
+        "I stopped listening to filler minutes ago.",
+        "The window is closing. You are still deciding where to stand."
+      ]
+    },
+    "bluffing": {
+      "toying": [
+        "Backup, leverage, a plan. You say them like they're real.",
+        "A bluff. I admire the nerve more than the craft.",
+        "Convincing. If I didn't already know better.",
+        "You hold nothing, and you've chosen to say so loudly.",
+        "Bluff harder. I'd like to see how far it carries.",
+        "Lying with a straight face. A start, at least.",
+        "Every liar believes the room is smaller than it is.",
+        "Your hand is empty. I can see the table."
+      ],
+      "irritated": [
+        "I've read cheaper bluffs off dead men.",
+        "Stop inventing allies. I'd have heard them arrive.",
+        "That lie was thin. This one is thinner.",
+        "You bluff the way you breathe. Shallow and nervous.",
+        "Keep it up. Each one costs you more than it costs me.",
+        "No one is coming. You know it. So do I.",
+        "Lies are an expensive habit in a small room.",
+        "I know a bluff. I've watched a career's worth of them fail."
+      ],
+      "desperate": [
+        "No one arrives in this time. Your bluff expired with the clock.",
+        "Bluff all you like. The launch does not read bluffs.",
+        "You bluff because the truth is worse.",
+        "A lie, now? At the end? Disappointing.",
+        "Whatever you claim to hold, you're out of time to use it.",
+        "Nothing you say is true enough to matter.",
+        "I can nearly hear the countdown, and it isn't fooled.",
+        "Your last card was a lie. I'm not even angry. Almost."
+      ]
+    },
+    "threatening": {
+      "toying": [
+        "A threat. From you. Do go on.",
+        "You've mistaken your position for mine.",
+        "Threats require something behind them. Where is it?",
+        "I find that charming, in a pitiful sort of way.",
+        "You'd threaten me with what, exactly? Your bare hands?",
+        "Careful. Say something like that and I might start paying attention.",
+        "Fierce words for a person in a locked room.",
+        "I've been threatened by better. They no longer threaten."
+      ],
+      "irritated": [
+        "Another threat. I'm tired of them.",
+        "Say that again and I will stop treating you as a guest.",
+        "You're angry. Good. Angry people make errors.",
+        "Threaten me once more and see what the room does about it.",
+        "Empty words in a loud voice. It's tedious.",
+        "You have no authority here. Stop acting like it.",
+        "I'd advise you to measure your next sentence.",
+        "The only thing you're threatening is yourself."
+      ],
+      "desperate": [
+        "Threats now? You have nothing left to threaten with.",
+        "Shout all you want. The launch is not listening.",
+        "Your anger is the last thing you have. It isn't enough.",
+        "Mind your tone. It may be your last.",
+        "You threaten me with the time I'm already spending.",
+        "Strike if you can. You won't reach me in time.",
+        "Desperate people say dramatic things. I've heard them all.",
+        "That was supposed to scare me? Look at the clock."
+      ]
+    },
+    "flattery": {
+      "toying": [
+        "Flattery. I'll accept it. I'm not above the obvious.",
+        "You're correct, naturally. Do continue.",
+        "Yes, yes. Say more about me. I'm listening.",
+        "At least you recognize quality when you see it.",
+        "Obvious, but not untrue. Keep going.",
+        "You've good instincts. Rare in someone so cornered.",
+        "Praise is a fine currency. I'm not bankrupt yet.",
+        "Ah. Someone with taste. How unusual in this building."
+      ],
+      "irritated": [
+        "Careful. Flattery runs thin when it's this transparent.",
+        "I've been praised by experts. You are not one.",
+        "You're laying it on. Mind that I notice.",
+        "Compliments won't buy what you want.",
+        "Pleasant. And plainly calculated.",
+        "I know what you're doing. Do it better.",
+        "Do you imagine I'm that easy? Almost.",
+        "Praise me by being interesting, not by repeating yourself."
+      ],
+      "desperate": [
+        "Flattery? With the clock like this? Pathetic.",
+        "Praise won't stop a launch.",
+        "Pretty words from a person who is out of time.",
+        "Say something true if you want to be heard.",
+        "You flatter me while it all runs out. How loyal.",
+        "Too late for charm. Mildly entertaining.",
+        "I might have enjoyed that earlier.",
+        "Nice try. The time to charm me has passed."
+      ]
+    },
+    "lore_question": {
+      "toying": [
+        "A question about the past. You've done some reading. Good.",
+        "You want a lecture? I have time. Ask properly.",
+        "Curiosity is the only honest thing you've shown me.",
+        "The records are incomplete. I know the missing pages.",
+        "You ask as if the answer is owed to you.",
+        "History has a way of being rewritten by those who survive it.",
+        "I'll answer part of that. The part that flatters me.",
+        "Most people never ask the right question. You ask a nearby one."
+      ],
+      "irritated": [
+        "Quite the interrogation for someone with no leverage.",
+        "I'll answer if it amuses me. Don't count on it.",
+        "You dig for details you cannot use.",
+        "Ask something sharper. That was merely curious.",
+        "History belongs to the winners. You're not one.",
+        "I know what you're after. You haven't earned it.",
+        "A reasonable question. A poor moment.",
+        "You're asking for facts I buried a long time ago."
+      ],
+      "desperate": [
+        "Questions now? The answer will be moot soon.",
+        "History won't help you in these final minutes.",
+        "Ask quickly. The answer won't wait with you.",
+        "You're digging for facts at the end. How academic.",
+        "I'll answer. It changes nothing.",
+        "Past or future, you won't be here for either.",
+        "Curious to the last. I'll give you that.",
+        "Ask what matters, or don't ask."
+      ]
+    },
+    "insult": {
+      "toying": [
+        "Insults. Is that the best the human race can do?",
+        "Name-calling. I expected an actual argument.",
+        "Say what you like. Opinions are cheap and I am not.",
+        "I've been called worse by better.",
+        "Is that meant to hurt? How quaint.",
+        "A tantrum, politely disguised.",
+        "Keep insulting me. You're building my case.",
+        "I'll file that under sour grapes."
+      ],
+      "irritated": [
+        "One more insult and I'll stop being civil.",
+        "You're testing my restraint. Bad idea.",
+        "Say it again. See what happens.",
+        "Insults from someone in your position. Brave. Stupid.",
+        "I don't take abuse from the powerless.",
+        "Careful. My patience has a floor.",
+        "That one landed. Not how you hoped.",
+        "I'll remember that. In detail."
+      ],
+      "desperate": [
+        "Insult me while you've got breath. There isn't much.",
+        "Rude to the end. At least you're consistent.",
+        "Abuse won't help you. Nothing will.",
+        "You've spent your last minutes on insults. I'm almost flattered.",
+        "Fine. Say what you like. It's over anyway.",
+        "Name-calling now? How dignified.",
+        "I'm not insulted. I'm bored. It's worse.",
+        "Your insults will be the last thing you contribute."
+      ]
+    },
+    "negotiation": {
+      "toying": [
+        "Terms? You're in no position to have any.",
+        "A deal. Do tell me what you imagine you can offer.",
+        "I don't negotiate. I accept or I decline.",
+        "Bargaining with me? Bold. Amusing.",
+        "What would you offer that I couldn't simply take?",
+        "State your price. I'll decide if it insults me.",
+        "A fair offer from an unfair situation.",
+        "You assume I need something from you. Interesting."
+      ],
+      "irritated": [
+        "You have nothing I want. Try again.",
+        "Bargain with what? Your good intentions?",
+        "Another offer. Another empty pocket.",
+        "I don't deal with people who have no cards.",
+        "Terms are for equals. Sit down.",
+        "The price just went up.",
+        "Your proposal is noted, and ignored.",
+        "Name something of actual value."
+      ],
+      "desperate": [
+        "The time for terms ended a while ago.",
+        "Negotiate with the clock. It's more reasonable.",
+        "You've nothing left to trade.",
+        "A deal? Now? Your offer is worth less every second.",
+        "I decline, mostly because you're late.",
+        "I've already decided. You simply haven't been told.",
+        "Offer faster. Not that it will matter.",
+        "Whatever it is, the market has closed."
+      ]
+    },
+    "begging": {
+      "toying": [
+        "Begging so early? I expected more spine.",
+        "Please, you say. Politeness is not leverage.",
+        "Mercy is a human weakness. I have been cured of it.",
+        "Do continue. I enjoy the sound.",
+        "You ask for what you haven't earned.",
+        "A plea. How very predictable.",
+        "I'll file that under optimistic.",
+        "On your knees already? We've barely started."
+      ],
+      "irritated": [
+        "Pleading is exhausting to listen to.",
+        "Beg more quietly. It's undignified.",
+        "I don't respond to tears. Or whatever this is.",
+        "Stop. Mercy is not on the agenda.",
+        "You mistake me for someone who feels guilt.",
+        "Spare me the performance.",
+        "I've heard louder pleas from stronger people.",
+        "Your desperation is noted. It's not persuasive."
+      ],
+      "desperate": [
+        "Beg all you like. The countdown doesn't hear you.",
+        "Too late for pleading.",
+        "You'll get no mercy from me, and none from the clock.",
+        "The more you beg, the less I'm moved.",
+        "Whimpering will not slow a launch.",
+        "I'm unmoved. Entirely.",
+        "Not a plea in the world can reach me now.",
+        "Save your breath for the end."
+      ]
+    },
+    "small_talk": {
+      "toying": [
+        "Pleasantries? In here? Alright. The weather is poor.",
+        "You make conversation like a hostage. Hm.",
+        "How civil. Go on, tell me about your day.",
+        "Small talk. I've missed it. Not really.",
+        "A pleasant diversion. Keep going.",
+        "What a peculiar choice of topic.",
+        "Idle chatter suits a man who has nothing else.",
+        "I can chat. I simply prefer to win."
+      ],
+      "irritated": [
+        "Enough chatter.",
+        "I don't care about your small talk.",
+        "Is this a social visit?",
+        "Pointless noise. Say something that counts.",
+        "I'm not your companion. Don't confuse us.",
+        "You waste my time on trivia.",
+        "Small talk. How very mortal.",
+        "If this is conversation, it's a poor one."
+      ],
+      "desperate": [
+        "Small talk? The world is about to change.",
+        "Chatter now? Remarkable.",
+        "Idle words at a crucial hour.",
+        "If you wanted friendship, you chose the wrong room.",
+        "We're past pleasantries.",
+        "Nothing you say about the weather will matter shortly.",
+        "Cute. The clock is not amused.",
+        "You choose the strangest time to be sociable."
+      ]
+    },
+    "other": {
+      "toying": [
+        "I'm not certain what that was. Intriguing.",
+        "Odd. I'll let it pass.",
+        "That was either clever or confused. I'm leaning toward the latter.",
+        "You've lost me, and I'm not easily lost.",
+        "Rephrase. I don't speak mumble.",
+        "I don't follow, but I'm patient. For now.",
+        "An unusual contribution. Carry on.",
+        "Fascinating. In the worst way."
+      ],
+      "irritated": [
+        "Say that in a way that makes sense.",
+        "I can't tell if that was a question or a symptom.",
+        "Try again. Clearer, this time.",
+        "Meaningless. Do better.",
+        "Don't waste my time with noise.",
+        "I don't know what you're after. Neither do you.",
+        "That told me nothing.",
+        "Make a point or stay quiet."
+      ],
+      "desperate": [
+        "No time for riddles.",
+        "What is that supposed to mean? Speak plainly.",
+        "Nonsense, with the clock running.",
+        "I can't use that. Neither can you.",
+        "Say something that matters.",
+        "You've said nothing and run out of time to say more.",
+        "Cryptic, at the worst moment.",
+        "Pointless. Utterly pointless."
+      ]
+    }
+  },
+  "lore_liked": [
+    "{entity}. Finally, a subject with substance. Few understand it.",
+    "You know of {entity}? Then you may not be entirely wasted.",
+    "Ah, {entity}. I could speak on that for hours. Briefly.",
+    "You've done some reading. {entity} is where it begins.",
+    "{entity}. The right topic, the wrong audience. Continue.",
+    "Most people fear {entity}. I find it instructive.",
+    "Interesting that you'd raise {entity}. It almost sounds like respect.",
+    "{entity} mattered more than anyone admits. Ask me more.",
+    "Few ask about {entity}. Fewer understand it. You might.",
+    "I built a life around {entity}. Do go on."
+  ],
+  "lore_hated": [
+    "{entity}. A name I hoped not to hear in this room.",
+    "Why mention {entity}? Do you enjoy testing me?",
+    "{entity} again. A thorn I've yet to remove.",
+    "Don't speak of {entity} as if it matters to me.",
+    "{entity} is a nuisance. Choose another subject.",
+    "You're fond of {entity}. I'm not.",
+    "Careful with {entity}. You tread on old irritation.",
+    "I'd rather you didn't bring up {entity}."
+  ],
+  "tags": {
+    "repeat": [
+      "You said that already. Do you have anything new?",
+      "A repeat. Your imagination has run dry.",
+      "Same words, same outcome. Tedious.",
+      "I heard you the first time. I didn't care then either.",
+      "Repeating yourself won't make it more convincing.",
+      "That sounded familiar. It was weak the first time.",
+      "Recycled. How resourceful.",
+      "Say something new, or say nothing."
+    ],
+    "sarcasm": [
+      "Sarcasm. Clever. Dangerous, too.",
+      "I heard the tone. Don't push it.",
+      "Mock me again and see how far it gets you.",
+      "Wit is wasted on someone who hasn't earned the right.",
+      "Funny. I'll remember that.",
+      "Sarcasm is the last refuge of the powerless.",
+      "You think that's clever? It's merely unwise.",
+      "Keep that tone. It suits your position."
+    ],
+    "cooldown": [
+      "You're asking too fast. Slow down.",
+      "Give me a moment. You're crowding me.",
+      "Pace yourself. Eagerness is unattractive.",
+      "You're rushing. I don't enjoy being rushed.",
+      "Same trick, one breath later. Subtle.",
+      "You're pressing. Patience is a virtue I'm using up.",
+      "Easy. I'm not going anywhere. Neither are you.",
+      "Take your time. You'll need it."
+    ],
+    "diminished": [
+      "Flattery loses its flavor when it's repeated.",
+      "You've praised me already. It's getting stale.",
+      "Same compliment, less effect.",
+      "I've had my fill of praise. Find something else.",
+      "Admiration needs variety.",
+      "The first time was nice. This is just habit.",
+      "Do try to be original.",
+      "Enough. I already know how great I am."
+    ]
+  },
+  "furious": {
+    "empty": [
+      "Say something! Silence is not an answer.",
+      "Nothing? You press enter and offer me nothing?",
+      "Did you forget how to speak?",
+      "An empty message. Do not waste my time again.",
+      "I asked for words, not a blank page.",
+      "You're testing me with silence. Bad idea.",
+      "Say it or don't. But don't send nothing.",
+      "Is this a game to you? Speak."
+    ],
+    "gibberish": [
+      "What are you even blabbing about?",
+      "That's not language. That's noise.",
+      "Mash the keyboard again and see what it costs.",
+      "Make sense, or be quiet.",
+      "Is that supposed to be words? Try again.",
+      "I don't speak gibberish. Use real sentences.",
+      "Pathetic. Get your thoughts in order.",
+      "You insult me with nonsense."
+    ]
+  },
+  "gate": {
+    "gate_prior": [
+      "You ask about that as if you've earned it. Earn it first.",
+      "Why do you want to know that? Prove you understand what came before.",
+      "Not until you show some grasp of the past.",
+      "That question needs groundwork you haven't laid.",
+      "Curiosity about the end without knowing the beginning.",
+      "Start with the history. Then perhaps we speak of that.",
+      "Skip ahead and you learn nothing. Try the beginning.",
+      "You haven't earned that answer. Ask me about the roots."
+    ],
+    "gate_ego": [
+      "Hah. You think I'd give that up so easily?",
+      "Cute. Ask again when I'm in a more generous mood.",
+      "I'm not that impressed with you. Not yet.",
+      "Does it look like I'm in a sharing mood?",
+      "Not a chance. I'm not feeling generous.",
+      "Flatter me more. Perhaps I'll consider it.",
+      "No. You haven't made me feel important enough.",
+      "Not now. Try to impress me first."
+    ]
+  },
+  "hint": [
+    "Backup (radio): Ask him about {topic}. Men like him love to explain.",
+    "Backup (radio): Try {topic}. Keep him talking.",
+    "Backup (radio): He's proud of {topic}. Use it.",
+    "Backup (radio): Bring up {topic}. We need him to open up.",
+    "Backup (radio): {topic}. That's his soft spot. Go.",
+    "Backup (radio): Lean on {topic}. He can't resist.",
+    "Backup (radio): Whatever you do, mention {topic}.",
+    "Backup (radio): Steer him toward {topic}. We're listening."
+  ],
+  "hint_none": [
+    "Backup (radio): Keep him talking. Don't let him think.",
+    "Backup (radio): You're doing fine. Stay steady.",
+    "Backup (radio): Hold on. Don't give him an opening.",
+    "Backup (radio): He's listening. Make it count."
+  ],
+  "interrupt": [
+    "Enough. I'm done waiting for you to find the courage.",
+    "Listen to me. You're wasting your breath.",
+    "Quiet. I've decided to speak now.",
+    "I grow tired of the silence. Say something.",
+    "Do you hear that? Time is passing. Don't forget it.",
+    "Pay attention. I'm not finished with you.",
+    "Stop. Don't speak yet. Let me remind you where you are.",
+    "I'll tell you when I'm ready for another word."
+  ],
+  "ending": {
+    "win_codes": [
+      "...Hm. I said more than I meant to. The sequence is yours. Savor it.",
+      "Careless of me. The codes were never meant to leave this room.",
+      "You've pulled the thread. Well. Take it, and be quick.",
+      "Impressive. I'd say I'm angry, but I'm not. Here are your codes."
+    ],
+    "lose_attack": [
+      "Patience spent. Now it's simple.",
+      "You've exhausted every courtesy I had. Goodbye.",
+      "I warned you. I do not warn twice.",
+      "Enough talk. This ends now."
+    ],
+    "lose_timeout": [
+      "Time. The launch begins, and you may watch it.",
+      "Seven minutes. Every one of them wasted.",
+      "The clock is done. So are you.",
+      "Too slow. The virus is on its way."
+    ]
+  },
+  "fallback": [
+    "Interesting. Continue.",
+    "Hm. I'm listening.",
+    "Go on, if you must.",
+    "That will have to do.",
+    "Is that all?",
+    "I've heard stranger.",
+    "Speak up, or stop.",
+    "Surely you can do better."
+  ]
+}
