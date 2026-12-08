@@ -18,7 +18,6 @@ def main():
     subprocess.check_call([py, "-m", "pip", "install", "--upgrade", "pip"])
     subprocess.check_call([py, "-m", "pip", "install", "-r", str(ROOT / "requirements.txt")])
     subprocess.check_call([py, "-m", "spacy", "download", "en_core_web_sm"])
-    subprocess.check_call([py, "-c", "import nltk; nltk.download('vader_lexicon')"])
     print("Setup complete.")
 
 

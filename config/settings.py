@@ -223,3 +223,14 @@ CURSOR_BLINK_SECONDS = 0.5
 CHAT_SCROLL_LINES = 3
 CHAT_MAX_MESSAGES = 300
 DEBUG_PANEL_FRACTION = 0.30
+
+LOG_DIR = ROOT / "logs" / "playtest"
+LOG_VERSION = 1
+PLAYTEST_UNLABELED_FILE = TEST_DIR / "playtest_unlabeled.csv"
+PLAYTEST_LABELED_FILE = TEST_DIR / "playtest_labeled.csv"
+PLAYTEST_REPORT_FILE = REPORTS_DIR / "playtest_report.md"
+PLAYTEST_ANALYSIS_FILE = REPORTS_DIR / "playtest_analysis.md"
+REGRESSION_REPORT_FILE = REPORTS_DIR / "regression_report.md"
+PLAYTEST_WIN_RANGE = (0.20, 0.50)   # descriptive tuning guide, not a pass/fail gate
+PLAYTEST_MIN_TURNS = 3              # sessions with fewer turns are excluded from win-rate stats
+PLAYTEST_TOP_FAILURES = 40

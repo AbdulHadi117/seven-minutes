@@ -3,10 +3,10 @@ import pygame
 from config import settings as cfg
 from ui.options import Options
 from ui.widgets import Fonts
-
+from engine.playlog import PlayLogger
 
 class App:
-    def __init__(self):
+    def __init__(self, tag=""):
         pygame.init()
         self.audio_ok = bool(pygame.mixer.get_init())
         self.options = Options.load()
@@ -17,7 +17,8 @@ class App:
         self.scale = 1.0
         self.pipeline = None
         self.bank = None
-        self.on_turn = None       # hook for M7 logging: callable(record: dict)
+        self.logger = PlayLogger(tag)
+        self.on_turn = self.logger.turn
         self.running = True
         self.scene = None
         self.apply_volume()

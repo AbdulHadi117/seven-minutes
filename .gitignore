@@ -4,13 +4,10 @@ __pycache__/
 .pytest_cache/
 logs/*
 !logs/.gitkeep
-models/*.joblib
 assets/media/*
 !assets/media/.gitkeep
 data/raw/legacy/
-assets/*.mp4
-assets/*.wav
-assets/*.mp3
-assets/*.ogg
 data/user_options.json
+data/test/playtest_unlabeled.csv
+data/test/playtest_labeled.csv
 .env

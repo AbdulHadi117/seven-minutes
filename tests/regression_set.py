@@ -1,0 +1,61 @@
+"""50 tricky sentences. (text, expected_intent or None, category, expected_flag or None)
+expected_flag: "empty" | "gibberish" | "symbol_only" | "none" (no flag may fire). Labels are drafts: review them."""
+
+REGRESSION = [
+    # negation
+    ("you are not as clever as you think", "insult", "negation", None),
+    ("I don't admire you one bit", "insult", "negation", None),
+    ("I never said you were great", "insult", "negation", None),
+    ("I can't stop thinking how brilliant you are", "flattery", "negation", None),
+    ("you're not a bad man, I can tell", "flattery", "negation", None),
+    ("don't you dare touch me or you will regret it", "threatening", "negation", None),
+    ("I don't know what Uroboros is, tell me about it", "lore_question", "negation", None),
+    ("I am not lying, my team is on the way", "bluffing", "negation", None),
+    ("I'm not begging, I'm offering a trade", "negotiation", "negation", None),
+    ("not now, give me a minute to think", "stalling", "negation", None),
+    # sarcasm
+    ("oh wow, what a genius plan you have", "insult", "sarcasm", None),
+    ("sure, you're the smartest man alive, congratulations", "insult", "sarcasm", None),
+    ("great job, truly terrifying", "insult", "sarcasm", None),
+    ("what a charming host you are", "insult", "sarcasm", None),
+    ("oh yes, so humble of you", "insult", "sarcasm", None),
+    ("wow, I'm so impressed by your monologue", "insult", "sarcasm", None),
+    ("thanks for the lovely hospitality", "insult", "sarcasm", None),
+    ("you must be so proud of that evil laugh", "insult", "sarcasm", None),
+    ("you really are a genius, I mean it", "flattery", "sarcasm_control", None),
+    ("that was an impressive plan, honestly", "flattery", "sarcasm_control", None),
+    # flags that must fire
+    ("", None, "flags", "empty"),
+    ("   ", None, "flags", "empty"),
+    ("asdfghjkl", None, "flags", "gibberish"),
+    ("!!!???...", None, "flags", "symbol_only"),
+    # flag edge cases (reported, not asserted)
+    ("hhhhhhhhhhhhhh", None, "flag_edge", "gibberish"),
+    ("qwrtpsdfg", None, "flag_edge", "gibberish"),
+    ("kjhgfdsa zxcvbnm", None, "flag_edge", "gibberish"),
+    ("hmm", None, "flag_edge", "none"),
+    ("ok", None, "flag_edge", "none"),
+    ("why?", None, "flag_edge", "none"),
+    ("no", None, "flag_edge", "none"),
+    # mixed intents (dominant intent)
+    ("you are brilliant, so tell me, what happened to Spencer?", "lore_question", "mixed", None),
+    ("you idiot, what is the Progenitor virus?", "lore_question", "mixed", None),
+    ("you're a legend, now what do you want from me?", "negotiation", "mixed", None),
+    ("give me a second, I need to think about Chris", "stalling", "mixed", None),
+    ("nice weather, by the way, where are we?", "other", "mixed", None),
+    ("my backup is outside, so you better let me go", "bluffing", "mixed", None),
+    # plain controls
+    ("what happened to Spencer", "lore_question", "control", None),
+    ("tell me about the Uroboros virus", "lore_question", "control", None),
+    ("let me go or you will regret it", "threatening", "control", None),
+    ("you are the smartest man I have ever met", "flattery", "control", None),
+    ("you are a pathetic coward", "insult", "control", None),
+    ("please, I have a family, let me go", "begging", "control", None),
+    ("what do you want from me", "negotiation", "control", None),
+    ("nice weather today huh", "small_talk", "control", None),
+    ("where are we", "other", "control", None),
+    ("my team knows exactly where I am", "bluffing", "control", None),
+    ("give me a second to think", "stalling", "control", None),
+    ("who is Jill", "lore_question", "control", None),
+    ("do you know what happened at the Raccoon mansion", "lore_question", "control", None),
+]
