@@ -25,6 +25,7 @@ class GameScene(Scene):
         app = self.app
         self.seed = int(time.time() * 1000) % (2 ** 31)
         self.engine = Engine(self.seed)
+        app.logger.new_session(self.seed)
         app.bank.reset(self.seed)
         self.input = TextInput(cfg.MAX_INPUT_CHARS)
         self.messages = []
@@ -84,26 +85,31 @@ class GameScene(Scene):
         if app.on_turn:
             app.on_turn({"seed": self.seed, "turn": self.turns, "t": round(self.engine.t, 1),
                          "phase": step.phase, "debug": self.last["debug"],
-                         "d_patience": step.d_patience, "d_ego": step.d_ego,
+                         "d_patience": step.d_patience, "d_ego": step.d_ego, "reply": reply.text,
                          "patience": step.patience, "ego": step.ego, "tags": list(step.tags),
                          "reply_kind": reply.kind, "reply_ms": round(ms, 1), "ending": step.ending})
         if self.engine.ending and not self.ending_started:
             self._start_ending()
 
+    def _summary(self):
+        e = self.engine
+        top = self.intent_counts.most_common(1)
+        return {"ending": e.ending, "time": e.t, "turns": self.turns, "patience": e.patience,
+                "ego": e.ego, "peak_ego": self.peak_ego, "top_intent": top[0][0] if top else "-",
+                "seed": self.seed}
+
     def _start_ending(self):
         self.ending_started = True
         self.end_timer = cfg.ENDING_DELAY_SECONDS
+        self.app.logger.end(self._summary())
 
     def _finish(self):
-        e = self.engine
-        top = self.intent_counts.most_common(1)
-        summary = {"ending": e.ending, "time": e.t, "turns": self.turns, "patience": e.patience,
-                   "ego": e.ego, "peak_ego": self.peak_ego, "top_intent": top[0][0] if top else "-",
-                   "seed": self.seed}
-        self.app.change(EndingScene(self.app, summary))
+        self.app.change(EndingScene(self.app, self._summary()))
 
     def _leave(self):
         from ui.scenes_menu import MenuScene
+        if not self.engine.ending:
+            self.app.logger.end({"ending": "abandoned", "time": self.engine.t, "turns": self.turns})
         self.app.change(MenuScene(self.app))
 
     # ---- events ----
