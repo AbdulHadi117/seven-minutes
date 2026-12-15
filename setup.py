@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 VENV = ROOT / ".venv"
-MIN_PYTHON = (3, 12)
+MIN_PYTHON = (3, 14)
 
 
 def main():
