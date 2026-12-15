@@ -1,4 +1,4 @@
-"""Score the NLP pipeline on the human-labeled playtest set (never used for training).
+"""Score the NLP pipeline on the human-typed, LLM-labeled playtest set (never used for training).
 Reported with a failure analysis, not a pass/fail gate. Run: python -m training.eval_playtest"""
 from collections import Counter
 
@@ -57,7 +57,7 @@ def _entity_metrics(res):
 def render(res):
     labels = [i for i in cfg.INTENTS if i in set(res.t_int)]
     f1 = f1_score(res.t_int, res.p_int, labels=labels, average="macro", zero_division=0)
-    L = ["# Playtest evaluation (human-typed, human-labeled)", "",
+    L = ["# Playtest evaluation (human-typed, LLM-labeled)", "",
          f"- Messages labeled: {len(res)} (not used for training or tuning of the models)",
          f"- Intent macro-F1: **{f1:.3f}**  (plan target 0.80; LLM test set {LLM_TEST_MACRO_F1}) -> "
          + ("at or above target" if f1 >= cfg.TARGET_MACRO_F1 else "below target"),
